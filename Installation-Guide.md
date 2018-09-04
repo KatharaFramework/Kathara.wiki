@@ -1,6 +1,6 @@
 ## Linux
 * Install [Docker](https://www.docker.com/). We suggest installing Docker from [this script](https://get.docker.com).
-* Install Python 2.x. It should be pre-installed on most Linux distributions; if it isn't, you can get it from [here](https://www.python.org/downloads).
+* Install Python 2.x (e.g. 2.7 and not 3.6). It should be pre-installed on most Linux distributions; if it isn't, you can get it from [here](https://www.python.org/downloads).
 * You may need gcc to install the wrapper, simply run `apt-get install build-essential`
 * (suggested) Install **xterm** terminal emulator (usually `sudo apt-get install xterm`), that is used by default. You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
 * Download all the files to a directory of your choice (from a [release](https://github.com/Kidel/Kathara/releases) or `git clone --recursive https://github.com/Kidel/Kathara.git`). 
@@ -14,7 +14,7 @@
 * Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download) or [here](https://download.docker.com).
   * **NB**: On Windows 8 x64 and 10 x64 this will also download and enable Hyper-V. If you later want to use another hypervisor like VMware or Virtual Box, than you will have to disable Hyper-V and restart your PC. If you later need to use Docker or Kathará again, you'll have to re-enable Hyper-V and restart. **Also this will require that Virtualization technology is enabled in your system BIOS. It is also highly suggested to enable virtualization on BIOS and Windows before trying to install Docker**.
   * For more information and an example check out [this document](https://github.com/Kidel/Kathara/blob/master/doc/HyperV.pdf).
-* Install Python 2.x. You can get it from [here](https://www.python.org/downloads). Make sure that Python is added to your PATH variable. 
+* Install Python 2.x (e.g. 2.7 and not 3.6). You can get it from [here](https://www.python.org/downloads). Make sure that Python is added to your PATH variable. 
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
   * System > Advanced settings > Environment Variables > New > ...
     * Variable name: `NETKIT_HOME`, Variable value: `DRIVE:\path\to\kathara\bin`.
@@ -26,7 +26,7 @@
 
 ## Mac
 * Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download) or [here](https://download.docker.com).
-* Install Python 2.x. You can get it from [here](https://www.python.org/downloads).
+* Install Python 2.x (e.g. 2.7 and not 3.6). You can get it from [here](https://www.python.org/downloads).
 * (suggested) Install [XQuartz](https://www.xquartz.org/) to get **xterm** terminal emulator, that is used by default. You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
 * Download all the files to a directory of your choice (from a [release](https://github.com/Kidel/Kathara/releases) or `git clone --recursive https://github.com/Kidel/Kathara.git`). 
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
