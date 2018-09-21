@@ -24,7 +24,9 @@
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 * Remember to run Docker before using Kathará.
 
-## Mac
+**Please note that Docker runs on Windows inside a virtual machine running Linux and managed by Hyper-V. The virtual hard drive usually takes a variable amount of space depending on the number of Docker images that you compile and can go up to about 60 GBytes. However the space occupation can be drastically reduced by removing unused Docker images and by following [this procedure](https://github.com/KatharaFramework/Kathara/blob/master/doc/HyperV%20space%20reduction.pdf). This can be used every time your virtual disk space goes up because of some Docker Images you later decide to remove**
+
+## MacOS
 * Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download) or [here](https://download.docker.com).
 * Install Python 2.x (e.g. 2.7 and not 3.6). You can get it from [here](https://www.python.org/downloads).
 * (suggested) Install [XQuartz](https://www.xquartz.org/) to get **xterm** terminal emulator, that is used by default. You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
@@ -35,6 +37,8 @@
   * `$NETKIT_HOME/install --admin` (optionally `--skip-p4` to avoid pre-downloading the P4 image, that may not be needed). Ignore any warning related to user groups and please be aware that `--admin` is mandatory on Mac and you also don't need a wrapper since Docker works from inside an hypervisor. There is also no need to share drives, since the user folder is already shared with the hypervisor by default. 
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 * Remember to run Docker before using Kathará.
+
+**Please note that Docker runs on MacOS inside virtual machine running Linux and managed by a proprietary hypervisor.**
 
 ## Graphical User Interface
 You can download both Kathará and the GUI by cloning recursively using 
