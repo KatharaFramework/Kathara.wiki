@@ -7,7 +7,7 @@
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
   * `export NETKIT_HOME=/home/foo/kathara/bin` (you can also do this permanently by adding it to `~/.bashrc`).
 * Run the installer:
-  * `$NETKIT_HOME/install` (optionally `--skip-p4` to avoid pre-downloading the P4 image, that may not be needed, and `--admin` removes the wrapper (will require sudo)). 
+  * `$NETKIT_HOME/install` [optionally `--p4` to pre-download the P4 image, and `--admin` to remove the wrapper (will require sudo)]. 
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required. 
 
 ## Windows
@@ -21,7 +21,7 @@
     * Variable name: `NETKIT_HOME`, Variable value: `DRIVE:\path\to\kathara\bin`.
     * You'll also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](images/winshare.png) (note that you may have/need different drives).
 * Run the installer:
-  * `%NETKIT_HOME%\install`(it will create the configuration file and download the images).
+  * `%NETKIT_HOME%\install` [optionally `--p4` to pre-download the P4 image].
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 * Remember to run Docker before using Kathará.
 
@@ -35,7 +35,7 @@
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
   * `export NETKIT_HOME=/Users/<YOUR_USER_HOME>/kathara/bin` (you can also do this permanently by adding it to `~/.bash_profile`).
 * Run the installer:
-  * `$NETKIT_HOME/install --admin` (optionally `--skip-p4` to avoid pre-downloading the P4 image, that may not be needed). Ignore any warning related to user groups and please be aware that `--admin` is mandatory on Mac and you also don't need a wrapper since Docker works from inside an hypervisor. There is also no need to share drives, since the user folder is already shared with the hypervisor by default. 
+  * `$NETKIT_HOME/install --admin` [optionally `--p4` to pre-download the P4 image]. . Ignore any warning related to user groups and please be aware that `--admin` is mandatory on Mac and you also don't need a wrapper since Docker works from inside an hypervisor. There is also no need to share drives, since the user folder is already shared with the hypervisor by default. 
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 * Remember to run Docker before using Kathará.
 
