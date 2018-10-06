@@ -5,3 +5,4 @@
 * [Windows](Installation-Guide#windows)
 * [Mac](Installation-Guide#mac)
 * [GUI](Installation-Guide#graphical-user-interface)
+## [How to Update](Update)
