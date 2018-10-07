@@ -1,6 +1,6 @@
 Welcome to the Kathará wiki!
 
-##Index
+## Index
 * [Wiki Home](Home)
 * [Manual](Manual)
 * [Installation Guide](Installation-Guide)
