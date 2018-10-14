@@ -6,7 +6,7 @@ Welcome to the Kathará wiki!
 * [The Wrapper](The-Wrapper)
 * Installation Guide
 	* [Linux](Linux)
-	* [Windows](InstallationGuides/Windows)
-	* [Mac](InstallationGuides/Macos)
-	* [GUI](InstallationGuides/GUI)
+	* [Windows](Windows)
+	* [Mac](Macos)
+	* [GUI](GUI)
 * [How to Update](Update)
