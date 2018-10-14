@@ -8,7 +8,7 @@
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
   * System > Advanced settings > Environment Variables > New > ...
     * Variable name: `NETKIT_HOME`, Variable value: `DRIVE:\path\to\kathara\bin`.
-    * You'll also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](InstallationImages/winshare.png) (note that you may have/need different drives).
+    * You'll also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](InstallationGuides/InstallationImages/winshare.png) (note that you may have/need different drives).
 * Run the installer:
   * `%NETKIT_HOME%\install` [optionally `--p4` to pre-download the P4 image].
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
