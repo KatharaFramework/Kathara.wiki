@@ -1,6 +1,6 @@
 ## [Wiki Home](Home)
 ## Manual
-### [The Wrapper](The-Wrapper)
+ * [The Wrapper](The-Wrapper)
 ## Installation Guide
  * [Linux](Linux)
  * [Windows](Windows)
