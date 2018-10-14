@@ -8,7 +8,7 @@
 2. Install Python 2.x (e.g. 2.7 and NOT 3.6).
 	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`.
 
-3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](../The-Wrapper))
+3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](The-Wrapper))
 	* if you haven't installed simply run `sudo apt install build-essential`
 
 4. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm`), that is used by default.
