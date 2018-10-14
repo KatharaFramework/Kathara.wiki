@@ -1,4 +1,4 @@
-There are many security concerns with the execution of Docker on Linux systems. It is very simple to exploit a container to do priviledge excalation and access the filesystem as root (all described in details [here](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)).
+There are many security concerns with the execution of Docker on Linux systems. It is very simple to exploit a container to do priviledge excalation and access the filesystem as root (all described in detail [here](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)).
 To allow the use of Kathará on shared computers, so that normal users can experment with computer networks, we built a wrapper that should prevent privilege escalation through Docker.
 The wrapper allows users to execute a predefined set of Docker commands and prevents the access to the host filesystem with administrative privileges.
 
