@@ -1,0 +1,21 @@
+1. Install [Docker](https://www.docker.com/).
+  
+  We suggest installing Docker from [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script) with this simple instructions:
+    * `curl -fsSL https://get.docker.com -o get-docker.sh`
+    * `sudo sh get-docker.sh`
+    * **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
+2. Install Python 2.x (e.g. 2.7 and NOT 3.6).
+	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`.
+3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](../The-Wrapper))
+  * if you haven't installed simply run `sudo apt install build-essential`
+4. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm`), that is used by default.
+  * You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
+5. Download all the files to a directory inside `/opt` (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`). 
+6. Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
+  * `export NETKIT_HOME=/opt/kathara/bin` (you can also do this permanently by adding it to `~/.bashrc` or the appropriate initialization file for your shell by executing `echo "export NETKIT_HOME=/opt/kathara/bin" >> ~/.bashrc`).
+7. Run the installer with `$NETKIT_HOME/install` 
+	* You can also specify the following options:
+		* `--p4` to pre-download the P4 image
+		* `--admin` to **remove** the wrapper (will require sudo)s. 
+8. You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
+	* `export PATH=$PATH:$NETKIT_HOME` (you can also do this permanently by adding it to `~/.bashrc` or the appropriate initialization file for your shell by executing `echo "export PATH=\$PATH:\$NETKIT_HOME" >> ~/.bashrc`).

@@ -1,0 +1,5 @@
+On linux there are security concerns with the execution of Docker. It is very simple through it to do priviledge excalation and access the filesystem as root user (all described in details [here](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)).
+If Katharà will be installed in shared computers where not all users have root access, to allow all users to use Katharà and avoid priviledge excalation we built a wrapper.
+The wrapper allows users to execute a predefined set of docker commands and prevents to access the host file system with administrative priviledges.
+
+You can choose to install Katharà with or without the wrapper. By default it installs the wrapper so you can ran Katharà without `sudo`. If you choose not to install the wrapper you'll need `sudo` before any Katharà command.
