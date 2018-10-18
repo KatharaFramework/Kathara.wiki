@@ -2,4 +2,5 @@
 2. Run `$NETKIT_HOME/lwipe` (Linux/Mac) or `%NETKIT_HOME%/lwipe` (Windows).
 3. Run `$NETKIT_HOME/install` (Linux/Mac) or `%NETKIT_HOME%/install` (Windows) using the same installation options of your previous installation. 
 
-Alternatively, if your Kathará version is higher than 0.32.0 you can replace step 2 and 3 with `$NETKIT_HOME/update` (Linux/Mac) or `%NETKIT_HOME%/update` (Windows)
+Alternatively, if your Kathará version is higher than `0.32.0` you can replace step 2 and 3 with:
+2. Run `$NETKIT_HOME/update` (Linux/Mac) or `%NETKIT_HOME%/update` (Windows)
