@@ -1,4 +1,4 @@
-* Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download) or [here](https://download.docker.com).
+* Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
 * Install Python 2.x (e.g. 2.7 and NOT 3.6). You can get it from [here](https://www.python.org/downloads).
 * (suggested) Install [XQuartz](https://www.xquartz.org/) to get **xterm** terminal emulator, that is used by default. You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
 * Download all the files to a directory of your choice (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`). 
