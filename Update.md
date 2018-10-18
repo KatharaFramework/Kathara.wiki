@@ -4,4 +4,4 @@
 
 Alternatively, if your Kathará version is higher than `0.32.0` you can replace step 2 and 3 with:
 
-2. Run `$NETKIT_HOME/update` (Linux/Mac) or `%NETKIT_HOME%/update` (Windows)
+2. Run `$NETKIT_HOME/update` (Linux/Mac) or `%NETKIT_HOME%/update` (Windows).
