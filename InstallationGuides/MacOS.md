@@ -4,8 +4,10 @@
 * Download all the files to a directory of your choice (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`). 
 * Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
   * `export NETKIT_HOME=/Users/<YOUR_USER_HOME>/kathara/bin` (you can also do this permanently by adding it to `~/.bash_profile` by executing `echo "export NETKIT_HOME=/Users/<YOUR_USER_HOME>/kathara/bin" >> ~/.bash_profile`).
-* Run the installer:
-  * `$NETKIT_HOME/install --admin` [optionally `--p4` to pre-download the P4 image]. Ignore any warning related to user groups and please be aware that `--admin` is mandatory on Mac and you also don't need a wrapper since Docker works from inside an hypervisor. There is also no need to share drives, since the user folder is already shared with the hypervisor by default. 
+* Run the installer with `$NETKIT_HOME/install` 
+	* You can also specify the following options:
+		* `--p4` to pre-download the P4 image
+		* `--admin` to **remove** the wrapper (will require sudo before each Kathará command). 
 * You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
   * `export PATH=$PATH:$NETKIT_HOME` (you can also do this permanently by adding it to `~/.bash_profile`).
 * Remember to run Docker before using Kathará.
