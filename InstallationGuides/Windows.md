@@ -2,7 +2,7 @@
 
 1. Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
 	* **NB**: On Windows 8 x64 and 10 x64 this will also download and enable Hyper-V. If you later want to use another hypervisor like VMware or Virtual Box, than you will have to disable Hyper-V and restart your PC. If you later need to use Docker or Kathará again, you'll have to re-enable Hyper-V and restart. **This will require that Virtualization technology is enabled in your system BIOS**. For more information and an example check out [this document](https://github.com/KatharaFramework/Kathara/blob/master/doc/HyperV.pdf).
-2. Install Python (2.7 OR 3.6).
+2. Install Python (2.x or 3.x).
    * You can get it from [here](https://www.python.org/downloads).
    * Make sure that Python is added to your PATH variable.
 3. Download all the files to a directory of your choice (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`).  
