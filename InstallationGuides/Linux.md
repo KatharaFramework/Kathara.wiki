@@ -5,7 +5,7 @@
 		* `sudo sh get-docker.sh`
 		* **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
 
-2. Install Python (2.7 OR 3.6).
+2. Install Python (2.x or 3.x).
 	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`.
 
 3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](The-Wrapper))
