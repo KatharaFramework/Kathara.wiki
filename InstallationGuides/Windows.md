@@ -1,6 +1,7 @@
 **This guide applies only on Windows 8 Pro and Windows 10 Pro, if you have a home version think about installing a virtual machine with linux or buying a Pro license for your PC. Technically Kathará can be configured to work with Docker-Machine, but it has not been tested.**
 
 1. Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
+	* **During the installation procedure DO NOT flag "Use Windows Containers"**, Kathará works only with default (linux) containers.
 	* **NB**: On Windows 8 x64 and 10 x64 this will also download and enable Hyper-V. If you later want to use another hypervisor like VMware or Virtual Box, than you will have to disable Hyper-V and restart your PC. If you later need to use Docker or Kathará again, you'll have to re-enable Hyper-V and restart. **This will require that Virtualization technology is enabled in your system BIOS**. For more information and an example check out [this document](https://github.com/KatharaFramework/Kathara/blob/master/doc/HyperV.pdf).
 2. Install Python (2.x or 3.x).
    * You can get it from [here](https://www.python.org/downloads).
