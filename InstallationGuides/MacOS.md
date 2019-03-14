@@ -1,7 +1,7 @@
 1. Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
 2. Install Python (2.7 or 3.x).
     * You can get it from [here](https://www.python.org/downloads).
-    * You may also need to install the `ipaddress` lib. The installer will try to do it by using `pip` by default. If you don't want to use `pip` feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option. 
+    * You may also need to install the `ipaddress` lib. The installer will try to do it by using `pip` by default. If you don't want to use `pip` feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option. To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`.
 3. (suggested) Install [XQuartz](https://www.xquartz.org/) to get **xterm** terminal emulator, that is used by default. You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`. **NB: you need to reboot your system in order to use XQuartz.**
 4. Download all the files to a directory of your choice (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`). 
 5. Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
