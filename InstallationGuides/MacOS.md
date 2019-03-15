@@ -9,8 +9,8 @@
 6. Run the installer with `$NETKIT_HOME/install` 
 	* You can also specify the following options:
 		* `--p4` to pre-download the P4 image
-		* `--admin` to **remove** the wrapper (will require sudo before each Kathará command). 
-                * `--nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
+		* `--admin` to **remove** the wrapper (will require sudo before each Kathará command).
+		* `--nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
 7. You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
     * `export PATH=$PATH:$NETKIT_HOME` (you can also do this permanently by adding it to `~/.bash_profile`).
 8. Remember to run Docker before using Kathará.
