@@ -21,6 +21,6 @@
 	* You can also specify the following options:
 		* `--p4` to pre-download the P4 image
 		* `--admin` to **remove** the wrapper (will require sudo before each Kathará command). 
-                * `--nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
+		* `--nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
 8. You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 	* `export PATH=$PATH:$NETKIT_HOME` (you can also do this permanently by adding it to `~/.bashrc` or the appropriate initialization file for your shell by executing `echo "export PATH=\$PATH:\$NETKIT_HOME" >> ~/.bashrc`).
