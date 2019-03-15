@@ -7,7 +7,7 @@
 
 2. Install Python (2.7 or 3.x).
 	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`.
-	* You may also need to install the `ipaddress` lib. The installer will try to do it by using `pip` by default if the library is not already installed. If you don't want to use `pip` feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option. To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`. 
+	* If you're using Python 2.7, you may also need to install the `ipaddress` lib (already installed in Python 3). The installer will try to do it by using `pip` by default if the library is not already installed. If you don't want to use `pip` (or if it doesn't work on your environment) feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option (for more on this check step 7). To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`. If the library is already found, the installer will automatically skip this part.
 
 3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](The-Wrapper))
 	* if you haven't installed simply run `sudo apt install build-essential`
