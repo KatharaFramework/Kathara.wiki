@@ -6,7 +6,7 @@
 2. Install Python (2.7 or 3.x).
    * You can get it from [here](https://www.python.org/downloads).
    * Make sure that Python is added to your PATH variable.
-   * You may also need to install the `ipaddress` lib. The installer will try to do it by using `pip` by default. If you don't want to use `pip` feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option. To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`.
+   * You may also need to install the `ipaddress` lib. The installer will try to do it by using `pip` by default if the library is not already installed. If you don't want to use `pip` feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option. To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`. 
 3. Download all the files to a directory of your choice (from a [release](https://github.com/KatharaFramework/Kathara/releases) or `git clone https://github.com/KatharaFramework/Kathara.git`).  
 4. Add the environment variable `NETKIT_HOME` to your system _pointing to the **bin** folder_:
 	* System > Advanced settings > Environment Variables > New > ...
