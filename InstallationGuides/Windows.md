@@ -1,6 +1,6 @@
 Kathará depends on Docker and Python. If you already have them installed you can probably skip to step 3. 
 
-**This guide applies only on Windows 8 Pro and Windows 10 _Pro_, if you have a _Home_ version you can either install a virtual machine with Linux or buy a Pro license for your PC. Technically Kathará can be configured to work with Docker-Machine on Windows _Home_, but it has not been tested.**
+**This guide applies only on Windows 8 _Professional_ and Windows 10 _Professional_, if you have a _Home_ version you can either install a virtual machine with Linux or buy a _Professional_ license for your PC. Technically Kathará can be configured to work with Docker-Machine on Windows _Home_, but it has not been tested.**
 
 1. Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
 	* **During the installation procedure DO NOT flag "Use Windows Containers"**, Kathará works only with default (linux) containers.
