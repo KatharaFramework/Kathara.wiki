@@ -1,5 +1,7 @@
 Welcome to the Kathará wiki!
 
+This wiki is still a work in progress. For more information, examples and the manual, please also refer to https://github.com/KatharaFramework/Kathara/blob/master/README.md 
+
 ## Index
 * [Wiki Home](Home)
 * Manual
