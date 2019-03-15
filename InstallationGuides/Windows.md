@@ -14,7 +14,7 @@
 5. You'll also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](InstallationGuides/InstallationImages/winshare.png) (note that you may have/need different drives).
 6. Run the installer:
 	* `%NETKIT_HOME%\install` [optionally `--p4` to pre-download the P4 image].
-        * `%NETKIT_HOME%\install --nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
+	* `%NETKIT_HOME%\install --nopip` will skip the installation of the `ipaddress` library so that you can do it manually. 
 7. You can optionally add NETKIT_HOME to your PATH, but the `NETKIT_HOME` variable is still required.
 8. Remember to run Docker before using Kathará.
 
