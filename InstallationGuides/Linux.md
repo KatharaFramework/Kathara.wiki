@@ -12,8 +12,7 @@ Kathará depends on Docker and Python. If you already have them installed you ca
 	* Keep in mind that Python 2.7 is deprecated and will reach its end on January 2020. Also the most common Linux distributions are moving to Python 3 as the default version [[1]](https://wiki.ubuntu.com/Python). 
 	* If you're using Python 2.7, you may also need to install the `ipaddress` lib (already installed in Python 3). The installer will try to do it by using `pip` by default if the library is not already installed. If you don't want to use `pip` (or if it doesn't work on your environment) feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option (for more on this check step 7). To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`. If the library is already found, the installer will automatically skip this part.
 
-3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](The-Wrapper))
-	* if you haven't installed simply run `sudo apt install build-essential`
+3. If you want to install the wrapper you'll need gcc (for more informations about the wrapper click [here](The-Wrapper)). To install it, simply run `sudo apt install build-essential`
 
 4. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm`), that is used by default.
 	* You can also specify a different terminal emulator by using the `--xterm=...` command parameter while starting a network node or a lab. It is also possible to avoid opening new terminals at all by using `--noterminals`.
