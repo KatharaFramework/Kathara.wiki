@@ -6,7 +6,7 @@
 		* **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
 
 2. Install Python (2.7 or 3.x). 
-	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`.
+	* It should be pre-installed on most Linux distributions; if it isn't, you can install it tipically with `sudo apt install python`. To install explicitly Python 3 you can tipically use `sudo apt install python3` and `alias python=python3`. To check your version use `python --version`. 
 	* Keep in mind that Python 2.7 is deprecated and will reach its end on January 2020. Also the most common Linux distributions are moving to Python 3 as the default version [[1]](https://wiki.ubuntu.com/Python). 
 	* If you're using Python 2.7, you may also need to install the `ipaddress` lib (already installed in Python 3). The installer will try to do it by using `pip` by default if the library is not already installed. If you don't want to use `pip` (or if it doesn't work on your environment) feel free to do it using any other Python package manager. You can run the installer using the `--nopip` option (for more on this check step 7). To manually install using pip, activate your environment (or stay in the default one) and run `pip install ipaddress`. If the library is already found, the installer will automatically skip this part.
 
