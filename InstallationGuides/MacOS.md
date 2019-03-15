@@ -1,3 +1,5 @@
+Kathará depends on Docker and Python. If you already have them installed you can probably skip to step 3.
+
 1. Install [Docker](https://www.docker.com/) from [here](https://www.docker.com/community-edition#/download).
 2. Install Python (2.7 or 3.x).
     * You can get it from [here](https://www.python.org/downloads).
