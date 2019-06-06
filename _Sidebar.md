@@ -1,6 +1,7 @@
 ## [Wiki Home](Home)
 ## Manual
  * [The Wrapper](The-Wrapper)
+ * [External.conf](External.conf)
 ## Installation Guide
  * [Linux](Linux)
  * [Windows](Windows)
