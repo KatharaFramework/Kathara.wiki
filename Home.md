@@ -8,6 +8,7 @@ For examples and tutorials check https://github.com/KatharaFramework/Kathara-Lab
 * [Wiki Home](Home)
 * Manual
   * [The Wrapper](The-Wrapper)
+  * [External.conf](External.conf)
 * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
 * Installation Guide
   * [Linux](Linux)
