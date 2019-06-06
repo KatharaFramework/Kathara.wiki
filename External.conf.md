@@ -19,9 +19,11 @@ vlan_id 0 and 4095 are reserved and can not be used.
 
 ## Example external.conf file:
 
-```# collision domain A NIC enp9s0
+```
+# collision domain A NIC enp9s0
 A enp9s0
 # collision domain A NIC enp9s0 ID_vlan = 20
 B enp9s0.20
 # collision domain C NIC eth1 ID_vlan = 4001
 C eth1.4001
+```
