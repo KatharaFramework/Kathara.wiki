@@ -27,7 +27,7 @@ The possible kathara command are:
 	Start a new Kathara machine
 
 * `kathara-vclean`(1)
-	Cleanup Kathara processes and configurations
+	Stop a single Kathara machine
 
 * `kathara-vconfig`(1)
 	Attach network interfaces to a running Kathara machine
