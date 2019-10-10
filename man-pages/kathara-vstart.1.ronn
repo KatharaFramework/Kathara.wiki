@@ -1,51 +1,89 @@
-kathara-vstart(1) --  A network emulation tool
+kathara-vstart(1) -- Start a new Kathara machine
 =============================================
 
 ## SYNOPSIS
 
-`kathara vstart` [<args>]
+`kathara vstart` [-h] [--noterminals | -t] -n NAME
+                      [--eth ETHS [ETHS ...]]
+                      [-e [EXEC_COMMANDS [EXEC_COMMANDS ...]]] [-M MEM]
+                      [-i IMAGE] [-H] [--xterm XTERM] [-p] [--bridged]
+                      [--port PORT] [--shell SHELL]
 
 ## DESCRIPTION
 
-Start a new Kathara machine
+The vstart command can be used to start a new machine named NAME. Names of machines must be unique for each user. Yet, different users can run machines having the same name.
 
+Without providing options, vstart starts a machine whose configuration reflects the defaults stored inside the kathara.conf file (see `kathara.conf`(5)). The options described below can be used to adjust the features of a machine upon starting it.
 
-
+Notice: unless differently stated, command line arguments (NAME) and option arguments (e.g., names of collision domains) should not contain space characters. Not complying to this causes vstart to raise an error.
 
 ## OPTIONS
 
-These options control whether output is written to file(s), standard output, or
-directly to a man pager.
+  * `-h`, `--help`
+    Show an help message and exit.
+  
+  * `--noterminals`
+    Start the machine without opening a terminal window.
 
-  * `-m`, `--man`:
-    Don't generate files, display <file>s as if man(1) were invoked on the roff
-    output file. This simulates default man behavior by piping the roff output
-    through groff(1) and the paging program specified by the `MANPAGER`
-    environment variable.
+  * `-t`, `--terminals`
+    Start the machine opening its terminal window.
 
-  * `-S`, `--server`:
-    Don't generate files, start an HTTP server at <http://localhost:1207/> and
-    serve dynamically generated HTML for the set of input <file>s. A file named
-    *example.2.ronn* is served as */example.2.html*. There's also an index page
-    at the root with links to each <file>.
+  * `-n` NAME, `--name` NAME  
+    Name of the machine to be started.
+  
+  * `--eth` ETHS [ETHS ...]
+    Set a specific interface on a collision domain.
+  
+  * `-e` [EXEC_COMMANDS [EXEC_COMMANDS ...]], `--exec` [EXEC_COMMANDS [EXEC_COMMANDS ...]]
+    Execute a specific command in the machine during startup.
 
-    The server respects the `--style` and document attribute options
-    (`--manual`, `--date`, etc.). These same options can be varied at request
-    time by giving them as query parameters: `?manual=FOO&style=dark,toc`
+  * `-M` MEM, `--mem` MEM     
+    Limit the amount of RAM available for this machine.
+  
+  * `-i` IMAGE, `--image` IMAGE
+    Run this machine with a specific Docker Image.
+  
+  * `-H`, `--no-hosthome`     
+    /hosthome dir will not be mounted inside the machine.
+  
+  * `--xterm` XTERM         
+    Set a different terminal emulator application (Unix only).
 
-    *NOTE: The builtin server is designed to assist in the process of writing
-    and styling manuals. It is in no way recommended as a general purpose web
-    server.*
+  * `-p`, `--print`
+    Check if the machine parameters are correct (dry run).
+  
+  * `--bridged`             
+    Add a bridge interface to the machine.
+  
+  * `--port` PORT
+    Choose a port number to map to the internal port 3000 of the machine.
 
-  * `--port`=<port>
-    When used with `-S`/`--server`, runs the server at the specified port instead
-    of the default port 1207.
+  * `--shell` SHELL
+    Set the shell (sh, bash, etc.) that should be used inside the machine.
 
-  * `--pipe`:
-    Don't generate files, write generated output to standard output. This is the
-    default behavior when ronn source text is piped in on standard input and no
-    <file> arguments are provided.
+## EXAMPLES
 
-  * `-o`=<directory>, `--output-dir`=<directory>:
-    Write generated files to the specified directory instead of the default
-    location.
+    kathara vstart -n pc1
+
+Start a new machine named pc1.
+
+    kathara vstart -n mypc1 -i my-image -M 128 -m /home/foo/filesystems/model-fs
+
+Start a new machine named mypc1. The machine will run using image `my-image` and will be equipped with 128 MB of RAM.
+
+    kathara vstart -n producer --eth 0:A
+    kathara vstart -n consumer --eth 0:A
+
+Start two machines named producer and consumer, which will be able to exchange data with each other by using their network interfaces eth0. Such interfaces will have to be configured with an IP address before the communication can actually take place.
+
+    kathara vstart -n router --bridged --eth 1:A
+
+Start a new machine named router. The machine will have two network interfaces. Interface eth0 will be connected to the host network. Interface eth1 will be attached to the virtual collision domain named A and will have to be configured by hand inside the virtual machine (for example, by using ifconfig).
+
+    kathara vstart -n test --eth 0:A --eth 1:B -p
+
+Instead of actually starting a machine, checks if the passed machine parameters are correct.
+
+    kathara vstart -n conTest --xterm=gnome-terminal
+
+Start a machine named conTest which uses the gnome-terminal terminal.
