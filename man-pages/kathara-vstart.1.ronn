@@ -97,7 +97,7 @@ If you want to contact the mantainers (in private) please write to the [Kathara 
 
 ## AUTHORS
 
-Kathara was born from a redesign of Netkit. In its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
+Kathara was born from a redesign of Netkit. Its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
 
 People involved across time also include:
 

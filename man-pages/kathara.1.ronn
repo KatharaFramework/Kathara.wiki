@@ -64,7 +64,7 @@ The possible kathara command are:
 
 ## FILES
 
-Kathara stores its default configuration settings inside a file named `kathara.conf`. This file is placed in the `~/.config` folder. If it does not exist at first run, Kathara will create it with default settings. See `kathara.conf`(5) for information about the location of this file and a description of its format.
+Kathara stores its default configuration settings inside a file named `kathara.conf`. This file is placed in the `~/.config` folder. If it does not exist when Kathara is launched for the first time, it will be created with default settings. See `kathara.conf`(5) for information about the location of this file and a description of its format.
 
 ## REPORTING BUGS
 
@@ -73,7 +73,7 @@ If you want to contact the mantainers (in private) please write to the [Kathara 
 
 ## AUTHORS
 
-Kathara was born from a redesign of Netkit. In its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
+Kathara was born from a redesign of Netkit. Its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
 
 People involved across time also include:
 
