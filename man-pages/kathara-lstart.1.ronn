@@ -1,0 +1,54 @@
+kathara-lstart(1) --  Start a Kathara lab
+=============================================
+
+## SYNOPSIS
+
+`kathara lstart` [-h] [-n | -t] [-d DIRECTORY] [-F] [-l]  
+    [-o [OPTIONS [OPTIONS ...]]] [--xterm XTERM] [--print]  
+    [-H] [-c COUNTER]  
+    [machine_name [machine_name ...]]
+
+
+## DESCRIPTION
+
+In order to ease setting up complex network experiences with Kathara it is possible to completely describe them into special configuration files, so that the experience can later be started with a single command as if it were a virtual network ``laboratory''.
+
+The `lstart` command can be used to achieve this purpose. In particular, it starts a set of virtual machines that are part of a Kathara lab and configures them according to the parameters contained in the lab description.
+By default, all the virtual machines that make up the lab are started. If a list of machine_names is provided, then only virtual machines with a matching name and that are part of the lab are started.
+
+The configuration of a Kathara lab consists of some files and directories whose names, locations and contents are described in the section below.
+
+## OPTIONS
+
+* `-h`, `--help`
+    Show an help message and exit.
+
+* `-n`, `--noterminals`
+    Start the lab without opening terminal windows.
+
+* `-t`, `--terminals`
+    Start the lab opening terminal windows.
+
+* `-d` DIRECTORY, `--directory` DIRECTORY
+    Specify the folder containing the lab.
+
+* `-F`, `--force-lab`
+    Force the lab to start without a lab.conf or lab.dep file.
+  
+* `-l`, `--list`
+    Show a list of running machines after the lab has been started.
+
+* `-o` [OPTIONS [OPTIONS ...]], `--pass` [OPTIONS [OPTIONS ...]]
+    Pass options to vstart. Options should be a list of double quoted strings, like '--pass "mem=64m" "image=kathara/netkit_base"'.
+
+* `--xterm` XTERM
+    Set a different terminal emulator application (Unix only).
+
+* `--print`
+    Open the lab.conf file and check if it is correct (dry run).
+
+* `-H`, `--no-hosthome`
+    /hosthome dir will not be mounted inside the machine.
+
+* `-c` COUNTER, `--counter` COUNTER
+    Start from a specific network counter (overrides whatever was previously initialized).
