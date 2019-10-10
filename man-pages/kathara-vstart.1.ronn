@@ -3,11 +3,13 @@ kathara-vstart(1) -- Start a new Kathara machine
 
 ## SYNOPSIS
 
-`kathara vstart` [-h] [--noterminals | -t] -n NAME
-                      [--eth ETHS [ETHS ...]]
-                      [-e [EXEC_COMMANDS [EXEC_COMMANDS ...]]] [-M MEM]
-                      [-i IMAGE] [-H] [--xterm XTERM] [-p] [--bridged]
-                      [--port PORT] [--shell SHELL]
+`kathara vstart` 
+
+    [-h] [--noterminals | -t] -n NAME
+    [--eth ETHS [ETHS ...]]
+    [-e [EXEC_COMMANDS [EXEC_COMMANDS ...]]] [-M MEM]
+    [-i IMAGE] [-H] [--xterm XTERM] [-p] [--bridged]
+    [--port PORT] [--shell SHELL]
 
 ## DESCRIPTION
 
@@ -19,46 +21,46 @@ Notice: unless differently stated, command line arguments (NAME) and option argu
 
 ## OPTIONS
 
-  * `-h`, `--help`
+* `-h`, `--help`
     Show an help message and exit.
   
-  * `--noterminals`
+* `--noterminals`
     Start the machine without opening a terminal window.
 
-  * `-t`, `--terminals`
+* `-t`, `--terminals`
     Start the machine opening its terminal window.
 
-  * `-n` NAME, `--name` NAME  
+* `-n` NAME, `--name` NAME  
     Name of the machine to be started.
-  
-  * `--eth` ETHS [ETHS ...]
+
+* `--eth` ETHS [ETHS ...]
     Set a specific interface on a collision domain.
   
-  * `-e` [EXEC_COMMANDS [EXEC_COMMANDS ...]], `--exec` [EXEC_COMMANDS [EXEC_COMMANDS ...]]
+* `-e` [EXEC_COMMANDS [EXEC_COMMANDS ...]], `--exec` [EXEC_COMMANDS [EXEC_COMMANDS ...]]
     Execute a specific command in the machine during startup.
 
-  * `-M` MEM, `--mem` MEM     
+* `-M` MEM, `--mem` MEM     
     Limit the amount of RAM available for this machine.
   
-  * `-i` IMAGE, `--image` IMAGE
+* `-i` IMAGE, `--image` IMAGE
     Run this machine with a specific Docker Image.
   
-  * `-H`, `--no-hosthome`     
+* `-H`, `--no-hosthome`     
     /hosthome dir will not be mounted inside the machine.
   
-  * `--xterm` XTERM         
+* `--xterm` XTERM         
     Set a different terminal emulator application (Unix only).
 
-  * `-p`, `--print`
+* `-p`, `--print`
     Check if the machine parameters are correct (dry run).
   
-  * `--bridged`             
+* `--bridged`             
     Add a bridge interface to the machine.
   
-  * `--port` PORT
+* `--port` PORT
     Choose a port number to map to the internal port 3000 of the machine.
 
-  * `--shell` SHELL
+* `--shell` SHELL
     Set the shell (sh, bash, etc.) that should be used inside the machine.
 
 ## EXAMPLES
@@ -84,6 +86,32 @@ Start a new machine named router. The machine will have two network interfaces. 
 
 Instead of actually starting a machine, checks if the passed machine parameters are correct.
 
-    kathara vstart -n conTest --xterm=gnome-terminal
+    kathara vstart -n terminal_test --xterm=gnome-terminal
 
-Start a machine named conTest which uses the gnome-terminal terminal.
+Start a machine named terminal_test which uses the gnome-terminal terminal.
+
+## REPORTING BUGS
+
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
+If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+
+## AUTHORS
+
+Kathara was born from a redesign of Netkit. In its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
+
+People involved across time also include:
+
++  Giuseppe Di Battista
++  Maurizio Patrignani
++  Maurizio Pizzonia
++  Massimo Rimondini
++  Gabriele Lospoto
+
+## COPYRIGHT
+
+Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
+
+## SEE ALSO
+
+`vclean`(1), `vconfig`(1), `kathara.conf`(5)

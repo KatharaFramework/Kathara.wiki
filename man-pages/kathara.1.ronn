@@ -66,10 +66,10 @@ The possible kathara command are:
 
 Kathara stores its default configuration settings inside a file named `kathara.conf`. This file is placed in the `~/.config` folder. If it does not exist at first run, Kathara will create it with default settings. See `kathara.conf`(5) for information about the location of this file and a description of its format.
 
-## BUGS
+## REPORTING BUGS
 
 Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact in private the mantainers please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
 
 ## AUTHORS
 
