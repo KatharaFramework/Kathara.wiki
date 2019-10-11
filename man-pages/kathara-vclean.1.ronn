@@ -1,0 +1,50 @@
+kathara-vclean(1) -- Stop a single Kathara machine
+=============================================
+
+## SYNOPSIS
+
+`kathara vclean` [-h] -n NAME
+
+## DESCRIPTION
+
+The vclean command can be used to gracefully shutdown a running machine. NAME is the name of a machine.
+
+## OPTIONS
+
+* `-h`, `--help`
+    Show an help message and exit.
+
+* `-n` NAME, `--name` NAME  
+    Name of the machine to be cleaned.
+
+## EXAMPLES
+
+    kathara vclean -n pc1
+
+Stop a running machine named pc1.
+
+## REPORTING BUGS
+
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
+If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+
+## AUTHORS
+
+Kathara was born from a redesign of Netkit. Its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
+
+People involved across time also include:
+
++  Giuseppe Di Battista
++  Maurizio Patrignani
++  Maurizio Pizzonia
++  Massimo Rimondini
++  Gabriele Lospoto
+
+## COPYRIGHT
+
+Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
+
+## SEE ALSO
+
+`vstart`(1), `vconfig`(1)
