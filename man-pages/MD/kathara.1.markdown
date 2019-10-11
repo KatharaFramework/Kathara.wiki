@@ -9,15 +9,19 @@ kathara(1) -- A network emulation tool
 
 Kathara is a network emulation tool.
 
-It is an implementation of the notorious [Netkit](https://github.com/maxonthegit/netkit-core) using Python and Docker. 10 times faster than Netkit and more than 100 times lighter, the framework has the performances to run in production.
+It is an implementation of the notorious [Netkit](https://github.com/maxonthegit/netkit-core) using Python.  
+Ten times faster than Netkit and more than 100 times lighter, the framework has the performances to run in production.
 
-Within the Kathara environment each network device, called machine, is implemented by a container, and interconnection links are emulated by using virtual networks.
+Within the Kathara environment each network device, called machine, is implemented by a container, and each interconnection link is emulated by using a virtual network.
 
 Each machine can be configured to have an arbitrary number of (virtual) network interfaces.
 
-By default, machines use a Docker image which includes network oriented software such as routing daemons (RIP, OSPF, etc.), an HTTP server, firewalling utilities (iptables), diagnostic tools (ping, traceroute, tcpdump, etc.), and other applications (such as SDN and P4). By configuring the appropriate software, it is possible to make a machine behave as a specific network device (e.g., a router).
+By default, machines use a Docker Image which includes network oriented software such as routing daemons (RIP, OSPF, etc.), an HTTP server, firewalling utilities (iptables(8)), diagnostic tools (ping(1), traceroute(1), tcpdump(1), etc.).  
+By configuring the appropriate software, it is possible to emulate with a machine a specific network device (e.g., a router).  
+Other applications (such as SDN and P4) can be added using custom Docker Images.
 
-Kathara provides you with two alternative interfaces to start and configure machines. A set of `v'-prefixed commands (vstart, vclean, vconfig), which allow to start and manage single machines while providing finegrained control on their configuration, a set of `l'-prefixed commands (lstart, lclean, linfo, lrestart, ltest), which ease setting up preconfigured network laboratories consisting of several machines, and a set of global commands (connect, info, wipe, settings, check). 
+
+Kathara provides two alternative interfaces to start and configure machines. A set of `v`-prefixed commands (vstart, vclean, vconfig), that allow to start and manage single machines while providing finegrained control on their configuration, a set of `l`-prefixed commands (lstart, lclean, linfo, lrestart, ltest), that ease setting up preconfigured network laboratories consisting of several machines, and a set of global commands (connect, info, wipe, settings, check). 
 
 ## KATHARA COMMANDS
 
@@ -64,28 +68,29 @@ The possible kathara command are:
 
 ## FILES
 
-Kathara stores its default configuration settings inside a file named `kathara.conf`. This file is placed in the `~/.config` folder. If it does not exist when Kathara is launched for the first time, it will be created with default settings. See `kathara.conf`(5) for information about the location of this file and a description of its format.
+Kathara stores its default configuration settings inside a file named `kathara.conf`. This file is placed in the `~/.config` folder. If it does not exist when Kathara is launched, it will be created with default settings. See `kathara.conf`(5) for information about the location of this file and a description of its format.
 
 ## REPORTING BUGS
 
-Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+Report bugs opening an issue on the [official GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.  
+Issues which are security relevant should be disclosed privately to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.  
+When reporting a bug, remember to write used commands, eventually attach your lab, and include the output of `kathara-check`(1) in order to make possible to reproduce the bug.
 
 ## AUTHORS
 
-Kathara was born from a redesign of Netkit. Its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently is mantained by Lorenzo Ariemma and Mariano Scazzariello.
+Kathara was born from Netkit. Its first version was developed by Gaetano Bonofiglio and Veronica Iovinella. Currently it is mantained by Lorenzo Ariemma and Mariano Scazzariello.
 
-People involved across time also include:
+People involved also include:
 
 +  Giuseppe Di Battista
++  Gabriele Lospoto
 +  Maurizio Patrignani
 +  Maurizio Pizzonia
 +  Massimo Rimondini
-+  Gabriele Lospoto
 
 ## COPYRIGHT
 
-Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.  
 This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
 
 ## SEE ALSO
@@ -120,3 +125,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[ping(1)]: https://man.cx/ping(1)
+[traceroute(1)]: https://man.cx/traceroute(1)
+[tcpdump(1)]: https://man.cx/tcpdump(1)
+[iptables(8)]: https://man.cx/iptables(8)

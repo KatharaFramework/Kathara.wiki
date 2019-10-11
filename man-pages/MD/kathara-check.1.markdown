@@ -7,24 +7,34 @@ kathara-check(1) -- Check your system environment
 
 ## DESCRIPTION
 
-The check command can be used to check your system environment. It run some test to verify if your environment has problems, then print some version numbers to be used when reporting bugs.
+Checks your system environment. It runs some tests to verify if your environment has problems, then prints out some version numbers to be used when reporting bugs.
 
 ## OPTIONS
 
-* `-h`, `--help`
+* `-h`, `--help`  
     Show an help message and exit.
 
 ## EXAMPLES
 
     kathara check
 
-Stop a running machine named pc1.
+Should give an output like this:
+
+	*	Current Manager is: `<var>your_manager_name</var>` 
+	*	Manager version is: `<var>your_manager_version</var>`
+	*	Trying to run `Hello World` container...
+	*	Container run successfully.
+	*	Python version is: `<var>python_version_used</var>`
+	*	Kathara version is: `<var>kathara_version</var>`
+
+**NOTE:** If you are using the released version, the Python version could be different from the one installed in your system because it is packed into the Kathara binary.
+
 
 ## REPORTING BUGS
 
-Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
-When reporting a bug remember to add the output of `kathara-check`(1) in order to communicate also your environment versions.
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.  
+Issues which are security relevant should be disclosed privately to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.  
+When reporting a bug remember to write used commands, eventually attach your lab, and include the output of `kathara-check`(1) in order to make possible to reproduce the bug.
 
 ## AUTHORS
 
@@ -74,3 +84,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[ping(1)]: https://man.cx/ping(1)
+[traceroute(1)]: https://man.cx/traceroute(1)
+[tcpdump(1)]: https://man.cx/tcpdump(1)
+[iptables(8)]: https://man.cx/iptables(8)

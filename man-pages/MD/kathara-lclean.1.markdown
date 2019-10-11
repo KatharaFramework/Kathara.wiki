@@ -7,7 +7,8 @@ kathara-lclean(1) -- Stop a Kathara lab
 
 ## DESCRIPTION
 
-The lclean command can be used to gracefully shutdown a running lab. By default, lclean stops all the machines of the lab. If a list of MACHINE_NAMEs is provided, then only machines with a matching name and that are part of the lab will be halted. 
+Gracefully shuts down a running lab.  
+By default, stops all the machines of the lab. If a list of MACHINE_NAMEs is provided, then only machines with a matching name and that are part of the lab will be halted. 
 
 ## OPTIONS
 
@@ -17,13 +18,15 @@ The lclean command can be used to gracefully shutdown a running lab. By default,
 * `-d` DIRECTORY, `--directory` DIRECTORY  
 	Specify the folder containing the lab.
 
-	Cleans the Kathara lab that is located inside DIRECTORY. If no `-d` option is provided, lclean assumes that the lab is located in the current directory.
+	Cleans the Kathara lab that is located inside DIRECTORY.  
+	If no `-d` option is provided, assume the lab is located in the current directory.
 
 
 ## REPORTING BUGS
 
-Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.  
+Issues which are security relevant should be disclosed privately to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.  
+When reporting a bug remember to write used commands, eventually attach your lab, and include the output of `kathara-check`(1) in order to make possible to reproduce the bug.
 
 ## AUTHORS
 
@@ -72,3 +75,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[ping(1)]: https://man.cx/ping(1)
+[traceroute(1)]: https://man.cx/traceroute(1)
+[tcpdump(1)]: https://man.cx/tcpdump(1)
+[iptables(8)]: https://man.cx/iptables(8)

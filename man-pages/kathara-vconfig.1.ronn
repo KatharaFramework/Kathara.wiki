@@ -7,7 +7,7 @@ kathara-vconfig(1) -- Attach network interfaces to a running Kathara machine
 
 ## DESCRIPTION
 
-The vconfig command can be used to attach network interfaces to running machines "on the fly". The affected machine is identified by MACHINE_NAME, which is the name of a running machine. 
+Attach network interfaces to running machines "on the fly". The affected machine is identified by MACHINE_NAME, which is the name of a running machine. 
 
 ## OPTIONS
 
@@ -18,18 +18,21 @@ The vconfig command can be used to attach network interfaces to running machines
     Name of the machine to be connected on desired collision domains.
 
 * `--eth` CD [CD ...]  
+	Specify the collision domain for an interface.
+
     Equip the machine with an additional network interface attached to a (virtual) collision domain whose name is CD. The number of the resulting network interface is generated incrementing the last network interface number of the machine.
 
 ## EXAMPLES
 
-    kathara vconfig -n pc1 --eth C D
+    kathara vconfig -n pc1 --eth X Y
 
-Two new interfaces will be added to the machine pc1: the first one will be attached to the collision domain named C, while the other one to the collision domain named D. Both the interfaces will have to be configured by hand inside the machine (for example, by using ifconfig).
+Two new interfaces will be added to the machine pc1: the first one will be attached to the collision domain named X, while the other one to the collision domain named Y. Both the interfaces will have to be configured by hand inside the machine (for example, by using ifconfig).
 
 ## REPORTING BUGS
 
-Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.  
+Issues which are security relevant should be disclosed privately to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.  
+When reporting a bug remember to write used commands, eventually attach your lab, and include the output of `kathara-check`(1) in order to make possible to reproduce the bug.
 
 ## AUTHORS
 

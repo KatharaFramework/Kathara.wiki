@@ -11,7 +11,7 @@ kathara-lrestart(1) --  Restart a Kathara lab
 
 ## DESCRIPTION
 
-The `restart` command is used to restart a Kathara lab. It simply wraps a call to `kathara-lclean`(1) and then `kathara-lstart`(1). It has mainly the same options of `lstart` with the lack of some now useless options (e.g. `--print`).
+Restarts a Kathara lab. It simply wraps a call to `kathara-lclean`(1) and then `kathara-lstart`(1). Mainly it has the same options of `lstart` with the lack of some options (e.g. `--print`).
 
 ## OPTIONS
 
@@ -19,26 +19,29 @@ The `restart` command is used to restart a Kathara lab. It simply wraps a call t
     Show an help message and exit.
 
 * `--noterminals`
-    Start the machine without opening a terminal window. Overrides the default setting specified in `kathara.conf`(5) file.
+    Start the lab machines without opening terminal windows. Override the default setting specified in `kathara.conf`(5) file.
 
 * `-t`, `--terminals`
-    Start the machine opening its terminal window. Overrides the default setting specified in `kathara.conf`(5) file.
+    Start the lab machines opening their terminal windows. Override the default setting specified in `kathara.conf`(5) file.
 
 * `-d` DIRECTORY, `--directory` DIRECTORY  
     Specify the folder containing the lab.
 
-    Start the Kathara lab that is located inside DIRECTORY. If no `-d` option is provided, lstart assumes that the lab is located in the current directory.
+    Restart the Kathara lab that is located inside DIRECTORY.  
+    If no `-d` option is provided, assume the lab is located in the current directory.
 
 * `-F`, `--force-lab`  
     Force the lab to start without a lab.conf or lab.dep file.
 
-    As a native behaviour, Kathara starts a virtual machine for each directory that it finds in a designed path, by default the current directory. In order to prevent the user from accidentally starting random machines from a directory that does not contain a lab, lstart requires the presence of at least a `kathara-lab.conf`(5) or a `kathara-lab.dep`(5) file in the affected directory. If these files are not required for your setting, and you still want to launch your lab without creating either one, you can use this option to convince Kathara that a certain directory is indeed a lab.
+    As a native behaviour, Kathara starts a machine for each directory that it finds in a designated path, by default the current directory. In order to prevent the user from accidentally starting random machines from a directory that does not contain a lab, lstart requires the presence of the `kathara-lab.conf`(5) file in the affected directory. If this file is not required for your setting, and you still want to launch your lab without creating it, you can use this option to force Kathara starting a lab in the affected directory.
   
 * `-l`, `--list`  
-    Show a list of running machines after the lab has been started.
+    Show informarion about running machines after the lab has been started.
 
 * `-o` [OPTIONS [OPTIONS ...]], `--pass` [OPTIONS [OPTIONS ...]]  
-    Pass options to vstart. Options should be a list of double quoted strings, like '--pass "mem=64m" "image=kathara/netkit_base"'.
+    Apply options to all machines of a lab during startup.
+
+    Should be a list of double quoted strings, like `--pass "mem=64m" "image=kathara/netkit_base"`.
 
 * `--xterm` XTERM  
     Set a different terminal emulator application (Unix only). As an example: `gnome-terminal`(1). Overrides the default setting specified in `kathara.conf`(5) file.
@@ -51,8 +54,9 @@ The `restart` command is used to restart a Kathara lab. It simply wraps a call t
 
 ## REPORTING BUGS
 
-Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.
-If you want to contact the mantainers (in private) please write to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.
+Report bugs opening an issue on the [offial GitHub repository](https://github.com/KatharaFramework/Kathara) where the development and maintenance is primarily done.  
+Issues which are security relevant should be disclosed privately to the [Kathara mailing list](mailto:contact@kathara.org). You do not have to be subscribed to the list to send a message there.  
+When reporting a bug remember to write used commands, eventually attach your lab, and include the output of `kathara-check`(1) in order to make possible to reproduce the bug.
 
 ## AUTHORS
 
@@ -101,3 +105,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[ping(1)]: https://man.cx/ping(1)
+[traceroute(1)]: https://man.cx/traceroute(1)
+[tcpdump(1)]: https://man.cx/tcpdump(1)
+[iptables(8)]: https://man.cx/iptables(8)
