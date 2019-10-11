@@ -42,9 +42,9 @@ People involved across time also include:
 
 ## COPYRIGHT
 
-Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+Copyright © 2017-2019 License GPLv3+: [GNU GPL](http://gnu.org/licenses/gpl.html) version 3 or later.
 This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
 
 ## SEE ALSO
 
-`vstart`(1), `vconfig`(1)
+`kathara-vstart`(1), `kathara-vconfig`(1)

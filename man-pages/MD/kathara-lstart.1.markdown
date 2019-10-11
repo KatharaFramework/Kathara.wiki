@@ -6,15 +6,15 @@ kathara-lstart(1) --  Start a Kathara lab
 `kathara lstart` [-h] [-n | -t] [-d DIRECTORY] [-F] [-l]  
     [-o [OPTIONS [OPTIONS ...]]] [--xterm XTERM] [--print]  
     [-H] [-c COUNTER]  
-    [machine_name [machine_name ...]]
+    [MACHINE_NAME [MACHINE_NAME ...]]
 
 
 ## DESCRIPTION
 
 In order to ease setting up complex network experiences with Kathara it is possible to completely describe them into special configuration files, so that the experience can later be started with a single command as if it were a virtual network 'laboratory'.
 
-The `lstart` command can be used to achieve this purpose. In particular, it starts a set of virtual machines that are part of a Kathara lab and configures them according to the parameters contained in the lab description.
-By default, all the virtual machines that make up the lab are started. If a list of machine_names is provided, then only virtual machines with a matching name and that are part of the lab are started.
+The `lstart` command can be used to achieve this purpose. In particular, it starts a set of machines that are part of a Kathara lab and configures them according to the parameters contained in the lab description.
+By default, all the machines that make up the lab are started. If a list of MACHINE_NAMEs is provided, then only machines with a matching name and that are part of the lab are started.
 
 The configuration of a Kathara lab consists of some files and directories whose names, locations and contents are described in the section below.
 
@@ -23,11 +23,11 @@ The configuration of a Kathara lab consists of some files and directories whose 
 * `-h`, `--help`  
     Show an help message and exit.
 
-* `-n`, `--noterminals`  
-    Start the lab without opening terminal windows.
+* `--noterminals`
+    Start the machine without opening a terminal window. Overrides the default setting specified in `kathara.conf`(5) file.
 
-* `-t`, `--terminals`  
-    Start the lab opening terminal windows.
+* `-t`, `--terminals`
+    Start the machine opening its terminal window. Overrides the default setting specified in `kathara.conf`(5) file.
 
 * `-d` DIRECTORY, `--directory` DIRECTORY  
     Specify the folder containing the lab.
@@ -46,13 +46,13 @@ The configuration of a Kathara lab consists of some files and directories whose 
     Pass options to vstart. Options should be a list of double quoted strings, like '--pass "mem=64m" "image=kathara/netkit_base"'.
 
 * `--xterm` XTERM  
-    Set a different terminal emulator application (Unix only).
+    Set a different terminal emulator application (Unix only). As an example: `gnome-terminal`(1). Overrides the default setting specified in `kathara.conf`(5) file.
 
 * `--print`  
     Open the lab.conf file and check if it is correct (dry run).
 
 * `-H`, `--no-hosthome`  
-    /hosthome dir will not be mounted inside the machine.
+    By default, the home directory of the current user is made available for reading/writing inside the machine under the special directory `/hosthome`. This option disables this behaviour, thus not making the host filesystem accessible from inside the machine. Overrides the default setting specified in `kathara.conf`(5) file. 
 
 * `-c` COUNTER, `--counter` COUNTER  
     Start from a specific network counter (overrides whatever was previously initialized).
@@ -76,7 +76,7 @@ People involved across time also include:
 
 ## COPYRIGHT
 
-Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+Copyright © 2017-2019 License GPLv3+: [GNU GPL](http://gnu.org/licenses/gpl.html) version 3 or later.
 This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
 
 ## SEE ALSO

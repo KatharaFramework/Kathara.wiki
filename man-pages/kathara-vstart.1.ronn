@@ -13,7 +13,7 @@ kathara-vstart(1) -- Start a new Kathara machine
 
 The vstart command can be used to start a new machine named NAME. Names of machines must be unique for each user. Yet, different users can run machines having the same name.
 
-Without providing options, vstart starts a machine whose configuration reflects the defaults stored inside the kathara.conf file (see `kathara.conf`(5)). The options described below can be used to adjust the features of a machine upon starting it.
+Without providing options, vstart starts a machine whose configuration reflects the defaults stored inside the `kathara.conf`(5) file. The options described below can be used to adjust the features of a machine upon starting it.
 
 Notice: unless differently stated, command line arguments (NAME) and option arguments (e.g., names of collision domains) should not contain space characters. Not complying to this causes vstart to raise an error.
 
@@ -40,28 +40,28 @@ Notice: unless differently stated, command line arguments (NAME) and option argu
     Run a specific command inside the machine during the boot phase. EXEC_COMMANDS are shell commands.
 
 * `-M` MEM, `--mem` MEM     
-    Set the amount of available RAM inside the machine to MEM. If you set this option, the minimum allowed value is 4m (4 megabyte).
+    Set the amount of available RAM inside the machine to MEM. If it is not set, the machine could use as much RAM as the docker daemon can use. If you set this option, the minimum allowed value is 4m (4 megabyte).
   
 * `-i` IMAGE, `--image` IMAGE
-    Run this machine with a specific Docker Image.
+    Run this machine with a specific Docker Image. This Docker Image could be in the local repository or on the Docker Hub. Overrides the default setting specified in `kathara.conf`(5) file.
   
 * `-H`, `--no-hosthome`     
-    By default, the home directory of the current user is made available for reading/writing inside the machine under the special directory `/hosthome`. This option disables this behaviour, thus not making the host filesystem accessible from inside the machine. 
+    By default, the home directory of the current user is made available for reading/writing inside the machine under the special directory `/hosthome`. This option disables this behaviour, thus not making the host filesystem accessible from inside the machine. Overrides the default setting specified in `kathara.conf`(5) file. 
   
 * `--xterm` XTERM         
-    Set a different terminal emulator application (Unix only). As an example: `gnome-terminal`(1).
+    Set a different terminal emulator application (Unix only). As an example: `gnome-terminal`(1). Overrides the default setting specified in `kathara.conf`(5) file.
 
 * `-p`, `--print`
     Check if the machine parameters are correct (dry run).
   
 * `--bridged`             
-    Connect the machine to the host network by adding an additional network interface.
+    Connect the machine to the host network by adding an additional network interface. This interface will be connected to the host network through a NAT connection.
   
 * `--port` PORT
     Choose a TCP PORT number to map to the internal port 3000 of the machine.
 
 * `--shell` SHELL
-    Set the shell (sh, bash, etc.) that should be used inside the machine.
+    Set the shell (sh, bash, etc.) that should be used inside the machine when opening terminals. The requested shell must be installed inside the machine. If the command is started with `--noterminals` or the default behaviour in `kathara.conf`(5) file is to not open terminals, this parameter is ignored. Overrides the default setting specified in `kathara.conf`(5) file.
 
 ## EXAMPLES
 
@@ -69,9 +69,9 @@ Notice: unless differently stated, command line arguments (NAME) and option argu
 
 Start a new machine named pc1.
 
-    kathara vstart -n mypc1 -i my-image -M 128 -m /home/foo/filesystems/model-fs
+    kathara vstart -n mypc1 -i my-image -M 128M
 
-Start a new machine named mypc1. The machine will run using image `my-image` and will be equipped with 128 MB of RAM.
+Start a new machine named mypc1. The machine will run using local image `my-image` and will be equipped with 128 MB of RAM.
 
     kathara vstart -n producer --eth 0:A
     kathara vstart -n consumer --eth 0:A
@@ -82,7 +82,7 @@ Start two machines named producer and consumer, which will be able to exchange d
 
 Start a new machine named router. The machine will have two network interfaces. Interface eth0 will be attached to the virtual collision domain named A and will have to be configured by hand inside the machine (for example, by using ifconfig). Interface eth1 will be connected to the host network through a NAT connection.
 
-    kathara vstart -n test --eth 0:A --eth 1:B -p
+    kathara vstart -n test --eth 0:A 1:B -p
 
 Instead of actually starting a machine, checks if the passed machine parameters are correct.
 
@@ -109,7 +109,7 @@ People involved across time also include:
 
 ## COPYRIGHT
 
-Copyright © 2017-2019 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+Copyright © 2017-2019 License GPLv3+: [GNU GPL](http://gnu.org/licenses/gpl.html) version 3 or later.
 This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
 
 ## SEE ALSO

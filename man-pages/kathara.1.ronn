@@ -36,7 +36,7 @@ The possible kathara command are:
 	Start a Kathara lab
 
 * `kathara-lclean`(1)
-	Stop and clean a Kathara lab
+	Stop a Kathara lab
 
 * `kathara-linfo`(1)
 	Show information about a Kathara lab
