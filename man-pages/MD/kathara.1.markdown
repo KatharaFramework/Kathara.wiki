@@ -3,7 +3,7 @@ kathara(1) -- A network emulation tool
 
 ## SYNOPSIS
 
-`kathara` [-h] [-v] <var>command</var> [<var>args</var>]
+`kathara` [`-h`] [`-v`] <var>command</var> [<var>args</var>]
 
 ## DESCRIPTION
 

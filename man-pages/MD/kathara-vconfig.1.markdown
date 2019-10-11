@@ -3,18 +3,18 @@ kathara-vconfig(1) -- Attach network interfaces to a running Kathara machine
 
 ## SYNOPSIS
 
-`kathara vconfig` [-h] -n NAME --eth CD [CD ...]
+`kathara vconfig` [`-h`] `-n` <var>MACHINE_NAME</var> `--eth` <var>CD</var> [<var>CD</var> ...]
 
 ## DESCRIPTION
 
-The vconfig command can be used to attach network interfaces to running machines "on the fly". The affected machine is identified by NAME, which is the name of a running machine. 
+The vconfig command can be used to attach network interfaces to running machines "on the fly". The affected machine is identified by MACHINE_NAME, which is the name of a running machine. 
 
 ## OPTIONS
 
 * `-h`, `--help`  
     Show an help message and exit.
 
-* `-n` NAME, `--name` NAME  
+* `-n` MACHINE_NAME, `--name` MACHINE_NAME  
     Name of the machine to be connected on desired collision domains.
 
 * `--eth` CD [CD ...]  
@@ -50,7 +50,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara-vstart`(1), `kathara-vclean`(1)
+`kathara`(1), `kathara-vstart`(1), `kathara-vclean`(1)
 
 [SYNOPSIS]: #SYNOPSIS "SYNOPSIS"
 [DESCRIPTION]: #DESCRIPTION "DESCRIPTION"

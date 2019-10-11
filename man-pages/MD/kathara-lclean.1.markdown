@@ -3,7 +3,7 @@ kathara-lclean(1) -- Stop a Kathara lab
 
 ## SYNOPSIS
 
-`kathara lclean` [-h] [-d DIRECTORY] [MACHINE_NAME [MACHINE_NAME ...]]
+`kathara lclean` [`-h`] [`-d` <var>DIRECTORY</var>] [<var>MACHINE_NAME</var> [<var>MACHINE_NAME</var> ...]]
 
 ## DESCRIPTION
 
@@ -44,7 +44,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara-lstart`(1), `kathara-lrestart`(1), `kathara-linfo`(1), `kathara-lab.conf`(5)
+`kathara`(1), `kathara-lstart`(1), `kathara-lrestart`(1), `kathara-linfo`(1), `kathara-lab.conf`(5)
 
 [SYNOPSIS]: #SYNOPSIS "SYNOPSIS"
 [DESCRIPTION]: #DESCRIPTION "DESCRIPTION"

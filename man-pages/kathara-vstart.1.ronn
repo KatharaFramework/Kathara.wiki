@@ -3,19 +3,20 @@ kathara-vstart(1) -- Start a new Kathara machine
 
 ## SYNOPSIS
 
-`kathara vstart` [-h] [--noterminals | -t] -n NAME  
-    [--eth N:CD [N:CD ...]]  
-    [-e [EXEC_COMMANDS [EXEC_COMMANDS ...]]] [-M MEM]  
-    [-i IMAGE] [-H] [--xterm XTERM] [-p] [--bridged]  
-    [--port PORT] [--shell SHELL]
+`kathara vstart`
+>           [`-h`] [`--noterminals` | `-t`] `-n` <MACHINE_NAME>  
+>           [`--eth` <N:CD> [<N:CD> ...]]  
+>           [`-e` [<EXEC_COMMANDS> [<EXEC_COMMANDS> ...]]] [`-M` <MEM>]  
+>           [`-i` <IMAGE>] [`-H`] [`--xterm` <XTERM>] [`--print`] [`--bridged`]  
+>           [`--port` <PORT>] [`--shell` <SHELL>]
 
 ## DESCRIPTION
 
-The vstart command can be used to start a new machine named NAME. Names of machines must be unique for each user. Yet, different users can run machines having the same name.
+The vstart command can be used to start a new machine named MACHINE_NAME. Names of machines must be unique for each user. Yet, different users can run machines having the same name.
 
 Without providing options, vstart starts a machine whose configuration reflects the defaults stored inside the `kathara.conf`(5) file. The options described below can be used to adjust the features of a machine upon starting it.
 
-Notice: unless differently stated, command line arguments (NAME) and option arguments (e.g., names of collision domains) should not contain space characters. Not complying to this causes vstart to raise an error.
+Notice: unless differently stated, command line arguments (MACHINE_NAME) and option arguments (e.g., names of collision domains) should not contain space characters. Not complying to this causes vstart to raise an error.
 
 ## OPTIONS
 
@@ -28,7 +29,7 @@ Notice: unless differently stated, command line arguments (NAME) and option argu
 * `-t`, `--terminals`
     Start the machine opening its terminal window. Overrides the default setting specified in `kathara.conf`(5) file.
 
-* `-n` NAME, `--name` NAME  
+* `-n` MACHINE_NAME, `--name` MACHINE_NAME  
     Name of the machine to be started.
 
 * `--eth` N:CD [N:CD ...]
@@ -51,7 +52,7 @@ Notice: unless differently stated, command line arguments (NAME) and option argu
 * `--xterm` XTERM         
     Set a different terminal emulator application (Unix only). As an example: `gnome-terminal`(1). Overrides the default setting specified in `kathara.conf`(5) file.
 
-* `-p`, `--print`
+* `--print`
     Check if the machine parameters are correct (dry run).
   
 * `--bridged`             
@@ -82,7 +83,7 @@ Start two machines named producer and consumer, which will be able to exchange d
 
 Start a new machine named router. The machine will have two network interfaces. Interface eth0 will be attached to the virtual collision domain named A and will have to be configured by hand inside the machine (for example, by using ifconfig). Interface eth1 will be connected to the host network through a NAT connection.
 
-    kathara vstart -n test --eth 0:A 1:B -p
+    kathara vstart -n test --eth 0:A 1:B --print
 
 Instead of actually starting a machine, checks if the passed machine parameters are correct.
 
@@ -114,4 +115,4 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`vclean`(1), `vconfig`(1), `kathara.conf`(5)
+`kathara`(1), `vclean`(1), `vconfig`(1), `kathara.conf`(5)

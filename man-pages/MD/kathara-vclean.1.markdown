@@ -3,18 +3,18 @@ kathara-vclean(1) -- Stop a single Kathara machine
 
 ## SYNOPSIS
 
-`kathara vclean` [-h] -n NAME
+`kathara vclean` [`-h`] `-n` <var>MACHINE_NAME</var>
 
 ## DESCRIPTION
 
-The vclean command can be used to gracefully shutdown a running machine. NAME is the name of a machine.
+The vclean command can be used to gracefully shutdown a running machine. MACHINE_NAME is the name of a machine.
 
 ## OPTIONS
 
 * `-h`, `--help`
     Show an help message and exit.
 
-* `-n` NAME, `--name` NAME  
+* `-n` MACHINE_NAME, `--name` MACHINE_NAME  
     Name of the machine to be cleaned.
 
 ## EXAMPLES
@@ -47,7 +47,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara-vstart`(1), `kathara-vconfig`(1)
+`kathara`(1), `kathara-vstart`(1), `kathara-vconfig`(1)
 
 [SYNOPSIS]: #SYNOPSIS "SYNOPSIS"
 [DESCRIPTION]: #DESCRIPTION "DESCRIPTION"

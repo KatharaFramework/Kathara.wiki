@@ -3,10 +3,11 @@ kathara-lstart(1) --  Start a Kathara lab
 
 ## SYNOPSIS
 
-`kathara lstart` [-h] [-n | -t] [-d DIRECTORY] [-F] [-l]  
-    [-o [OPTIONS [OPTIONS ...]]] [--xterm XTERM] [--print]  
-    [-H] [-c COUNTER]  
-    [MACHINE_NAME [MACHINE_NAME ...]]
+`kathara lstart`
+>           [`-h`] [`-n` | `-t`] [`-d` <DIRECTORY>] [`-F`] [`-l`]  
+>           [`-o` [<OPTIONS> [<OPTIONS> ...]]] [`--xterm` <XTERM>] [`--print`]  
+>           [`-H`] [`-c` <COUNTER>]  
+>           [<MACHINE_NAME> [<MACHINE_NAME> ...]]
 
 
 ## DESCRIPTION
@@ -81,4 +82,4 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara-lclean`(1), `kathara-lrestart`(1), `kathara-linfo`(1), `kathara-lab.conf`(5), `kathara-lab.dep`(5)
+`kathara`(1), `kathara-lclean`(1), `kathara-lrestart`(1), `kathara-linfo`(1), `kathara-lab.conf`(5), `kathara-lab.dep`(5)
