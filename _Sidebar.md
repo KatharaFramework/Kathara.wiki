@@ -1,6 +1,7 @@
 ## [Wiki Home](Home)
 ## [Manual](Man-Pages)
 ## [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
+## [Old Netkit Labs](http://wiki.netkit.org/index.php/Labs_Exams)
 ## [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 ## Installation Guide
  * [Linux](Linux)
