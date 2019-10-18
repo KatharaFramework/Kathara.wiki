@@ -1,7 +1,7 @@
 ## [Wiki Home](Home)
-## Manual
- * [The Wrapper](The-Wrapper)
- * [External.conf](External.conf)
+## [Manual](Man-Pages)
+## [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
+## [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 ## Installation Guide
  * [Linux](Linux)
  * [Windows](Windows)

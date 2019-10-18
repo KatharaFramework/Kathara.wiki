@@ -1,15 +1,16 @@
+![Kathara](logo_kathara_small.png)
+
 Welcome to the Kathará wiki!
 
-This wiki is still a work in progress. For more information, examples and the manual, please also refer to https://github.com/KatharaFramework/Kathara/blob/master/README.md 
+For examples and tutorials check https://github.com/KatharaFramework/Kathara-Labs/wiki.
 
-For examples and tutorials check https://github.com/KatharaFramework/Kathara-Labs
+For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramework/Docker-Images.
 
 ## Index
 * [Wiki Home](Home)
-* Manual
-  * [The Wrapper](The-Wrapper)
-  * [External.conf](External.conf)
+* [Manual](Man-Pages)
 * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
+* [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 * Installation Guide
   * [Linux](Linux)
   * [Windows](Windows)
