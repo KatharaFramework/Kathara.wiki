@@ -16,5 +16,4 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
   * [Linux](Linux)
   * [Windows](Windows)
   * [Mac](Macos)
-  * [GUI](GUI)
 * [How to Update](Update)
