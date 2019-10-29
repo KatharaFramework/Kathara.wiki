@@ -8,6 +8,7 @@ Kathará depends on Docker. If you already have it installed you can probably sk
 		* **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
 2. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm`), that is used by default.
 	* You can also specify a different terminal emulator by using `kathara settings` command.
+3. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
 3. Add the kathara repo to your repos:
 	* If you have Ubuntu: `sudo add-apt-repository ppa:katharaframework/kathara`
 	* If you have other debian based distos:
