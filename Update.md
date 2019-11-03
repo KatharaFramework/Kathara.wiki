@@ -10,7 +10,7 @@ Update the package using the apt package manager:
 
 # Upgrading from the previous Kathará version (<2.0.0)
 1. Completely uninstall Kathará
-  * Run `$NETKIT_HOME/lwipe` to clean the installed version
-  * Delete the environment variable `$NETKIT_HOME`
-  * Delete the folder containing Kathará
+    * Run `$NETKIT_HOME/lwipe` to clean the installed version
+    * Delete the environment variable `$NETKIT_HOME`
+    * Delete the folder containing Kathará
 2. Install the new version as explained in Installation Guide ([Linux](Linux), [Windows](Windows), [Mac](Macos)).
