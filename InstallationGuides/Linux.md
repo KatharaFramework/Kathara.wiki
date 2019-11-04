@@ -14,11 +14,11 @@ Kathará depends on Docker. If you already have it installed you can probably sk
 	* If you have other debian based distos:
 		* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
 		```
-		deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu eoan main 
-		deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu eoan main 
+		deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main 
+		deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main 
 		```
 		You can do it by running the following commands:
-		* `echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu eoan main" | sudo tee /etc/apt/sources.list.d/kathara.list`
-		* `echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu eoan main" | sudo tee -a /etc/apt/sources.list.d/kathara.list`
+		* `echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/kathara.list`
+		* `echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/kathara.list`
 4. Update your apt cache by running `sudo apt update`
 5. Install Kathara running `sudo apt install kathara`
