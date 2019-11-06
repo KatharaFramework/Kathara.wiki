@@ -11,20 +11,20 @@ The following prerequisites are required to successfully run Client Hyper-V on W
 
 1. Access Hyper-V Manager as Administrator from "Administrative Tools" menu selection on the Start Menu
 
-![Hyper-V Manager](Images/hypervmanager.png)
+![Hyper-V Manager](InstallationGuides/Win-Docs/Images/hypervmanager.png)
 
 2. Click on "Edit Disk" in the right menu
 
-![Edit Disk](Images/edit-disk.png)
+![Edit Disk](InstallationGuides/Win-Docs/Images/edit-disk.png)
 
 3. Go forward and select the Moby Linux disk that usually corresponds to Docker
 
-![Moby Disk 1](Images/moby-disk.png)
+![Moby Disk 1](InstallationGuides/Win-Docs/Images/moby-disk.png)
 
-![Moby Disk 2](Images/moby-disk-1.png)
+![Moby Disk 2](InstallationGuides/Win-Docs/Images/moby-disk-1.png)
 
 4. Select "Compact" and end the procedure
 
-![Compact](Images/compact.png)
+![Compact](InstallationGuides/Win-Docs/Images/compact.png)
 
 5. Wait for the procedure to end and enjoy your free disk space.
