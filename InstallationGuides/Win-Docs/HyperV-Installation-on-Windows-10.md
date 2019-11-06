@@ -11,7 +11,7 @@ The following prerequisites are required to successfully run Client Hyper-V on W
 
 1. Ensure that hardware virtualization support is turned on in the BIOS settings
 
-![BIOS Settings](InstallationGuides/Win-Docs/Images/bios-settings.png)
+![BIOS Settings](InstallationGuides/Win-Docs/Images/bios-settings.jpg)
 
 2. Save the BIOS settings and boot up the machine normally
 
