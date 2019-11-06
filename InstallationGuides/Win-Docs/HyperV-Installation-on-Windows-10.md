@@ -1,5 +1,3 @@
-# Hyper-V installation on Windows 10
-
 ## Step 1: Prerequisites
 
 The following prerequisites are required to successfully run Client Hyper-V on Windows 10:
@@ -13,7 +11,7 @@ The following prerequisites are required to successfully run Client Hyper-V on W
 
 1. Ensure that hardware virtualization support is turned on in the BIOS settings
 
-![BIOS Settings](bios-settings.png)
+![BIOS Settings](Images/bios-settings.png)
 
 2. Save the BIOS settings and boot up the machine normally
 
@@ -21,11 +19,11 @@ The following prerequisites are required to successfully run Client Hyper-V on W
 
 4. Type **Turn Windows features on or off** and select that item
 
-![Turn Windows features on or off](win-features.png)
+![Turn Windows features on or off](Images/win-features.png)
 
 5. Select and enable **Hyper-V**
 
-![Hyper-V Enable](hyper-v-enable.png)
+![Hyper-V Enable](Images/hyper-v-enable.png)
 
 6. If Hyper-V was not previously enabled, **reboot** the machine to apply the change.
 

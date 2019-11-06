@@ -1,5 +1,3 @@
-# Hyper-V space reduction on Windows 10
-
 This guide is **ONLY** for Windows users who wants to reduce the space used by the Docker Hyper-V Virtual Machine
 
 ## Step 1: Prerequisites
@@ -13,20 +11,20 @@ The following prerequisites are required to successfully run Client Hyper-V on W
 
 1. Access Hyper-V Manager as Administrator from "Administrative Tools" menu selection on the Start Menu
 
-![Hyper-V Manager](hypervmanager.png)
+![Hyper-V Manager](Images/hypervmanager.png)
 
 2. Click on "Edit Disk" in the right menu
 
-![Edit Disk](edit-disk.png)
+![Edit Disk](Images/edit-disk.png)
 
 3. Go forward and select the Moby Linux disk that usually corresponds to Docker
 
-![Moby Disk 1](moby-disk.png)
+![Moby Disk 1](Images/moby-disk.png)
 
-![Moby Disk 2](moby-disk-1.png)
+![Moby Disk 2](Images/moby-disk-1.png)
 
 4. Select "Compact" and end the procedure
 
-![Compact](compact.png)
+![Compact](Images/compact.png)
 
 5. Wait for the procedure to end and enjoy your free disk space.
