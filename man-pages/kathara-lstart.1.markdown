@@ -18,7 +18,9 @@ In order to ease setting up complex network with Kathara it is possible to compl
 Start a set of devices that are part of a Kathara lab and configures them according to the parameters contained in the lab description.
 By default, all the devices that make up the lab are started. If a list of <var>DEVICE_NAME</var>s is provided, then only devices with a matching name and that are part of the lab are started.
 
-The configuration of a Kathara lab consists of some files described in `kathara-lab.conf`(5) and `kathara-lab.dep`(5) and directories whose names, locations and contents are described in `kathara-lab-dirs`(7).
+The configuration of a Kathara lab consists of some files described in `kathara-lab.conf`(5), `kathara-lab.dep`(5), `kathara-lab.ext`(5) and directories whose names, locations and contents are described in `kathara-lab-dirs`(7).
+
+`kathara-lab.ext`(5) is only available on Linux platforms and need root permissions to be used. In addition, terminals are not open automatically when this file is present. To connect to a device, use `kathara-connect`(1).
 
 ## OPTIONS
 
@@ -101,7 +103,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara`(1), `kathara-lclean`(1), `kathara-lrestart`(1), `kathara-linfo`(1), `kathara-lab.conf`(5), `kathara-lab.dep`(5)
+`kathara`(1), `kathara-lclean`(1), `kathara-lrestart`(1), `kathara-ltest`(1), `kathara-linfo`(1), `kathara-lab.conf`(5), `kathara-lab.dep`(5), `kathara-lab.ext`(5)
 
 [REPORTING BUGS]: #REPORTING-BUGS "REPORTING BUGS"
 [AUTHORS]: #AUTHORS "AUTHORS"
@@ -125,6 +127,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[kathara-lab.ext(5)]: kathara-lab.ext.5.html
 [kathara-lab-dirs(7)]: kathara-lab-dirs.7.html
 [ping(1)]: https://man.cx/ping(1)
 [traceroute(1)]: https://man.cx/traceroute(1)

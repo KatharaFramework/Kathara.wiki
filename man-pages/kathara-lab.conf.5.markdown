@@ -66,7 +66,7 @@ It is also possible to provide descriptive information about a lab by using one 
 		r2[exec]="echo Hi"
 
 		pc1[0]="A"
-		pc[bridged]=true
+		pc1[bridged]=true
 
 		pc2[0]="C"
 		pc2[mem]=128m
@@ -128,6 +128,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[kathara-lab.ext(5)]: kathara-lab.ext.5.html
 [kathara-lab-dirs(7)]: kathara-lab-dirs.7.html
 [ping(1)]: https://man.cx/ping(1)
 [traceroute(1)]: https://man.cx/traceroute(1)

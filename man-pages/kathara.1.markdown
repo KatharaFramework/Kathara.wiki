@@ -98,7 +98,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 
 ## SEE ALSO
 
-`kathara-lab.conf`(5), `kathara-lab.dep`(5), `kathara.conf`(5), [Kathara official site](http://www.kathara.org)
+`kathara-lab.conf`(5), `kathara-lab.dep`(5), `kathara-lab.ext`(5), `kathara.conf`(5), [Kathara official site](http://www.kathara.org)
 
 
 [SYNOPSIS]: #SYNOPSIS "SYNOPSIS"
@@ -128,6 +128,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[kathara-lab.ext(5)]: kathara-lab.ext.5.html
 [kathara-lab-dirs(7)]: kathara-lab-dirs.7.html
 [ping(1)]: https://man.cx/ping(1)
 [traceroute(1)]: https://man.cx/traceroute(1)

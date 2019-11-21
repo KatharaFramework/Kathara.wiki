@@ -6,6 +6,15 @@ kathara-lab-dirs(7) -- Lab directory structure
 
 A generic lab directory `lab-path` should have the following structure.
 
+* `lab-path/lab.conf`:
+	See `kathara-lab.conf`(5)
+
+* `lab-path/lab.dep`:
+	See `kathara-lab.dep`(5)
+
+* `lab-path/lab.ext`:
+	See `kathara-lab.ext`(5)
+
 * `lab-path/device/`:
 	Each subdirectory inside `lab-path` represents a device to be started, whose name will be the same as the one of the subdirectory.
 
@@ -89,6 +98,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[kathara-lab.ext(5)]: kathara-lab.ext.5.html
 [kathara-lab-dirs(7)]: kathara-lab-dirs.7.html
 [ping(1)]: https://man.cx/ping(1)
 [traceroute(1)]: https://man.cx/traceroute(1)

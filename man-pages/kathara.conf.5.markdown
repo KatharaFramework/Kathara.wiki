@@ -43,7 +43,7 @@ Checks on the correctness of the configuration are performed each time a Kathara
 * `device_shell` (string):
 	This parameter determines the shell to use inside the device. The application must be correctly installed in the Docker image used for the device. Possible examples are: bash, sh, fish, and so on.
 
-	Default to `bash`.
+	Default to `/bin/bash`.
 
 * `net_prefix` (string):
 	The prefix assigned to the network name when deployed.
@@ -139,6 +139,7 @@ This is free software: you are free to change and redistribute it. There is NO W
 [kathara.conf(5)]: kathara.conf.5.html
 [kathara-lab.conf(5)]: kathara-lab.conf.5.html
 [kathara-lab.dep(5)]: kathara-lab.dep.5.html
+[kathara-lab.ext(5)]: kathara-lab.ext.5.html
 [kathara-lab-dirs(7)]: kathara-lab-dirs.7.html
 [ping(1)]: https://man.cx/ping(1)
 [traceroute(1)]: https://man.cx/traceroute(1)
