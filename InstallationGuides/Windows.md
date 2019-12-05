@@ -11,3 +11,21 @@ Kathará depends on Docker. If you already have it installed you can skip to ste
 5. Remember to run Docker before using Kathará.
 
 **Please note that Docker runs on Windows inside a virtual machine running Linux and managed by Hyper-V. The virtual hard drive usually takes a variable amount of space depending on the number of Docker images that you compile and can go up to about 60 GBytes. However the space occupation can be drastically reduced by removing unused Docker images with the command `docker system prune` and by following [this procedure](HyperV-Space-Reduction). This can be used every time your virtual disk space goes up because of some Docker Images you later decide to remove**
+
+## Use Kathará on 4GB RAM Systems
+
+If your system has 4GB of RAM, you should reduce the amount of memory used by Docker virtual machine. 
+
+To do so, right click on the Docker icon on the tray bar and click `Settings`:
+
+![Docker Tray Icon](InstallationGuides/InstallationImages/docker-tray-bar.png)
+
+On the Settings window go to `Advanced`:
+
+![Docker Advanced Settings](InstallationGuides/InstallationImages/advanced-window.png)
+
+Drag the `Memory` slider to `1024 MB` and click `Apply`:
+
+![Docker 1G RAM](InstallationGuides/InstallationImages/1gb-ram.png)
+
+Docker virtual machine will restart with the new settings, this will take a while.
