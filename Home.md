@@ -10,7 +10,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
 * [Wiki Home](Home)
 * [Manual](https://www.kathara.org/man-pages/kathara.1.html)
 * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
-* [Old Netkit Labs](http://wiki.netkit.org/index.php/Labs_Exams)
+* [Old Netkit Labs](https://www.netkit.org/exams.html)
 * [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 * Installation Guide
   * [Linux](Linux)
