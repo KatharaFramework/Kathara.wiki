@@ -2,7 +2,7 @@ Kathará depends on Docker. If you already have it installed you can probably sk
 
 1. Install [Docker](https://www.docker.com/).
 	* Some linux distos may have already docker in their default repos named `docker.io` or `docker-ce` so you can install it with `sudo apt install docker.io` or `sudo apt install docker-ce`
-	* Otherwise, we suggest installing Docker from [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script) with this simple instructions:
+	* Otherwise, we suggest installing Docker from [here](https://docs.docker.com/engine/install/ubuntu/#install-using-the-convenience-script) with this simple instructions:
 		* `curl -fsSL https://get.docker.com -o get-docker.sh`
 		* `sudo sh get-docker.sh`
 		* **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
