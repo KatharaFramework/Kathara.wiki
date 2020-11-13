@@ -7,5 +7,5 @@
  * [Linux](Linux)
  * [Windows](Windows)
  * [Mac](Macos)
- * [Megalos](Diff-Kat-Meg) (Kathará on Kubernetes)
+ * [Megalos](Megalos-(Kathara-on-Kubernetes)) (Kathará on Kubernetes)
 ## [How to Update](Update)
