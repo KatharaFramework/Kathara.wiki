@@ -25,9 +25,9 @@ By default, Kathará depends on [Docker](https://www.docker.com/), but can also 
 
 ## Red Hat-based
 1. Download the `.rpm` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
-2. On a terminal, type `sudo rpm -i <KATHARA_RPM_FILE>.rpm`
+2. On a terminal, type `sudo rpm -i <KATHARA_RPM_FILE>.rpm` in the chosen directory
 3. Before using Kathará, you **MUST** stop `firewalld` service, running `sudo systemctl stop firewalld`
 
 ## Arch-based
 1. Download the `.pkg.tar.zst` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
-2. On a terminal, type `sudo pacman -U <KATHARA_PKG_FILE>.pkg.tar.zst`
+2. On a terminal, type `sudo pacman -U <KATHARA_PKG_FILE>.pkg.tar.zst` in the chosen directory
