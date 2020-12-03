@@ -1,17 +1,17 @@
-Kathará depends on Docker. If you already have it installed you can probably skip to step 2. 
+Kathará can be installed on all main Linux distributions.
 
-1. Install [Docker](https://www.docker.com/).
-	* Some linux distos may have already docker in their default repos named `docker.io` or `docker-ce` so you can install it with `sudo apt install docker.io` or `sudo apt install docker-ce`
-	* Otherwise, we suggest installing Docker from [here](https://docs.docker.com/engine/install/ubuntu/#install-using-the-convenience-script) with this simple instructions:
-		* `curl -fsSL https://get.docker.com -o get-docker.sh`
-		* `sudo sh get-docker.sh`
-		* **The script require root or sudo privileges to run. Therefore, you should carefully examine and audit the scripts before running them.**
-2. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm`), that is used by default.
-	* You can also specify a different terminal emulator by using `kathara settings` command.
-3. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
-3. Add the kathara repo to your repos:
+## Prerequisites
+By default, Kathará depends on [Docker](https://www.docker.com/), but can also leverage on Kubernetes, using [Megalos](Megalos-(Kathara-on-Kubernetes)).
+
+1. To install Docker, you can follow [this](https://docs.docker.com/engine/install/) guide
+2. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm` or `sudo yum install xterm` or `sudo pacman -S xterm`), that is used by default
+	* You can also specify a different terminal emulator by using `kathara settings` command
+
+## Debian-based
+1. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+2. Add the kathara repo to your repos:
 	* If you have Ubuntu: `sudo add-apt-repository ppa:katharaframework/kathara`
-	* If you have other debian based distos:
+	* If you have other Debian-based distos:
 		* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
 		```
 		deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main 
@@ -20,5 +20,14 @@ Kathará depends on Docker. If you already have it installed you can probably sk
 		You can do it by running the following commands:
 		* `echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/kathara.list`
 		* `echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/kathara.list`
-4. Update your apt cache by running `sudo apt update`
-5. Install Kathara running `sudo apt install kathara`
+3. Update your apt cache by running `sudo apt update`
+4. Install Kathará running `sudo apt install kathara`
+
+## Red Hat-based
+1. Download the `.rpm` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
+2. On a terminal, type `sudo rpm -i <KATHARA_RPM_FILE>.rpm`
+3. Before using Kathará, you **MUST** stop `firewalld` service, running `sudo systemctl stop firewalld`
+
+## Arch-based
+1. Download the `.pkg.tar.zst` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
+2. On a terminal, type `sudo pacman -U <KATHARA_PKG_FILE>.pkg.tar.zst`
