@@ -7,6 +7,8 @@ Kathará depends on Docker. If you already have it installed you can skip to ste
 3. Run the setup wizard and follow the instructions.
 4. Remember to run Docker before using Kathará. You may also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](InstallationGuides/InstallationImages/winshare.png) (note that you may have/need different drives).
 
+**Keep in mind that Kathará only works on Powershell (without administrator privileges), do not attempt to use it with classic `cmd`!**
+
 ## Notes about Hyper-V backend
 
 ### Reduce Hyper-V disk usage
