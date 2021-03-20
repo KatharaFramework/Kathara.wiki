@@ -35,5 +35,6 @@ By default, Kathará depends on [Docker](https://www.docker.com/), but can also 
 ### From AUR (Source Files)
 1. Clone the Kathará AUR Repository: `git clone https://aur.archlinux.org/kathara.git`
 2. Enter the directory `cd kathara`
-3. Run the shell command to build the package, for example: `makepkg -si` or `yay -Syu kathara`
+3. Run the shell command to build the package: `makepkg -si`
 	* **NOTE**: Building Kathará from source code requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
+4. On a terminal, type `sudo pacman -U <KATHARA_PKG_FILE>.pkg.tar.zst` in the chosen directory
