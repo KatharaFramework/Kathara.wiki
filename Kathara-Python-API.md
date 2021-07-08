@@ -1,4 +1,4 @@
-Kathará provides also Python APIs, that allow you to interact with it within Python apps. 
+Kathará provides also Python APIs that allow you to interact with it within Python apps. 
 
 ## Installation 
 The latest stable version is [available on PyPI](https://pypi.org/project/kathara/). 
