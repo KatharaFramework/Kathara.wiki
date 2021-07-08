@@ -1,5 +1,3 @@
-# Kathará Python API
-
 Kathará provides also Python APIs, that allow you to interact with Kathará within Python apps. 
 
 ## Installation 
@@ -63,4 +61,4 @@ TIMESTAMP: 2021-07-08 12:34:46.974611
 
 This is just an example of what you can do with Kathará Python API. 
 
-For more information, see the [docs](PythonAPI/ApiDocs). 
+For more information, see the [docs](Kathara-API-Docs). 

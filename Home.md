@@ -12,7 +12,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
 * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
 * [Old Netkit Labs](https://www.netkit.org/exams.html)
 * [Docker Images](https://github.com/KatharaFramework/Docker-Images)
-* [Python Api](PythonApi)  
+* [Kathará Python API](Kathara-Python-API)  
 * Installation Guide
   * [Linux](Linux)
   * [Windows](Windows)
