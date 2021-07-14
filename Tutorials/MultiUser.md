@@ -66,4 +66,4 @@ Select option 12 to enable multiuser scenarios:
 ```
 
 If different users (on the same host or connected to the same docker daemon) enable the multiuser option, 
-they can interact with all the devices deployed. 
+they can interact with all the devices deployed and work together. 

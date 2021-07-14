@@ -1,7 +1,16 @@
 
 Kathará can connect to a remote Docker daemon.
 
-If you need to access the Docker daemon remotely, you have to open the Kathará settings:
+First you have to enable the Docker remote connection on the remote host.
+You need to stop the Docker daemon on the remote host and to restart it, specifying the `tcp` Socket
+option: 
+```bash
+sudo dockerd -H tcp://<ip.to.the.host>
+```
+For more information about Docker daemon remote connection see the 
+[dockerd Guide](https://docs.docker.com/engine/reference/commandline/dockerd/)
+
+To access the Docker daemon remotely, you have to open the Kathará settings:
 
 ```bash
 kathara settings
@@ -40,7 +49,7 @@ This will open the setting menu:
   ╚═════════════════════════════════════════════════════════════════════════╝
 ```
 
-In the setting menu, select option 13 to insert the remote Docker daemon url.
+In the setting menu, select `option 13` to insert the remote Docker daemon url.
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
@@ -66,7 +75,7 @@ In the setting menu, select option 13 to insert the remote Docker daemon url.
 ```
 
 If required by the daemon, you can specify a Docker Daemon TLS Certificate path for the connection. 
-To do so, select option 14. 
+To do so, select `option 14`. 
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
