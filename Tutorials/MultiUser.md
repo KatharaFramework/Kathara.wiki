@@ -1,0 +1,69 @@
+Kathará allows deploying network scenarios shared by the user on the same host, either local or remote 
+(see the [Remote Docker Connection guide](RemoteDocker.md)).
+
+To enable multiuser network scenarios, open the Kathará settings: 
+
+```bash
+kathara settings
+```
+
+This will open the setting menu: 
+
+```
+  ╔═════════════════════════════════════════════════════════════════════════╗
+  ║                                                                         ║
+  ║                            Kathara Settings                             ║
+  ║                                                                         ║
+  ╠═════════════════════════════════════════════════════════════════════════╣
+  ║                                                                         ║
+  ║                      Choose the option to change.                       ║
+  ║                                                                         ║
+  ╠═════════════════════════════════════════════════════════════════════════╣
+  ║                                                                         ║
+  ║    1 - Choose default manager                                           ║
+  ║    2 - Choose default image                                             ║
+  ║    3 - Automatically open terminals on startup                          ║
+  ║    4 - Choose device shell to be used                                   ║
+  ║    5 - Choose terminal emulator to be used                              ║
+  ║    6 - Choose Kathara prefixes                                          ║
+  ║    7 - Choose logging level to be used                                  ║
+  ║    8 - Print Startup Logs on device startup                             ║
+  ║    9 - Enable IPv6                                                      ║
+  ║   10 - Automatically mount /hosthome on startup                         ║
+  ║   11 - Automatically mount /shared on startup                           ║
+  ║   12 - Enable multiuser scenarios                                       ║
+  ║   13 - Insert a remote Docker Daemon URL                                ║
+  ║   14 - Insert a Docker Daemon TLS Cert Path                             ║
+  ║   15 - Exit                                                             ║
+  ║                                                                         ║
+  ║                                                                         ║
+  ╚═════════════════════════════════════════════════════════════════════════╝
+```
+
+Select option 12 to enable multiuser scenarios: 
+
+```
+  ╔═════════════════════════════════════════════════════════════════════════╗
+  ║                                                                         ║
+  ║                       Enable multiuser scenarios                        ║
+  ║                                                                         ║
+  ║                              Current: Yes                               ║
+  ║                                                                         ║
+  ╠═════════════════════════════════════════════════════════════════════════╣
+  ║                                                                         ║
+  ║    This option disables the per-user scenario creation and allows to    ║
+  ║           interact on the same devices and collision domains.           ║
+  ║                             Default is No.                              ║
+  ║                                                                         ║
+  ╠═════════════════════════════════════════════════════════════════════════╣
+  ║                                                                         ║
+  ║    1 - Yes                                                              ║
+  ║    2 - No                                                               ║
+  ║    3 - Return to Kathara Settings                                       ║
+  ║                                                                         ║
+  ║                                                                         ║
+  ╚═════════════════════════════════════════════════════════════════════════╝
+```
+
+If different users (on the same host or connected to the same docker daemon) enable the multiuser option, 
+they can interact with all the devices deployed. 
