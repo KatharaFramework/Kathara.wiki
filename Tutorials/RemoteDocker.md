@@ -8,7 +8,7 @@ option:
 sudo dockerd -H tcp://<ip.to.the.host>
 ```
 For more information about Docker daemon remote connection see the 
-[dockerd Guide](https://docs.docker.com/engine/reference/commandline/dockerd/)
+[dockerd guide](https://docs.docker.com/engine/reference/commandline/dockerd/)
 
 To access the Docker daemon remotely, you have to open the Kathará settings:
 
@@ -100,5 +100,5 @@ To do so, select `option 14`.
 
 ```
 
-Now, every Kathará requests to Docker is served by the remote daemon specified. 
-The collision domains and devices are now deployed on the remote host. 
+Now, every Kathará requests to Docker will be served by the remote daemon specified, so
+the Kathará collision domains and devices will be deployed on the remote host. 
