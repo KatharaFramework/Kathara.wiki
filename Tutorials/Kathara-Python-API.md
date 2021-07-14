@@ -3,7 +3,7 @@ Kathará provides also Python APIs that allow you to interact with it within Pyt
 ## Installation 
 The latest stable version is [available on PyPI](https://pypi.org/project/kathara/). 
 
-```
+```bash
 python3 -m pip install kathara
 ```
 

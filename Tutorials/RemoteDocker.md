@@ -49,7 +49,7 @@ This will open the setting menu:
   ╚═════════════════════════════════════════════════════════════════════════╝
 ```
 
-In the setting menu, select `option 13` to insert the remote Docker daemon url.
+In the setting menu, select `Insert a remote Docker Daemon URL` to insert the remote Docker daemon url.
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
@@ -75,7 +75,7 @@ In the setting menu, select `option 13` to insert the remote Docker daemon url.
 ```
 
 If required by the daemon, you can specify a Docker Daemon TLS Certificate path for the connection. 
-To do so, select `option 14`. 
+To do so, select `Insert a Docker Daemon TLS Cert Path`. 
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
