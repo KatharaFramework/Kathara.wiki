@@ -49,7 +49,7 @@ Create a new instance of a Kathara device.
 ### <kbd>method</kbd> `add_interface`
 
 ```python
-add_interface(link: 'Link', number: int = None)
+add_interface(link: 'Link', number: int = None) → None
 ```
 
 Add an interface to the device attached to the specified collision domain. 
@@ -70,7 +70,7 @@ Add an interface to the device attached to the specified collision domain.
 ### <kbd>method</kbd> `add_meta`
 
 ```python
-add_meta(name: str, value: Any)
+add_meta(name: str, value: Any) → None
 ```
 
 Add a meta property to the device. 
@@ -91,17 +91,17 @@ Add a meta property to the device.
 ### <kbd>method</kbd> `check`
 
 ```python
-check()
+check() → None
 ```
 
-Sorts the dictionary of interfaces ignoring the missing positions. 
+Sorts interfaces ignoring the missing positions. 
 
 ---
 
 ### <kbd>method</kbd> `connect`
 
 ```python
-connect(terminal_name: str)
+connect(terminal_name: str) → None
 ```
 
 Connect to the device with the specified terminal. 
@@ -176,7 +176,7 @@ Get the number of terminal to be opened for the device.
 ### <kbd>method</kbd> `get_ports`
 
 ```python
-get_ports() → Dict[Tuple[int, str], int]
+get_ports() → Union[Dict[Tuple[int, str], int], NoneType]
 ```
 
 Get the port mapping of the device. 
@@ -204,7 +204,7 @@ Check if ipv6 is enabled on the device.
 ### <kbd>method</kbd> `pack_data`
 
 ```python
-pack_data() → bytes
+pack_data() → Union[bytes, NoneType]
 ```
 
 Pack machine data into a .tar.gz file and returns the tar content as a byte array. While packing files, it also applies the win2linux patch in order to remove UTF-8 BOM. 
@@ -220,7 +220,7 @@ Pack machine data into a .tar.gz file and returns the tar content as a byte arra
 ### <kbd>method</kbd> `update_meta`
 
 ```python
-update_meta(args: Dict[str, Any])
+update_meta(args: Dict[str, Any]) → None
 ```
 
 Update the device meta. 

@@ -32,7 +32,7 @@ A Kathara network scenario, containing information about devices and interfaces.
 ### <kbd>method</kbd> `__init__`
 
 ```python
-__init__(name: str, path: str = None)
+__init__(name: Optional[str], path: str = None)
 ```
 
 Create a new instance of a Kathara network scenario. 
@@ -50,7 +50,7 @@ Create a new instance of a Kathara network scenario.
 ### <kbd>method</kbd> `add_option`
 
 ```python
-add_option(name: str, value: Any)
+add_option(name: str, value: Any) → None
 ```
 
 Add an option to the network scenario. 
@@ -65,21 +65,25 @@ Add an option to the network scenario.
 ### <kbd>method</kbd> `apply_dependencies`
 
 ```python
-apply_dependencies(dependencies)
+apply_dependencies(dependencies: List[str]) → None
 ```
 
 Order the machines list of the network scenario to respect the boot dependencies. 
 
 **Args:**
  
- - <b>`dependencies`</b> (bool):  If True, dependencies are applied. 
+ - <b>`dependencies`</b> (List[str]):  If True, dependencies are applied. 
 
 ---
 
 ### <kbd>method</kbd> `assign_meta_to_machine`
 
 ```python
-assign_meta_to_machine(machine_name: str, meta_name: str, meta_value: str)
+assign_meta_to_machine(
+    machine_name: str,
+    meta_name: str,
+    meta_value: str
+) → None
 ```
 
 Assign a meta information to the specified device. 
@@ -101,7 +105,7 @@ Assign a meta information to the specified device.
 ### <kbd>method</kbd> `attach_external_links`
 
 ```python
-attach_external_links(external_links: Dict[Link, ExternalLink])
+attach_external_links(external_links: Dict[Link, ExternalLink]) → None
 ```
 
 Attach external links to the network scenario. 
@@ -115,7 +119,7 @@ Attach external links to the network scenario.
 ### <kbd>method</kbd> `check_integrity`
 
 ```python
-check_integrity()
+check_integrity() → None
 ```
 
 Check the integrity of the image of all the devices in the network scenario. 
@@ -129,7 +133,7 @@ connect_machine_to_link(
     machine_name: str,
     link_name: str,
     machine_iface_number: int = None
-)
+) → None
 ```
 
 Connect the specified machine to the specified collision domain. 
@@ -151,7 +155,7 @@ Connect the specified machine to the specified collision domain.
 ### <kbd>method</kbd> `create_shared_folder`
 
 ```python
-create_shared_folder()
+create_shared_folder() → None
 ```
 
 If the network scenario has a directory, create the network scenario shared folder. 
@@ -207,7 +211,7 @@ Get the specified device. If it not exists, create and add it to the machines li
 ### <kbd>method</kbd> `has_path`
 
 ```python
-has_path()
+has_path() → bool
 ```
 
 Check if the network scenario has a directory. 
@@ -221,14 +225,14 @@ Check if the network scenario has a directory.
 ### <kbd>method</kbd> `intersect_machines`
 
 ```python
-intersect_machines(selected_machines: Set[str])
+intersect_machines(selected_machines: Union[List[str], Set[str]]) → None
 ```
 
-Intersect network scenario devices with selected devices, passed from command line. 
+Delete network scenario devices and collision domains not in selected devices, passed from command line. It has side effect on the current network scenario. 
 
 **Args:**
  
- - <b>`selected_machines`</b> (Set[str]):  An set with selected devices names. 
+ - <b>`selected_machines`</b> (Set[str]):  A set with selected devices names. 
 
 
 

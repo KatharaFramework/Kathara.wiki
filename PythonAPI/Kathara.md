@@ -14,11 +14,10 @@
 
 ## <kbd>class</kbd> `Kathara`
 
-
 ### <kbd>method</kbd> `check_image`
 
 ```python
-check_image(image_name: str)
+check_image(image_name: str) → None
 ```
 
 Check if the specified image is valid. 
@@ -44,7 +43,7 @@ connect_tty(
     machine_name: str,
     shell: str = None,
     logs: bool = False
-)
+) → None
 ```
 
 Connect to a device in a running network scenario, using the specified shell. 
@@ -61,7 +60,10 @@ Connect to a device in a running network scenario, using the specified shell.
 ### <kbd>method</kbd> `copy_files`
 
 ```python
-copy_files(machine: Machine, guest_to_host: Dict[str, Union[IOBase, str]])
+copy_files(
+    machine: Machine,
+    guest_to_host: Dict[str, Union[IOBase, str]]
+) → None
 ```
 
 Copy files on a running machine in the specified paths. 
@@ -76,7 +78,7 @@ Copy files on a running machine in the specified paths.
 ### <kbd>method</kbd> `deploy_lab`
 
 ```python
-deploy_lab(lab: Lab, selected_machines: Set[str] = None)
+deploy_lab(lab: Lab, selected_machines: Set[str] = None) → None
 ```
 
 Deploy a Kathara network scenario. 
@@ -298,7 +300,7 @@ Return the current manager version.
 ### <kbd>method</kbd> `undeploy_lab`
 
 ```python
-undeploy_lab(lab_hash: str, selected_machines: Set[str] = None)
+undeploy_lab(lab_hash: str, selected_machines: Set[str] = None) → None
 ```
 
 Undeploy a Kathara network scenario. 
@@ -313,7 +315,7 @@ Undeploy a Kathara network scenario.
 ### <kbd>method</kbd> `update_lab`
 
 ```python
-update_lab(lab: Lab)
+update_lab(lab: Lab) → None
 ```
 
 Update a running network scenario. 
@@ -327,7 +329,7 @@ Update a running network scenario.
 ### <kbd>method</kbd> `wipe`
 
 ```python
-wipe(all_users: bool = False)
+wipe(all_users: bool = False) → None
 ```
 
 Undeploy all the running network scenarios. 
@@ -340,5 +342,3 @@ Undeploy all the running network scenarios.
 
 
 ---
-
-_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._
