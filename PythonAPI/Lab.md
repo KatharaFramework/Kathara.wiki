@@ -32,7 +32,7 @@ A Kathara network scenario, containing information about devices and interfaces.
 ### <kbd>method</kbd> `__init__`
 
 ```python
-__init__(name: Optional[str], path: str = None)
+__init__(name: Optional[str], path: str = None) → None
 ```
 
 Create a new instance of a Kathara network scenario. 
@@ -105,7 +105,7 @@ Assign a meta information to the specified device.
 ### <kbd>method</kbd> `attach_external_links`
 
 ```python
-attach_external_links(external_links: Dict[Link, ExternalLink]) → None
+attach_external_links(external_links: Dict[str, ExternalLink]) → None
 ```
 
 Attach external links to the network scenario. 

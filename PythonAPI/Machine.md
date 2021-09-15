@@ -30,7 +30,7 @@ A Kathara device. Contains information about the device and the API object to in
 ### <kbd>method</kbd> `__init__`
 
 ```python
-__init__(lab: 'Lab', name: str, **kwargs)
+__init__(lab: 'Lab', name: str, **kwargs) → None
 ```
 
 Create a new instance of a Kathara device. 
@@ -115,7 +115,7 @@ Connect to the device with the specified terminal.
 ### <kbd>method</kbd> `get_cpu`
 
 ```python
-get_cpu(multiplier: int = 1) → Union[int, NoneType]
+get_cpu(multiplier: int = 1) → Optional[int]
 ```
 
 Get the CPU limit, multiplied by a specific multiplier. User should pass a float value ranging from 0 to max user CPUs. It is took from options, or machine meta. 
@@ -127,7 +127,7 @@ Get the CPU limit, multiplied by a specific multiplier. User should pass a float
 
 **Returns:**
  
- - <b>`Union[int, None]`</b>:  The CPU limit of the device. 
+ - <b>`Optional[int]`</b>:  The CPU limit of the device. 
 
 ---
 
@@ -176,7 +176,7 @@ Get the number of terminal to be opened for the device.
 ### <kbd>method</kbd> `get_ports`
 
 ```python
-get_ports() → Union[Dict[Tuple[int, str], int], NoneType]
+get_ports() → Optional[Dict[Tuple[int, str], int]]
 ```
 
 Get the port mapping of the device. 
@@ -204,7 +204,7 @@ Check if ipv6 is enabled on the device.
 ### <kbd>method</kbd> `pack_data`
 
 ```python
-pack_data() → Union[bytes, NoneType]
+pack_data() → Optional[bytes]
 ```
 
 Pack machine data into a .tar.gz file and returns the tar content as a byte array. While packing files, it also applies the win2linux patch in order to remove UTF-8 BOM. 

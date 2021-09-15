@@ -14,10 +14,28 @@
 
 ## <kbd>class</kbd> `Kathara`
 
+
+
+
+### <kbd>method</kbd> `__init__`
+
+```python
+__init__() → None
+```
+
+
+
+
+
+
+
+
+---
+
 ### <kbd>method</kbd> `check_image`
 
 ```python
-check_image(image_name: str) → None
+check_image(image_name: 'str') → None
 ```
 
 Check if the specified image is valid. 
@@ -39,10 +57,10 @@ Check if the specified image is valid.
 
 ```python
 connect_tty(
-    lab_hash: str,
-    machine_name: str,
-    shell: str = None,
-    logs: bool = False
+    lab_hash: 'str',
+    machine_name: 'str',
+    shell: 'str' = None,
+    logs: 'bool' = False
 ) → None
 ```
 
@@ -60,10 +78,7 @@ Connect to a device in a running network scenario, using the specified shell.
 ### <kbd>method</kbd> `copy_files`
 
 ```python
-copy_files(
-    machine: Machine,
-    guest_to_host: Dict[str, Union[IOBase, str]]
-) → None
+copy_files(machine: 'Machine', guest_to_host: 'Dict[str, IOBase]') → None
 ```
 
 Copy files on a running machine in the specified paths. 
@@ -71,14 +86,14 @@ Copy files on a running machine in the specified paths.
 **Args:**
  
  - <b>`machine`</b> (Kathara.model.Machine):  A running machine object. It must have the api_object field populated. 
- - <b>`guest_to_host`</b> (Dict[str, Union[io.IOBase, str]]):  A dict containing the device path as key and  fileobj/string to copy in path as value. 
+ - <b>`guest_to_host`</b> (Dict[str, io.IOBase]):  A dict containing the device path as key and  fileobj to copy in path as value. 
 
 ---
 
 ### <kbd>method</kbd> `deploy_lab`
 
 ```python
-deploy_lab(lab: Lab, selected_machines: Set[str] = None) → None
+deploy_lab(lab: 'Lab', selected_machines: 'Set[str]' = None) → None
 ```
 
 Deploy a Kathara network scenario. 
@@ -93,11 +108,7 @@ Deploy a Kathara network scenario.
 ### <kbd>method</kbd> `exec`
 
 ```python
-exec(
-    lab_hash: str,
-    machine_name: str,
-    command: str
-) → (<class 'str'>, <class 'str'>)
+exec(lab_hash: 'str', machine_name: 'str', command: 'str') → (str, str)
 ```
 
 Exec a command on a device in a running network scenario. 
@@ -134,9 +145,9 @@ Return a dict containing the available manager names.
 
 ```python
 get_formatted_lab_info(
-    lab_hash: str = None,
-    machine_name: str = None,
-    all_users: bool = False
+    lab_hash: 'str' = None,
+    machine_name: 'str' = None,
+    all_users: 'bool' = False
 ) → str
 ```
 
@@ -150,7 +161,7 @@ Return a formatted string with the information about the running devices.
 
 
 
-**Yields:**
+**Returns:**
  
  - <b>`str`</b>:  String containing devices info 
 
@@ -160,9 +171,9 @@ Return a formatted string with the information about the running devices.
 
 ```python
 get_formatted_machine_info(
-    machine_name: str,
-    lab_hash: str = None,
-    all_users: bool = False
+    machine_name: 'str',
+    lab_hash: 'str' = None,
+    all_users: 'bool' = False
 ) → str
 ```
 
@@ -199,7 +210,7 @@ Return a formatted string containing the current manager name.
 ### <kbd>method</kbd> `get_instance`
 
 ```python
-get_instance()
+get_instance() → Kathara
 ```
 
 Get an instance of the current Kathara Manager. 
@@ -214,9 +225,9 @@ Get an instance of the current Kathara Manager.
 
 ```python
 get_lab_info(
-    lab_hash: str = None,
-    machine_name: str = None,
-    all_users: bool = False
+    lab_hash: 'str' = None,
+    machine_name: 'str' = None,
+    all_users: 'bool' = False
 ) → Generator
 ```
 
@@ -232,14 +243,14 @@ Return information about the running devices.
 
 **Yields:**
  
- - <b>`Dict[str, object]`</b>:  A dict containing device names as keys and their info as values. 
+ - <b>`List[Dict[str, Any]]`</b>:  A list containing dicts containing device names as keys and their info as values. 
 
 ---
 
 ### <kbd>method</kbd> `get_machine_api_object`
 
 ```python
-get_machine_api_object(lab_hash: str, machine_name: str) → Any
+get_machine_api_object(lab_hash: 'str', machine_name: 'str') → Any
 ```
 
 Return the corresponding API object of a running device in a network scenario. 
@@ -261,10 +272,10 @@ Return the corresponding API object of a running device in a network scenario.
 
 ```python
 get_machine_info(
-    machine_name: str,
-    lab_hash: str = None,
-    all_users: bool = False
-) → Dict[str, Union[int, str]]
+    machine_name: 'str',
+    lab_hash: 'str' = None,
+    all_users: 'bool' = False
+) → Dict[str, Any]
 ```
 
 Return information of a running device. 
@@ -279,7 +290,7 @@ Return information of a running device.
 
 **Returns:**
  
- - <b>`Dict[str, Union[int, str]]`</b>:  The device properties. 
+ - <b>`Dict[str, Any]`</b>:  The device properties. 
 
 ---
 
@@ -300,7 +311,7 @@ Return the current manager version.
 ### <kbd>method</kbd> `undeploy_lab`
 
 ```python
-undeploy_lab(lab_hash: str, selected_machines: Set[str] = None) → None
+undeploy_lab(lab_hash: 'str', selected_machines: 'Set[str]' = None) → None
 ```
 
 Undeploy a Kathara network scenario. 
@@ -315,7 +326,7 @@ Undeploy a Kathara network scenario.
 ### <kbd>method</kbd> `update_lab`
 
 ```python
-update_lab(lab: Lab) → None
+update_lab(lab: 'Lab') → None
 ```
 
 Update a running network scenario. 
@@ -329,7 +340,7 @@ Update a running network scenario.
 ### <kbd>method</kbd> `wipe`
 
 ```python
-wipe(all_users: bool = False) → None
+wipe(all_users: 'bool' = False) → None
 ```
 
 Undeploy all the running network scenarios. 
@@ -342,3 +353,5 @@ Undeploy all the running network scenarios.
 
 
 ---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

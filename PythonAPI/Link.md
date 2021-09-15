@@ -27,7 +27,7 @@ A Kathara collision domain. Contains information about the collision domain and 
 ### <kbd>method</kbd> `__init__`
 
 ```python
-__init__(lab: 'Lab', name)
+__init__(lab: 'Lab', name) → None
 ```
 
 
