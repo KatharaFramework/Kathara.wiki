@@ -40,9 +40,16 @@ check_image(image_name: 'str') → None
 
 Check if the specified image is valid. 
 
+
+
 **Args:**
  
  - <b>`image_name`</b> (str):  The name of the image 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -66,12 +73,19 @@ connect_tty(
 
 Connect to a device in a running network scenario, using the specified shell. 
 
+
+
 **Args:**
  
  - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
  - <b>`machine_name`</b> (str):  The name of the device to connect. 
  - <b>`shell`</b> (str):  The name of the shell to use for connecting. 
  - <b>`logs`</b> (bool):  If True, print startup logs on stdout. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -83,10 +97,17 @@ copy_files(machine: 'Machine', guest_to_host: 'Dict[str, IOBase]') → None
 
 Copy files on a running machine in the specified paths. 
 
+
+
 **Args:**
  
- - <b>`machine`</b> (Kathara.model.Machine):  A running machine object. It must have the api_object field populated. 
+ - <b>`machine`</b> (Kathara.model.Machine.Machine):  A running machine object. It must have the api_object field populated. 
  - <b>`guest_to_host`</b> (Dict[str, io.IOBase]):  A dict containing the device path as key and  fileobj to copy in path as value. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -98,10 +119,17 @@ deploy_lab(lab: 'Lab', selected_machines: 'Set[str]' = None) → None
 
 Deploy a Kathara network scenario. 
 
+
+
 **Args:**
  
- - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
+ - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
  - <b>`selected_machines`</b> (Set[str]):  If not None, deploy only the specified devices. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -112,6 +140,8 @@ exec(lab_hash: 'str', machine_name: 'str', command: 'str') → (str, str)
 ```
 
 Exec a command on a device in a running network scenario. 
+
+
 
 **Args:**
  
@@ -135,6 +165,8 @@ get_available_managers_name() → Dict[str, str]
 
 Return a dict containing the available manager names. 
 
+
+
 **Returns:**
  
  - <b>`Dict[str, str]`</b>:  keys are the manager names, values are the formatted manager names. 
@@ -152,6 +184,8 @@ get_formatted_lab_info(
 ```
 
 Return a formatted string with the information about the running devices. 
+
+
 
 **Args:**
  
@@ -179,6 +213,8 @@ get_formatted_machine_info(
 
 Return formatted information of a running device. 
 
+
+
 **Args:**
  
  - <b>`machine_name`</b> (str):  The device name. 
@@ -201,6 +237,8 @@ get_formatted_manager_name() → str
 
 Return a formatted string containing the current manager name. 
 
+
+
 **Returns:**
  
  - <b>`str`</b>:  A formatted string containing the current manager name. 
@@ -215,6 +253,8 @@ get_instance() → Kathara
 
 Get an instance of the current Kathara Manager. 
 
+
+
 **Returns:**
  
  - <b>`Kathara`</b>:  instance of the current Kathara Manager. 
@@ -228,10 +268,12 @@ get_lab_info(
     lab_hash: 'str' = None,
     machine_name: 'str' = None,
     all_users: 'bool' = False
-) → Generator
+) → Generator[Dict[str, Any], None, None]
 ```
 
 Return information about the running devices. 
+
+
 
 **Args:**
  
@@ -241,9 +283,9 @@ Return information about the running devices.
 
 
 
-**Yields:**
+**Returns:**
  
- - <b>`List[Dict[str, Any]]`</b>:  A list containing dicts containing device names as keys and their info as values. 
+ - <b>`Generator[Dict[str, Any], None, None]`</b>:  A generator containing dicts containing device names as keys and their info as values. 
 
 ---
 
@@ -254,6 +296,8 @@ get_machine_api_object(lab_hash: 'str', machine_name: 'str') → Any
 ```
 
 Return the corresponding API object of a running device in a network scenario. 
+
+
 
 **Args:**
  
@@ -280,6 +324,8 @@ get_machine_info(
 
 Return information of a running device. 
 
+
+
 **Args:**
  
  - <b>`machine_name`</b> (str):  The device name. 
@@ -302,6 +348,8 @@ get_release_version() → str
 
 Return the current manager version. 
 
+
+
 **Returns:**
  
  - <b>`str`</b>:  The current manager version. 
@@ -316,10 +364,17 @@ undeploy_lab(lab_hash: 'str', selected_machines: 'Set[str]' = None) → None
 
 Undeploy a Kathara network scenario. 
 
+
+
 **Args:**
  
  - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
  - <b>`selected_machines`</b> (Set[str]):  If not None, undeploy only the specified devices. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -331,9 +386,16 @@ update_lab(lab: 'Lab') → None
 
 Update a running network scenario. 
 
+
+
 **Args:**
  
- - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
+ - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -345,9 +407,16 @@ wipe(all_users: 'bool' = False) → None
 
 Undeploy all the running network scenarios. 
 
+
+
 **Args:**
  
  - <b>`all_users`</b> (bool):  If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
+
+
+
+**Returns:**
+ None 
 
 
 

@@ -37,10 +37,17 @@ __init__(name: Optional[str], path: str = None) → None
 
 Create a new instance of a Kathara network scenario. 
 
+
+
 **Args:**
  
  - <b>`name`</b> (str):  The name of the network scenario. 
  - <b>`path`</b> (str):  The path to the network scenario directory, if exists. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -55,10 +62,17 @@ add_option(name: str, value: Any) → None
 
 Add an option to the network scenario. 
 
+
+
 **Args:**
  
  - <b>`name`</b> (str):  The name of the option. 
  - <b>`value`</b> (Any):  The value of the option. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -70,9 +84,16 @@ apply_dependencies(dependencies: List[str]) → None
 
 Order the machines list of the network scenario to respect the boot dependencies. 
 
+
+
 **Args:**
  
  - <b>`dependencies`</b> (List[str]):  If True, dependencies are applied. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -88,11 +109,18 @@ assign_meta_to_machine(
 
 Assign a meta information to the specified device. 
 
+
+
 **Args:**
  
  - <b>`machine_name`</b> (str):  The name of the device. 
  - <b>`meta_name`</b> (str):  The name of the meta property. 
  - <b>`meta_value`</b> (str):  The value of the meta property. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -110,9 +138,16 @@ attach_external_links(external_links: Dict[str, ExternalLink]) → None
 
 Attach external links to the network scenario. 
 
+
+
 **Args:**
  
  - <b>`external_links`</b> (Dict[Kathara.model.Link, Kathara.model.ExternalLink]):  Keys are Link objects, values are ExternalLink objects. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -138,11 +173,18 @@ connect_machine_to_link(
 
 Connect the specified machine to the specified collision domain. 
 
+
+
 **Args:**
  
  - <b>`machine_name`</b> (str):  The device name. 
  - <b>`link_name`</b> (str):  The collision domain. 
  - <b>`machine_iface_number`</b> (int):  The number of the device interface to connect. If it is None, the fist free  number is used. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -160,6 +202,13 @@ create_shared_folder() → None
 
 If the network scenario has a directory, create the network scenario shared folder. 
 
+
+
+**Returns:**
+  None 
+
+
+
 **Raises:**
  
  - <b>`Exception`</b>:  The shared folder is a Symlink, delete it. 
@@ -174,6 +223,8 @@ get_or_new_link(name: str) → Link
 ```
 
 Get the specified collision domain. If it not exists, create and add it to the collision domains list. 
+
+
 
 **Args:**
  
@@ -194,6 +245,8 @@ get_or_new_machine(name: str, **kwargs: Dict[str, Any]) → Machine
 ```
 
 Get the specified device. If it not exists, create and add it to the machines list. 
+
+
 
 **Args:**
  
@@ -216,6 +269,8 @@ has_path() → bool
 
 Check if the network scenario has a directory. 
 
+
+
 **Returns:**
  
  - <b>`bool`</b>:  True if it self.path is not None, else False. 
@@ -230,9 +285,16 @@ intersect_machines(selected_machines: Union[List[str], Set[str]]) → None
 
 Delete network scenario devices and collision domains not in selected devices, passed from command line. It has side effect on the current network scenario. 
 
+
+
 **Args:**
  
  - <b>`selected_machines`</b> (Set[str]):  A set with selected devices names. 
+
+
+
+**Returns:**
+ None 
 
 
 

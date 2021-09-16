@@ -38,6 +38,8 @@ get_full_name() → str
 
 Return the external link full name: <name>.<vlan-tag> 
 
+
+
 **Returns:**
  
  - <b>`(str)`</b>:  external link full name 
@@ -51,6 +53,8 @@ get_name_and_vlan() → Tuple[str, Optional[int]]
 ```
 
 Return a tuple composed by the name of the attached interface and, if present, the vlan tag. The interface name is computed appending the interface name to the vlan tag (if present). If the length of interface name + vlan tag is more than 15 chars, the interface name is truncated in order to fit the whole string in 15 chars. 
+
+
 
 **Returns:**
  

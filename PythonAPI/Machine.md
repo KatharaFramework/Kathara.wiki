@@ -35,11 +35,18 @@ __init__(lab: 'Lab', name: str, **kwargs) → None
 
 Create a new instance of a Kathara device. 
 
+
+
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab):  The Kathara network scenario of the new device. 
  - <b>`name`</b> (str):  The name of the device. 
  - <b>`**kwargs (Dict[str, Any])`</b>:  Specifies the optional parameters of the device. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -54,10 +61,17 @@ add_interface(link: 'Link', number: int = None) → None
 
 Add an interface to the device attached to the specified collision domain. 
 
+
+
 **Args:**
  
  - <b>`link`</b> (Kathara.model.Link):  The Kathara collision domain to attach 
  - <b>`number`</b> (int):  the number of the new interface. If it is None, the first free number is selected. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -75,10 +89,17 @@ add_meta(name: str, value: Any) → None
 
 Add a meta property to the device. 
 
+
+
 **Args:**
  
  - <b>`name`</b> (str):  The name of the property. 
  - <b>`value`</b> (Any):  The value of the property. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -96,6 +117,11 @@ check() → None
 
 Sorts interfaces ignoring the missing positions. 
 
+
+
+**Returns:**
+  None 
+
 ---
 
 ### <kbd>method</kbd> `connect`
@@ -106,9 +132,16 @@ connect(terminal_name: str) → None
 
 Connect to the device with the specified terminal. 
 
+
+
 **Args:**
  
  - <b>`terminal_name`</b> (str):  The name of the terminal to use for the connection.  The application must be correctly installed in the host system.  This option is only visible on Linux and macOS.  On Linux, options are /usr/bin/xterm, TMUX or an user-defined path.  On macOS, options are Terminal (default system terminal), iTerm or TMUX.  Default to /usr/bin/xterm on Linux and Terminal on macOS. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
@@ -119,6 +152,8 @@ get_cpu(multiplier: int = 1) → Optional[int]
 ```
 
 Get the CPU limit, multiplied by a specific multiplier. User should pass a float value ranging from 0 to max user CPUs. It is took from options, or machine meta. 
+
+
 
 **Args:**
   multiplier (int): 
@@ -139,6 +174,8 @@ get_image() → str
 
 Get the image of the device, if defined in options or machine meta. If not use default one. 
 
+
+
 **Returns:**
  
  - <b>`str`</b>:  The name of the device image. 
@@ -152,6 +189,8 @@ get_mem() → str
 ```
 
 Get memory limit, if defined in options. If not use the value from device meta. 
+
+
 
 **Returns:**
  
@@ -167,6 +206,8 @@ get_num_terms() → int
 
 Get the number of terminal to be opened for the device. 
 
+
+
 **Returns:**
  
  - <b>`int`</b>:  The number of terminal to be opened. 
@@ -181,6 +222,8 @@ get_ports() → Optional[Dict[Tuple[int, str], int]]
 
 Get the port mapping of the device. 
 
+
+
 **Returns:**
  
  - <b>`Dict[(int, str), int]`</b>:  Keys are pairs (host_port, protocol), values specifies the guest_port. 
@@ -194,6 +237,8 @@ is_ipv6_enabled() → bool
 ```
 
 Check if ipv6 is enabled on the device. 
+
+
 
 **Returns:**
  
@@ -225,9 +270,16 @@ update_meta(args: Dict[str, Any]) → None
 
 Update the device meta. 
 
+
+
 **Args:**
  
  - <b>`args`</b> (Dict[str, Any]):  Keys are the meta properties names, values are the updated meta properties values. 
+
+
+
+**Returns:**
+ None 
 
 
 
