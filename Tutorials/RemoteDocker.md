@@ -49,7 +49,8 @@ This will open the setting menu:
   ╚═════════════════════════════════════════════════════════════════════════╝
 ```
 
-In the setting menu, select `Insert a remote Docker Daemon URL` to insert the remote Docker daemon url.
+In the setting menu, select `Insert a remote Docker Daemon URL` to insert the remote Docker daemon url in the
+format: `http:<remote-url>:<remote-port>`.
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
