@@ -1,7 +1,7 @@
-Kathará allows deploying network scenarios shared by the user on the same host, either local or remote 
-(see the [Remote Docker Connection guide](RemoteDocker.md)).
+Kathará allows deploying network scenarios sharing collision domains with the user on the same host, 
+either local or remote (see the [Remote Docker Connection guide](RemoteDocker.md)).
 
-To enable multiuser network scenarios, open the Kathará settings: 
+To enable shared collision domains, open the Kathará settings: 
 
 ```bash
 kathara settings
@@ -31,7 +31,7 @@ This will open the setting menu:
   ║    9 - Enable IPv6                                                      ║
   ║   10 - Automatically mount /hosthome on startup                         ║
   ║   11 - Automatically mount /shared on startup                           ║
-  ║   12 - Enable multiuser scenarios                                       ║
+  ║   12 - Enable Shared Collision Domains between users                    ║
   ║   13 - Insert a remote Docker Daemon URL                                ║
   ║   14 - Insert a Docker Daemon TLS Cert Path                             ║
   ║   15 - Exit                                                             ║
@@ -40,19 +40,19 @@ This will open the setting menu:
   ╚═════════════════════════════════════════════════════════════════════════╝
 ```
 
-Select option 12 to enable multiuser scenarios: 
+Select option 12 to enable shared Collision Domains between users: 
 
 ```
   ╔═════════════════════════════════════════════════════════════════════════╗
   ║                                                                         ║
-  ║                       Enable multiuser scenarios                        ║
+  ║              Enable Shared Collision Domains between users              ║
   ║                                                                         ║
-  ║                              Current: Yes                               ║
+  ║                               Current: No                               ║
   ║                                                                         ║
   ╠═════════════════════════════════════════════════════════════════════════╣
   ║                                                                         ║
-  ║    This option disables the per-user scenario creation and allows to    ║
-  ║           interact on the same devices and collision domains.           ║
+  ║  This option allows to connect devices of different users to the same   ║
+  ║                           collision domains.                            ║
   ║                             Default is No.                              ║
   ║                                                                         ║
   ╠═════════════════════════════════════════════════════════════════════════╣
@@ -65,5 +65,5 @@ Select option 12 to enable multiuser scenarios:
   ╚═════════════════════════════════════════════════════════════════════════╝
 ```
 
-If different users (on the same host or connected to the same docker daemon) enable the multiuser option, 
-they can interact with all the devices deployed and work together. 
+If different users (on the same host or connected to the same docker daemon) enable the shared collision domain option, 
+they can connect their devices with the devices deployed by other users. 

@@ -13,7 +13,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
   * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
   * [Old Netkit Labs](https://www.netkit.org/exams.html)
 * Tutorials
-  * [Multi-User Lab](MultiUser)
+  * [Multi-User Lab](SharedCollisionDomains)
   * [Remote Docker Connection](RemoteDocker)
   * [Kathará Python API](Kathara-Python-API)  
 * Installation Guide
