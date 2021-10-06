@@ -30,10 +30,12 @@ A Kathara device. Contains information about the device and the API object to in
 ### <kbd>method</kbd> `__init__`
 
 ```python
-__init__(lab: 'Lab', name: str, **kwargs)
+__init__(lab: 'Lab', name: str, **kwargs) → None
 ```
 
 Create a new instance of a Kathara device. 
+
+
 
 **Args:**
  
@@ -43,21 +45,33 @@ Create a new instance of a Kathara device.
 
 
 
+**Returns:**
+ None 
+
+
+
 
 ---
 
 ### <kbd>method</kbd> `add_interface`
 
 ```python
-add_interface(link: 'Link', number: int = None)
+add_interface(link: 'Link', number: int = None) → None
 ```
 
 Add an interface to the device attached to the specified collision domain. 
+
+
 
 **Args:**
  
  - <b>`link`</b> (Kathara.model.Link):  The Kathara collision domain to attach 
  - <b>`number`</b> (int):  the number of the new interface. If it is None, the first free number is selected. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -70,15 +84,22 @@ Add an interface to the device attached to the specified collision domain.
 ### <kbd>method</kbd> `add_meta`
 
 ```python
-add_meta(name: str, value: Any)
+add_meta(name: str, value: Any) → None
 ```
 
 Add a meta property to the device. 
+
+
 
 **Args:**
  
  - <b>`name`</b> (str):  The name of the property. 
  - <b>`value`</b> (Any):  The value of the property. 
+
+
+
+**Returns:**
+ None 
 
 
 
@@ -91,34 +112,48 @@ Add a meta property to the device.
 ### <kbd>method</kbd> `check`
 
 ```python
-check()
+check() → None
 ```
 
-Sorts the dictionary of interfaces ignoring the missing positions. 
+Sorts interfaces ignoring the missing positions. 
+
+
+
+**Returns:**
+  None 
 
 ---
 
 ### <kbd>method</kbd> `connect`
 
 ```python
-connect(terminal_name: str)
+connect(terminal_name: str) → None
 ```
 
 Connect to the device with the specified terminal. 
 
+
+
 **Args:**
  
  - <b>`terminal_name`</b> (str):  The name of the terminal to use for the connection.  The application must be correctly installed in the host system.  This option is only visible on Linux and macOS.  On Linux, options are /usr/bin/xterm, TMUX or an user-defined path.  On macOS, options are Terminal (default system terminal), iTerm or TMUX.  Default to /usr/bin/xterm on Linux and Terminal on macOS. 
+
+
+
+**Returns:**
+ None 
 
 ---
 
 ### <kbd>method</kbd> `get_cpu`
 
 ```python
-get_cpu(multiplier: int = 1) → Union[int, NoneType]
+get_cpu(multiplier: int = 1) → Optional[int]
 ```
 
 Get the CPU limit, multiplied by a specific multiplier. User should pass a float value ranging from 0 to max user CPUs. It is took from options, or machine meta. 
+
+
 
 **Args:**
   multiplier (int): 
@@ -127,7 +162,7 @@ Get the CPU limit, multiplied by a specific multiplier. User should pass a float
 
 **Returns:**
  
- - <b>`Union[int, None]`</b>:  The CPU limit of the device. 
+ - <b>`Optional[int]`</b>:  The CPU limit of the device. 
 
 ---
 
@@ -138,6 +173,8 @@ get_image() → str
 ```
 
 Get the image of the device, if defined in options or machine meta. If not use default one. 
+
+
 
 **Returns:**
  
@@ -153,6 +190,8 @@ get_mem() → str
 
 Get memory limit, if defined in options. If not use the value from device meta. 
 
+
+
 **Returns:**
  
  - <b>`str`</b>:  The memory limit of the device. 
@@ -167,6 +206,8 @@ get_num_terms() → int
 
 Get the number of terminal to be opened for the device. 
 
+
+
 **Returns:**
  
  - <b>`int`</b>:  The number of terminal to be opened. 
@@ -176,10 +217,12 @@ Get the number of terminal to be opened for the device.
 ### <kbd>method</kbd> `get_ports`
 
 ```python
-get_ports() → Dict[Tuple[int, str], int]
+get_ports() → Optional[Dict[Tuple[int, str], int]]
 ```
 
 Get the port mapping of the device. 
+
+
 
 **Returns:**
  
@@ -195,6 +238,8 @@ is_ipv6_enabled() → bool
 
 Check if ipv6 is enabled on the device. 
 
+
+
 **Returns:**
  
  - <b>`bool`</b>:  True if it is enabled, else False. 
@@ -204,7 +249,7 @@ Check if ipv6 is enabled on the device.
 ### <kbd>method</kbd> `pack_data`
 
 ```python
-pack_data() → bytes
+pack_data() → Optional[bytes]
 ```
 
 Pack machine data into a .tar.gz file and returns the tar content as a byte array. While packing files, it also applies the win2linux patch in order to remove UTF-8 BOM. 
@@ -220,14 +265,21 @@ Pack machine data into a .tar.gz file and returns the tar content as a byte arra
 ### <kbd>method</kbd> `update_meta`
 
 ```python
-update_meta(args: Dict[str, Any])
+update_meta(args: Dict[str, Any]) → None
 ```
 
 Update the device meta. 
 
+
+
 **Args:**
  
  - <b>`args`</b> (Dict[str, Any]):  Keys are the meta properties names, values are the updated meta properties values. 
+
+
+
+**Returns:**
+ None 
 
 
 

@@ -7,12 +7,15 @@ For examples and tutorials check https://github.com/KatharaFramework/Kathara-Lab
 For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramework/Docker-Images.
 
 ## Index
-* [Wiki Home](Home)
 * [Manual](https://www.kathara.org/man-pages/kathara.1.html)
-* [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
-* [Old Netkit Labs](https://www.netkit.org/exams.html)
 * [Docker Images](https://github.com/KatharaFramework/Docker-Images)
-* [Kathará Python API](Kathara-Python-API)  
+* Labs
+  * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
+  * [Old Netkit Labs](https://www.netkit.org/exams.html)
+* Tutorials
+  * [Multi-User Lab](SharedCollisionDomains)
+  * [Remote Docker Connection](RemoteDocker)
+  * [Kathará Python API](Kathara-Python-API)  
 * Installation Guide
   * [Linux](Linux)
   * [Windows](Windows)
