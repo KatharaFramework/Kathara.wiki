@@ -4,7 +4,8 @@
 ## [Old Netkit Labs](http://wiki.netkit.org/index.php/Labs_Exams)
 ## [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 ## [Kathará Python API](Kathara-Python-API)
-
+ - [Get Started](Kathara-Python-API)
+ - [Documentations](Kathara-API-Docs)
 ## Installation Guide
  * [Linux](Linux)
  * [Windows](Windows)
