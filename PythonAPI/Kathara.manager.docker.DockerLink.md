@@ -1,0 +1,208 @@
+<!-- markdownlint-disable -->
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+# <kbd>module</kbd> `Kathara.manager.docker.DockerLink`
+
+
+
+
+**Global Variables**
+---------------
+- **PLUGIN_NAME**
+- **BRIDGE_LINK_NAME**
+
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/DockerLink#L23"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>class</kbd> `DockerLink`
+The class responsible for deploying Kathara collision domains as Docker networks and interact with them. 
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/__init__#L29"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.__init__`
+
+```python
+__init__(client: docker.client.DockerClient) → None
+```
+
+
+
+
+
+
+
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/create#L91"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.create`
+
+```python
+create(link: Kathara.model.Link.Link) → None
+```
+
+Create a Docker network representing the collision domain object and assign it to link.api_object. Also, connect external collision domains, if present. 
+
+
+
+**Args:**
+ 
+ - <b>`link`</b> (Kathara.model.Link.Link):  A Kathara collision domain. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/deploy_links#L32"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.deploy_links`
+
+```python
+deploy_links(lab: Kathara.model.Lab.Lab) → None
+```
+
+Deploy all the lab collision domains as Docker networks. 
+
+
+
+**Args:**
+ 
+ - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/get_docker_bridge#L211"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.get_docker_bridge`
+
+```python
+get_docker_bridge() → Union[NoneType, docker.models.networks.Network]
+```
+
+Return the Docker bridged network. 
+
+
+
+**Returns:**
+ 
+ - <b>`Union[None, docker.models.networks.Network]`</b>:  The Docker bridged network if exists, else None 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/get_links_api_objects_by_filters#L221"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.get_links_api_objects_by_filters`
+
+```python
+get_links_api_objects_by_filters(
+    lab_hash: str = None,
+    link_name: str = None,
+    user: str = None
+) → List[docker.models.networks.Network]
+```
+
+Return the Docker networks specified by lab_hash, machine_name and user. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of a network scenario. If specified, return all the networks in the scenario. 
+ - <b>`link_name`</b> (str):  The name of a network. If specified, return the specified networks of the scenario. 
+ - <b>`user`</b> (str):  The name of a user on the host. If specified, return only the networks of the user. 
+
+
+
+**Returns:**
+ 
+ - <b>`List[docker.models.networks.Network]`</b>:  A list of Docker networks. 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/get_network_name#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.get_network_name`
+
+```python
+get_network_name(name: str) → str
+```
+
+Return the name of a Docker network. 
+
+
+
+**Args:**
+ 
+ - <b>`name`</b> (str):  The name of a Kathara collision domain. 
+
+
+
+**Returns:**
+ 
+ - <b>`str`</b>:  The name of the Docker network in the format "|net_prefix|_|username_prefix|_|name|". 
+ - <b>`If shared collision domains, the format is`</b>:  "|net_prefix|_|lab_hash|". 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/undeploy#L134"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.undeploy`
+
+```python
+undeploy(lab_hash: str) → None
+```
+
+Undeploy all the collision domains of the scenario specified by lab_hash. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/docker/DockerLink/wipe#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `DockerLink.wipe`
+
+```python
+wipe(user: str = None) → None
+```
+
+Undeploy all the Docker networks of the specified user. If user is None, it undeploy all the Docker networks. 
+
+
+
+**Args:**
+ 
+ - <b>`user`</b> (str):  The name of a current user on the host 
+
+
+
+**Returns:**
+ None 
+
+
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

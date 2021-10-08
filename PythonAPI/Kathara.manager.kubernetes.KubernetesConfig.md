@@ -1,0 +1,67 @@
+<!-- markdownlint-disable -->
+
+<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+# <kbd>module</kbd> `Kathara.manager.kubernetes.KubernetesConfig`
+
+
+
+
+
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/KubernetesConfig#L6"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>class</kbd> `KubernetesConfig`
+Class responsible for loading Kubernetes configurations. 
+
+
+
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/get_cluster_user#L11"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesConfig.get_cluster_user`
+
+```python
+get_cluster_user() → str
+```
+
+Return the name of the current c 
+
+
+
+**Returns:**
+  str: 
+
+---
+
+<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/load_kube_config#L28"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesConfig.load_kube_config`
+
+```python
+load_kube_config() → None
+```
+
+Load a Kubernetes Configuration if Kathara is launched on a k8s master. 
+
+
+
+**Returns:**
+  None 
+
+
+
+**Raises:**
+ 
+ - <b>`ConnectionError`</b>:  Cannot read Kubernetes configuration. 
+
+
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

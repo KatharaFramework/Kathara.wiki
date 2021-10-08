@@ -1,5 +1,7 @@
 <!-- markdownlint-disable -->
 
+<a href="../scripts/pydoc/Kathara/manager/Kathara#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
 # <kbd>module</kbd> `Kathara.manager.Kathara`
 
 
@@ -12,12 +14,14 @@
 
 ---
 
+<a href="../scripts/pydoc/Kathara/manager/Kathara/Kathara#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
 ## <kbd>class</kbd> `Kathara`
+Facade class for interacting with Kathara. It is a proxy for the selected virtualization manager. 
 
+<a href="../scripts/pydoc/Kathara/manager/Kathara/__init__#L34"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-
-
-### <kbd>method</kbd> `__init__`
+### <kbd>method</kbd> `Kathara.__init__`
 
 ```python
 __init__() → None
@@ -32,7 +36,9 @@ __init__() → None
 
 ---
 
-### <kbd>method</kbd> `check_image`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/check_image#L211"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.check_image`
 
 ```python
 check_image(image_name: 'str') → None
@@ -60,7 +66,9 @@ Check if the specified image is valid.
 
 ---
 
-### <kbd>method</kbd> `connect_tty`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/connect_tty#L97"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.connect_tty`
 
 ```python
 connect_tty(
@@ -89,10 +97,12 @@ Connect to a device in a running network scenario, using the specified shell.
 
 ---
 
-### <kbd>method</kbd> `copy_files`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/copy_files#L126"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.copy_files`
 
 ```python
-copy_files(machine: 'Machine', guest_to_host: 'Dict[str, IOBase]') → None
+copy_files(machine: 'Machine', guest_to_host: 'Dict[str, io.IOBase]') → None
 ```
 
 Copy files on a running machine in the specified paths. 
@@ -101,7 +111,7 @@ Copy files on a running machine in the specified paths.
 
 **Args:**
  
- - <b>`machine`</b> (Kathara.model.Machine.Machine):  A running machine object. It must have the api_object field populated. 
+ - <b>`machine`</b> (Kathara.model.Machine):  A running machine object. It must have the api_object field populated. 
  - <b>`guest_to_host`</b> (Dict[str, io.IOBase]):  A dict containing the device path as key and  fileobj to copy in path as value. 
 
 
@@ -111,7 +121,9 @@ Copy files on a running machine in the specified paths.
 
 ---
 
-### <kbd>method</kbd> `deploy_lab`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/deploy_lab#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.deploy_lab`
 
 ```python
 deploy_lab(lab: 'Lab', selected_machines: 'Set[str]' = None) → None
@@ -123,7 +135,7 @@ Deploy a Kathara network scenario.
 
 **Args:**
  
- - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+ - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
  - <b>`selected_machines`</b> (Set[str]):  If not None, deploy only the specified devices. 
 
 
@@ -133,10 +145,12 @@ Deploy a Kathara network scenario.
 
 ---
 
-### <kbd>method</kbd> `exec`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/exec#L112"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.exec`
 
 ```python
-exec(lab_hash: 'str', machine_name: 'str', command: 'str') → (str, str)
+exec(lab_hash: 'str', machine_name: 'str', command: 'str') → Tuple[str, str]
 ```
 
 Exec a command on a device in a running network scenario. 
@@ -157,7 +171,9 @@ Exec a command on a device in a running network scenario.
 
 ---
 
-### <kbd>method</kbd> `get_available_managers_name`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_available_managers_name#L245"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_available_managers_name`
 
 ```python
 get_available_managers_name() → Dict[str, str]
@@ -173,7 +189,9 @@ Return a dict containing the available manager names.
 
 ---
 
-### <kbd>method</kbd> `get_formatted_lab_info`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_formatted_lab_info#L156"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_formatted_lab_info`
 
 ```python
 get_formatted_lab_info(
@@ -201,7 +219,9 @@ Return a formatted string with the information about the running devices.
 
 ---
 
-### <kbd>method</kbd> `get_formatted_machine_info`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_formatted_machine_info#L197"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_formatted_machine_info`
 
 ```python
 get_formatted_machine_info(
@@ -229,7 +249,9 @@ Return formatted information of a running device.
 
 ---
 
-### <kbd>method</kbd> `get_formatted_manager_name`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_formatted_manager_name#L236"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_formatted_manager_name`
 
 ```python
 get_formatted_manager_name() → str
@@ -245,7 +267,9 @@ Return a formatted string containing the current manager name.
 
 ---
 
-### <kbd>method</kbd> `get_instance`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_instance#L21"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_instance`
 
 ```python
 get_instance() → Kathara
@@ -261,7 +285,9 @@ Get an instance of the current Kathara Manager.
 
 ---
 
-### <kbd>method</kbd> `get_lab_info`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_lab_info#L140"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_lab_info`
 
 ```python
 get_lab_info(
@@ -289,7 +315,9 @@ Return information about the running devices.
 
 ---
 
-### <kbd>method</kbd> `get_machine_api_object`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_machine_api_object#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_machine_api_object`
 
 ```python
 get_machine_api_object(lab_hash: 'str', machine_name: 'str') → Any
@@ -312,7 +340,9 @@ Return the corresponding API object of a running device in a network scenario.
 
 ---
 
-### <kbd>method</kbd> `get_machine_info`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_machine_info#L183"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_machine_info`
 
 ```python
 get_machine_info(
@@ -340,7 +370,9 @@ Return information of a running device.
 
 ---
 
-### <kbd>method</kbd> `get_release_version`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/get_release_version#L227"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.get_release_version`
 
 ```python
 get_release_version() → str
@@ -356,7 +388,9 @@ Return the current manager version.
 
 ---
 
-### <kbd>method</kbd> `undeploy_lab`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/undeploy_lab#L71"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.undeploy_lab`
 
 ```python
 undeploy_lab(lab_hash: 'str', selected_machines: 'Set[str]' = None) → None
@@ -378,7 +412,9 @@ Undeploy a Kathara network scenario.
 
 ---
 
-### <kbd>method</kbd> `update_lab`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/update_lab#L59"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.update_lab`
 
 ```python
 update_lab(lab: 'Lab') → None
@@ -390,7 +426,7 @@ Update a running network scenario.
 
 **Args:**
  
- - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+ - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
 
 
 
@@ -399,7 +435,9 @@ Update a running network scenario.
 
 ---
 
-### <kbd>method</kbd> `wipe`
+<a href="../scripts/pydoc/Kathara/manager/Kathara/wipe#L84"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Kathara.wipe`
 
 ```python
 wipe(all_users: 'bool' = False) → None
@@ -410,13 +448,12 @@ Undeploy all the running network scenarios.
 
 
 **Args:**
- 
- - <b>`all_users`</b> (bool):  If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
+ all_users (bool): If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
 
 
 
 **Returns:**
- None 
+  None 
 
 
 
