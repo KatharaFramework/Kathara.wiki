@@ -16,7 +16,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
   * [Shared Collision Domains](SharedCollisionDomains)
   * [Remote Docker Connection](RemoteDocker)
   * [Kathará Python API](Kathara-Python-API)  
-* Installation Guide
+* [Installation Guide](Installation)
   * [Linux](Linux)
   * [Windows](Windows)
   * [Mac](Macos)

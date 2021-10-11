@@ -6,9 +6,9 @@
 ## [Kathará Python API](Kathara-Python-API)
  - [Get Started](Kathara-Python-API)
  - [Documentations](Kathara-API-Docs)
-## Installation Guide
+## [Installation Guide](Installation)
  * [Linux](Linux)
  * [Windows](Windows)
  * [Mac](Macos)
- * [Megalos](Megalos-(Kathara-on-Kubernetes)) (Kathará on Kubernetes)
+ * [Megalos](Megalos-(Kathara-on-Kubernetes)) (Kathará over Kubernetes)
 ## [How to Update](Update)
