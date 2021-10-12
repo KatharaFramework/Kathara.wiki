@@ -10,5 +10,5 @@
  * [Linux](Linux)
  * [Windows](Windows)
  * [Mac](Macos)
- * [Megalos](Megalos-(Kathara-on-Kubernetes)) (Kathará over Kubernetes)
+ * [Megalos](Megalos-(Kathara-over-Kubernetes)) (Kathará over Kubernetes)
 ## [How to Update](Update)
