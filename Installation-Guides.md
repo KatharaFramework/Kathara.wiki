@@ -1,4 +1,6 @@
-Kathará is cross-platform and supports all the main Operating Systems. To install Kathará, choose your OS and follow the instructions. 
+Kathará is cross-platform and supports all the main Operating Systems. 
+
+To install Kathará, choose your OS and follow the instructions. 
 
 ## [Linux](Linux)
 We support all the main Linux distributions: 
