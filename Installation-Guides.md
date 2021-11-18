@@ -20,4 +20,4 @@ Currently we support only the `x86` version of MacOS. The installation guide can
 Support for new M1 (ARM64) processors is under development. See [PR #108](https://github.com/KatharaFramework/Kathara/pull/130).
 
 ## [Megalos](Megalos-(Kathara-over-Kubernetes)) (Kathará over Kubernetes)
-Kathará offers a Manager (called Megalos) that allows to use Kubernetes as a backend virtualization system. The procedure to configure the Kubernetes cluster for Megalos can be found [here](Megalos-(Kathara-on-Kubernetes)).
+Kathará offers a Manager (called Megalos) that allows to use Kubernetes as a backend virtualization system. The procedure to configure the Kubernetes cluster for Megalos can be found [here](https://github.com/KatharaFramework/Kathara/wiki/Megalos-(Kathara-over-Kubernetes)).
