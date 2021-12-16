@@ -8,39 +8,71 @@ By default, Kathará depends on [Docker](https://www.docker.com/), but can also 
 	* You can also specify a different terminal emulator by using `kathara settings` command
 
 ## Debian-based
+
+We provide binaries for both `amd64` and `arm64`.
+
 ### Ubuntu
-1. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+1. Add Kathará public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
 2. Add the Kathará repo to your repos: `sudo add-apt-repository ppa:katharaframework/kathara`
 3. Update your apt cache by running `sudo apt update`
 4. Install Kathará running `sudo apt install kathara`
 ### Debian 9 and Debian 10
-1. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
-2. Add the kathara repo to your repos:
+1. Add Kathará public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+2. Add the Kathará repository:
 	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
 	```
 	deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main 
 	deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main 
 	```
-	You can do it by running the following commands:
-	* `echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/kathara.list`
-	* `echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/kathara.list`
+	* Or run the following commands:
+	```
+	echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/kathara.list
+	echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/kathara.list
+	```
 3. Update your apt cache by running `sudo apt update`
 4. Install Kathará running `sudo apt install kathara`
 ### Debian 11
-1. Add Kathara public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
-2. Add the kathara repo to your repos:
+1. Add Kathará public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+2. Add the Kathará repository:
 	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
 	```
 	deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
 	deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
 	```
-	You can do it by running the following commands:
-	* `echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/kathara.list`
-	* `echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee -a /etc/apt/sources.list.d/kathara.list`
-3. Manually install `libmpdec2` downloading the `.deb` ([download link](https://packages.debian.org/buster/libmpdec2)):
+	* Or run the following commands:
+	```
+	echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/kathara.list
+	echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee -a /etc/apt/sources.list.d/kathara.list
+	```
+3. Manually install `libmpdec2` downloading the `.deb` file:
 	```
 	wget http://ftp.it.debian.org/debian/pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb
 	sudo apt install ./libmpdec2_2.4.2-2_amd64.deb
+	```
+3. Update your apt cache by running `sudo apt update`
+4. Install Kathará running `sudo apt install kathara`
+
+## Kali Linux
+1. Add Kathará public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+2. Add the Kathará repository:
+	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
+	```
+	deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
+	deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
+	```
+	* Or run the following commands:
+	```
+	echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/kathara.list
+	echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee -a /etc/apt/sources.list.d/kathara.list
+	```
+3. Manually install `libmpdec2`, `libreadline7` and `libffi6` dependencies downloading the `.deb` files:
+	```
+	wget http://ftp.it.debian.org/debian/pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb
+	wget http://ftp.de.debian.org/debian/pool/main/libf/libffi/libffi6_3.2.1-9_amd64.deb
+	wget http://ftp.de.debian.org/debian/pool/main/r/readline/libreadline7_7.0-5_amd64.deb
+	sudo apt install ./libmpdec2_2.4.2-2_amd64.deb
+	sudo apt install ./libffi6_3.2.1-9_amd64.deb
+	sudo apt install ./libreadline7_7.0-5_amd64.deb
 	```
 3. Update your apt cache by running `sudo apt update`
 4. Install Kathará running `sudo apt install kathara`
