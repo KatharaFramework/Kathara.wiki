@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.kubernetes.KubernetesMachine`
 
@@ -17,12 +17,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/KubernetesMachine#L109"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L108"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesMachine`
 Class responsible for managing Kathara devices representation in Kubernetes. 
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/__init__#L115"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L112"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.__init__`
 
@@ -41,7 +41,7 @@ __init__(
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/connect#L494"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L492"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.connect`
 
@@ -72,7 +72,7 @@ Open a stream to the Kubernetes PoD specified by machine_name using the specifie
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/copy_files#L633"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L650"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.copy_files`
 
@@ -90,7 +90,7 @@ copy_files(
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/create#L187"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L185"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.create`
 
@@ -98,7 +98,7 @@ copy_files(
 create(machine: Kathara.model.Machine.Machine) → None
 ```
 
-Create a Kubernetes deployment and a PoD representing the machine and assign it to machine.api_object. 
+Create a Kubernetes deployment and a PoD representing the device and assign it to machine.api_object. 
 
 
 
@@ -113,21 +113,25 @@ Create a Kubernetes deployment and a PoD representing the machine and assign it 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/deploy_machines#L123"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L120"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.deploy_machines`
 
 ```python
-deploy_machines(lab: Kathara.model.Lab.Lab) → None
+deploy_machines(
+    lab: Kathara.model.Lab.Lab,
+    selected_machines: Set[str] = None
+) → None
 ```
 
-Deploy all the devices contained in lab.machines 
+Deploy all the devices contained in lab.machines. 
 
 
 
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+ - <b>`selected_machines`</b> (Set[str]):  A set containing the name of the devices to deploy. 
 
 
 
@@ -136,7 +140,7 @@ Deploy all the devices contained in lab.machines
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/exec#L576"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L577"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.exec`
 
@@ -147,9 +151,10 @@ exec(
     command: Union[str, List],
     tty: bool = False,
     stdin: bool = False,
-    stdin_buffer: List[str] = None,
-    stderr: bool = False
-) → Union[Tuple[str, str], NoneType]
+    stdin_buffer: List[Union[str, bytes]] = None,
+    stderr: bool = False,
+    is_stream: bool = False
+) → Generator[Tuple[bytes, bytes], NoneType, NoneType]
 ```
 
 Execute the command on the Kubernetes PoD specified by the lab_hash and the machine_name. 
@@ -163,18 +168,19 @@ Execute the command on the Kubernetes PoD specified by the lab_hash and the mach
  - <b>`command`</b> (str):  The command to execute. 
  - <b>`tty`</b> (bool):  If True, open a new tty. 
  - <b>`stdin`</b> (bool):  If True, open the stdin channel. 
- - <b>`stdin_buffer`</b> (List[str]):  List of command to pass to the stdin. 
+ - <b>`stdin_buffer`</b> (List[Union[str, bytes]]):  List of command to pass to the stdin. 
  - <b>`stderr`</b> (bool):  If True, return the stderr. 
+ - <b>`is_stream`</b> (bool):  If True, return a generator with each line.  If False, returns a generator with the complete output. 
 
 
 
 **Returns:**
  
- - <b>`Optional[Tuple[str, str]]`</b>:  A tuple formed by (stdout, stderr) relative to the commands to exec. 
+ - <b>`Generator[Tuple[bytes, bytes]]`</b>:  A generator of tuples containing the stdout and stderr in bytes. 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_deployment_name#L795"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L811"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_deployment_name`
 
@@ -198,7 +204,7 @@ Return the name of the Kubernetes deployment corresponding to 'name'.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_env_var_value_from_pod#L545"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L547"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_env_var_value_from_pod`
 
@@ -206,7 +212,7 @@ Return the name of the Kubernetes deployment corresponding to 'name'.
 get_env_var_value_from_pod(
     pod: kubernetes.client.models.v1_pod.V1Pod,
     var_name: str
-) → Union[str, NoneType]
+) → Optional[str]
 ```
 
 Return the value of an environment variable of the Kubernetes PoD. 
@@ -226,7 +232,7 @@ Return the value of an environment variable of the Kubernetes PoD.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_machine_api_object#L674"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L694"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machine_api_object`
 
@@ -251,15 +257,15 @@ Return the Kubernetes PoD specified by lab_hash and machine_name.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_machine_info#L694"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L713"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machine_info`
 
 ```python
-get_machine_info(machine_name: str, lab_hash: str = None) → Dict[str, Any]
+get_machine_info(machine_name: str, lab_hash: str = None) → List[Dict[str, Any]]
 ```
 
-Return a dict containing the machine info. 
+Return a list of dicts containing the devices info. 
 
 
 
@@ -272,11 +278,11 @@ Return a dict containing the machine info.
 
 **Returns:**
  
- - <b>`Dict[str, Any]`</b>:  A dict containing the machine info. 
+ - <b>`List[Dict[str, Any]]`</b>:  A list of dicts containing the devices info. 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_machines_api_objects_by_filters#L645"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L666"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machines_api_objects_by_filters`
 
@@ -304,7 +310,7 @@ Return the List of Kubernetes PoD.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/get_machines_info#L717"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L735"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machines_info`
 
@@ -332,7 +338,7 @@ Return a generator containing the info of the specified device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/undeploy#L391"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L387"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.undeploy`
 
@@ -340,7 +346,9 @@ Return a generator containing the info of the specified device.
 undeploy(lab_hash: str, selected_machines: Optional[Set[str]] = None) → None
 ```
 
-Undeploy all the running Kubernetes deployments and PoDs contained in the network scenario defined by the lab_hash. If selected_machines is not None, undeploy only the specified devices. 
+Undeploy all the running Kubernetes deployments and PoDs contained in the scenario defined by the lab_hash. 
+
+If selected_machines is not None, undeploy only the specified devices. 
 
 
 
@@ -356,7 +364,7 @@ Undeploy all the running Kubernetes deployments and PoDs contained in the networ
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesMachine/wipe#L429"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesMachine.py#L425"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.wipe`
 

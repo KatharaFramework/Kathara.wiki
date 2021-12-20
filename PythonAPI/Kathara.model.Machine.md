@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/model/Machine#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.model.Machine`
 
@@ -11,10 +11,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/Machine#L21"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L21"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Machine`
-A Kathara device. Contains information about the device and the API object to interact with the Manager. 
+A Kathara device. 
+
+Contains information about the device and the API object to interact with the Manager. 
 
 
 
@@ -31,7 +33,7 @@ A Kathara device. Contains information about the device and the API object to in
  - <b>`shutdown_path`</b> (str):  The path of the device shutdown file, if exists. 
  - <b>`folder`</b> (str):  The path of the device folder, if exists. 
 
-<a href="../scripts/pydoc/Kathara/model/Machine/__init__#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.__init__`
 
@@ -59,7 +61,7 @@ Create a new instance of a Kathara device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/add_interface#L90"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L90"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.add_interface`
 
@@ -89,7 +91,7 @@ Add an interface to the device attached to the specified collision domain.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/add_meta#L112"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L116"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.add_meta`
 
@@ -119,7 +121,7 @@ Add a meta property to the device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/check#L175"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L178"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.check`
 
@@ -142,7 +144,7 @@ Sorts interfaces check if there are missing positions.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/connect#L270"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L271"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.connect`
 
@@ -165,15 +167,17 @@ Connect to the device with the specified terminal.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/get_cpu#L385"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L382"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_cpu`
 
 ```python
-get_cpu(multiplier: int = 1) → Union[int, NoneType]
+get_cpu(multiplier: int = 1) → Optional[int]
 ```
 
-Get the CPU limit, multiplied by a specific multiplier. User should pass a float value ranging from 0 to max user CPUs. It is took from options, or machine meta. Otherwise, return None. 
+Get the CPU limit, multiplied by a specific multiplier. 
+
+User should pass a float value ranging from 0 to max user CPUs. Try to took it from options, or machine meta. Otherwise, return None. 
 
 
 
@@ -188,7 +192,7 @@ Get the CPU limit, multiplied by a specific multiplier. User should pass a float
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/get_image#L349"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L349"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_image`
 
@@ -206,7 +210,7 @@ Get the image of the device, if defined in options or machine meta. If not, use 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/get_mem#L359"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L358"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_mem`
 
@@ -224,7 +228,7 @@ Get memory limit, if defined in options. If not, use the value from device meta.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/get_num_terms#L422"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L418"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_num_terms`
 
@@ -242,12 +246,12 @@ Get the number of terminal to be opened for the device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/get_ports#L410"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L407"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_ports`
 
 ```python
-get_ports() → Union[Dict[Tuple[int, str], int], NoneType]
+get_ports() → Optional[Dict[Tuple[int, str], int]]
 ```
 
 Get the port mapping of the device. 
@@ -260,7 +264,7 @@ Get the port mapping of the device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/is_ipv6_enabled#L446"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L441"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.is_ipv6_enabled`
 
@@ -278,15 +282,17 @@ Check if IPv6 is enabled on the device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/pack_data#L196"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L197"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.pack_data`
 
 ```python
-pack_data() → Union[bytes, NoneType]
+pack_data() → Optional[bytes]
 ```
 
-Pack machine data into a .tar.gz file and returns the tar content as a byte array. While packing files, it also applies the win2linux patch in order to remove UTF-8 BOM. 
+Pack machine data into a .tar.gz file and returns the tar content as a byte array. 
+
+While packing files, it also applies the win2linux patch in order to remove UTF-8 BOM. 
 
 
 
@@ -296,7 +302,7 @@ Pack machine data into a .tar.gz file and returns the tar content as a byte arra
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Machine/update_meta#L459"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Machine.py#L453"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_meta`
 

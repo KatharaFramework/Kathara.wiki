@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.kubernetes.KubernetesNamespace`
 
@@ -11,12 +11,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/KubernetesNamespace#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesNamespace`
 Class responsible for interacting with Kubernetes namespaces. 
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/__init__#L17"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L15"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesNamespace.__init__`
 
@@ -33,14 +33,14 @@ __init__() → None
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/create#L20"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L18"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesNamespace.create`
 
 ```python
 create(
     lab: Kathara.model.Lab.Lab
-) → Union[kubernetes.client.models.v1_namespace.V1Namespace, NoneType]
+) → Optional[kubernetes.client.models.v1_namespace.V1Namespace]
 ```
 
 Return a Kubernetes namespace from a Kathara network scenario. 
@@ -59,7 +59,7 @@ Return a Kubernetes namespace from a Kathara network scenario.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/get_all#L67"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L62"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesNamespace.get_all`
 
@@ -77,7 +77,7 @@ Return an Iterable containing all the Kubernetes namespaces relatively to Kathar
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/undeploy#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L37"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesNamespace.undeploy`
 
@@ -100,7 +100,7 @@ Delete the Kubernetes namespace corresponding to the lab_hash.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesNamespace/wipe#L55"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesNamespace.py#L51"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesNamespace.wipe`
 

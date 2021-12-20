@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.docker.DockerMachine`
 
@@ -17,12 +17,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/DockerMachine#L87"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L85"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `DockerMachine`
 The class responsible for deploying Kathara devices as Docker container and interact with them. 
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/__init__#L93"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L89"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.__init__`
 
@@ -42,7 +42,7 @@ __init__(
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/connect#L447"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L450"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.connect`
 
@@ -75,7 +75,7 @@ Open a stream to the Docker container specified by machine_name using the specif
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/copy_files#L538"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L548"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.copy_files`
 
@@ -104,7 +104,7 @@ Copy the files contained in tar_data in the Docker container path specified by t
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/create#L167"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L166"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.create`
 
@@ -127,12 +127,15 @@ Create a Docker container representing the device and assign it to machine.api_o
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/deploy_machines#L98"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L94"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.deploy_machines`
 
 ```python
-deploy_machines(lab: Kathara.model.Lab.Lab) → None
+deploy_machines(
+    lab: Kathara.model.Lab.Lab,
+    selected_machines: Set[str] = None
+) → None
 ```
 
 Deploy all the lab devices as Docker containers. 
@@ -142,6 +145,7 @@ Deploy all the lab devices as Docker containers.
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
+ - <b>`selected_machines`</b> (Set[str]):  A set containing the name of the devices to deploy. 
 
 
 
@@ -150,7 +154,7 @@ Deploy all the lab devices as Docker containers.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/exec#L508"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L518"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.exec`
 
@@ -161,7 +165,7 @@ exec(
     command: str,
     user: str = None,
     tty: bool = True
-) → Tuple[str, str]
+) → Generator[Tuple[bytes, bytes], NoneType, NoneType]
 ```
 
 Execute the command on the Docker container specified by the lab_hash and the machine_name. 
@@ -180,11 +184,11 @@ Execute the command on the Docker container specified by the lab_hash and the ma
 
 **Returns:**
  
- - <b>`Tuple[stdout`</b>:  str, stderr: str]: A tuple containing the stdout and stderr. 
+ - <b>`Generator[Tuple[bytes, bytes]]`</b>:  A generator of tuples containing the stdout and stderr in bytes. 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/get_container_name#L723"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L726"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_container_name`
 
@@ -209,7 +213,7 @@ Return the name of a Docker container.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/get_machine_api_object#L576"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L584"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machine_api_object`
 
@@ -239,7 +243,7 @@ Return the Docker container object specified by lab_hash and machine_name.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/get_machine_info#L599"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L606"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machine_info`
 
@@ -269,7 +273,7 @@ Return a list of dicts containing the devices info.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/get_machines_api_objects_by_filters#L553"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L562"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machines_api_objects_by_filters`
 
@@ -299,7 +303,7 @@ Return the Docker containers objects specified by lab_hash, machine_name and use
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/get_machines_info#L624"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L630"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machines_info`
 
@@ -329,7 +333,7 @@ Return a generator containing the info of the specified device.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/start#L316"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L314"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.start`
 
@@ -337,7 +341,9 @@ Return a generator containing the info of the specified device.
 start(machine: Kathara.model.Machine.Machine) → None
 ```
 
-Start the Docker container representing the device. Connect the container to the networks, run the startup commands and open a terminal (if requested). 
+Start the Docker container representing the device. 
+
+Connect the container to the networks, run the startup commands and open a terminal (if requested). 
 
 
 
@@ -347,7 +353,7 @@ Start the Docker container representing the device. Connect the container to the
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/undeploy#L370"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L376"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.undeploy`
 
@@ -355,7 +361,9 @@ Start the Docker container representing the device. Connect the container to the
 undeploy(lab_hash: str, selected_machines: Set[str] = None) → None
 ```
 
-Undeploy the devices contained in the network scenario defined by the lab_hash. If a set of selected_machines is specified, undeploy only the specified devices. 
+Undeploy the devices contained in the network scenario defined by the lab_hash. 
+
+If a set of selected_machines is specified, undeploy only the specified devices. 
 
 
 
@@ -371,7 +379,7 @@ Undeploy the devices contained in the network scenario defined by the lab_hash. 
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/update#L291"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L288"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.update`
 
@@ -379,7 +387,9 @@ Undeploy the devices contained in the network scenario defined by the lab_hash. 
 update(machine: Kathara.model.Machine.Machine) → None
 ```
 
-Update the Docker container representing the machine creating a new Docker network for each link contained in machine.interfaces that is not already attached to the container. 
+Update the Docker container representing the machine. 
+
+Create a new Docker network for each link contained in machine.interfaces that is not already attached to the container. 
 
 
 
@@ -394,7 +404,7 @@ Update the Docker container representing the machine creating a new Docker netwo
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerMachine/wipe#L409"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerMachine.py#L415"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.wipe`
 

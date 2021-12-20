@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/model/Link#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Link.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.model.Link`
 
@@ -14,10 +14,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/model/Link/Link#L9"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Link.py#L9"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Link`
-A Kathara collision domain. Contains information about the collision domain and the API object to interact with the Manager. 
+A Kathara collision domain. 
+
+Contains information about the collision domain and the API object to interact with the Manager. 
 
 
 
@@ -28,7 +30,7 @@ A Kathara collision domain. Contains information about the collision domain and 
  - <b>`external`</b> (List[Kathara.model.ExternalLink]):  List of the ExternalLinks attached to this collision domain. 
  - <b>`api_object`</b> (Any):  To interact with the current Kathara Manager. 
 
-<a href="../scripts/pydoc/Kathara/model/Link/__init__#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/model/Link.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Link.__init__`
 

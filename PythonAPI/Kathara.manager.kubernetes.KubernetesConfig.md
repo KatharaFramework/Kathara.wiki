@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesConfig.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.kubernetes.KubernetesConfig`
 
@@ -11,7 +11,7 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/KubernetesConfig#L6"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesConfig.py#L6"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesConfig`
 Class responsible for loading Kubernetes configurations. 
@@ -21,7 +21,7 @@ Class responsible for loading Kubernetes configurations.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/get_cluster_user#L11"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesConfig.py#L8"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesConfig.get_cluster_user`
 
@@ -29,7 +29,7 @@ Class responsible for loading Kubernetes configurations.
 get_cluster_user() → str
 ```
 
-Return the name of the current c 
+Return the name of the current cluster user. 
 
 
 
@@ -38,7 +38,7 @@ Return the name of the current c
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/kubernetes/KubernetesConfig/load_kube_config#L28"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/kubernetes/KubernetesConfig.py#L24"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesConfig.load_kube_config`
 

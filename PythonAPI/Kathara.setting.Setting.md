@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/setting/Setting#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.setting.Setting`
 
@@ -17,12 +17,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/Setting#L35"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L35"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Setting`
 Class responsible for interacting with Kathara Settings. 
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/__init__#L61"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L58"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.__init__`
 
@@ -39,13 +39,15 @@ __init__() → None
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/check#L149"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L143"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check`
 
 ```python
 check() → None
 ```
+
+Chek if Kathara is correctly working. 
 
 Check if the the selected manager and terminal are available. Check the presence of Kathara updates. Check the correctness and validity of the net_prefix, device_prefix and debug level. 
 
@@ -56,7 +58,7 @@ Check if the the selected manager and terminal are available. Check the presence
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/check_image#L216"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L210"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check_image`
 
@@ -86,7 +88,7 @@ Check if the specified image is valid.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/check_manager#L200"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L195"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check_manager`
 
@@ -109,7 +111,7 @@ Check if the selected manager is available.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/check_terminal#L236"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L229"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check_terminal`
 
@@ -133,7 +135,7 @@ Check that the selected terminal is available.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/get_instance#L48"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.get_instance`
 
@@ -151,7 +153,7 @@ Return an instance of Setting.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/load#L89"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L86"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.load`
 
@@ -168,7 +170,7 @@ Load the Kathara settings from disk.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/load_settings_addon#L271"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L263"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.load_settings_addon`
 
@@ -185,7 +187,7 @@ Load a setting addon to the base settings.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/save#L137"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L132"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.save`
 
@@ -202,7 +204,7 @@ Saves settings to a config.json file in the Kathara path.
 
 ---
 
-<a href="../scripts/pydoc/Kathara/setting/Setting/wipe#L126"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/setting/Setting.py#L122"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.wipe`
 

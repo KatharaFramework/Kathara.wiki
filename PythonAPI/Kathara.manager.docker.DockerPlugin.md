@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerPlugin#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerPlugin.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.docker.DockerPlugin`
 
@@ -16,12 +16,12 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerPlugin/DockerPlugin#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerPlugin.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `DockerPlugin`
 Class responsible for interacting with Docker Plugins. 
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerPlugin/__init__#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerPlugin.py#L20"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerPlugin.__init__`
 
@@ -38,7 +38,7 @@ __init__(client: docker.client.DockerClient)
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/DockerPlugin/check_and_download_plugin#L25"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/DockerPlugin.py#L23"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerPlugin.check_and_download_plugin`
 

@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../scripts/pydoc/Kathara/manager/docker/terminal/DockerTTYTerminal#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/terminal/DockerTTYTerminal.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.docker.terminal.DockerTTYTerminal`
 
@@ -11,14 +11,14 @@
 
 ---
 
-<a href="../scripts/pydoc/Kathara/manager/docker/terminal/DockerTTYTerminal/DockerTTYTerminal#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/terminal/DockerTTYTerminal.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `DockerTTYTerminal`
 
 
 
 
-<a href="../scripts/pydoc/Kathara/manager/docker/terminal/DockerTTYTerminal/__init__#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="Kathara/manager/docker/terminal/DockerTTYTerminal.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerTTYTerminal.__init__`
 
