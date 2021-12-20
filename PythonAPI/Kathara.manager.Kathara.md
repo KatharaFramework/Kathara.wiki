@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="Kathara/manager/Kathara.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.Kathara`
 
@@ -14,12 +14,12 @@
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Kathara`
 Facade class for interacting with Kathara. It is a proxy for the selected virtualization manager. 
 
-<a href="Kathara/manager/Kathara.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.__init__`
 
@@ -36,7 +36,7 @@ __init__() → None
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L197"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L197"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.check_image`
 
@@ -66,7 +66,7 @@ Check if the specified image is valid.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L90"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L90"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.connect_tty`
 
@@ -97,7 +97,7 @@ Connect to a device in a running network scenario, using the specified shell.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L117"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L117"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.copy_files`
 
@@ -121,7 +121,7 @@ Copy files on a running device in the specified paths.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L43"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L43"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.deploy_lab`
 
@@ -145,7 +145,7 @@ Deploy a Kathara network scenario.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L104"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L104"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.exec`
 
@@ -175,7 +175,7 @@ Exec a command on a device in a running network scenario.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L228"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L228"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_available_managers_name`
 
@@ -193,7 +193,7 @@ Return a dict containing the available manager names.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L145"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L145"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_formatted_lab_info`
 
@@ -223,7 +223,7 @@ Return a formatted string with the information about the running devices.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L184"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L184"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_formatted_machine_info`
 
@@ -253,7 +253,7 @@ Return formatted information of running devices with a specified name.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L220"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L220"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_formatted_manager_name`
 
@@ -271,7 +271,7 @@ Return a formatted string containing the current manager name.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_instance`
 
@@ -289,7 +289,7 @@ Get an instance of the current Kathara Manager.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L130"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L130"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_lab_info`
 
@@ -319,7 +319,7 @@ Return information about the running devices.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L158"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L158"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_machine_api_object`
 
@@ -344,7 +344,7 @@ Return the corresponding API object of a running device in a network scenario.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_machine_info`
 
@@ -374,7 +374,7 @@ Return information of running devices with a specified name.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L212"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L212"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.get_release_version`
 
@@ -392,7 +392,7 @@ Return the current manager version.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L66"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L66"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.undeploy_lab`
 
@@ -416,7 +416,7 @@ Undeploy a Kathara network scenario.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L55"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L55"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.update_lab`
 
@@ -439,7 +439,7 @@ Update a running network scenario.
 
 ---
 
-<a href="Kathara/manager/Kathara.py#L78"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/Kathara.py#L78"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Kathara.wipe`
 

@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="Kathara/manager/kubernetes/terminal/KubernetesWSTerminal.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/terminal/KubernetesWSTerminal.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.kubernetes.terminal.KubernetesWSTerminal`
 
@@ -14,7 +14,7 @@
 
 ---
 
-<a href="Kathara/manager/kubernetes/terminal/KubernetesWSTerminal.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/terminal/KubernetesWSTerminal.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesWSTerminal`
 
