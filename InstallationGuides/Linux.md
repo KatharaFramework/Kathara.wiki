@@ -90,4 +90,5 @@ We provide binaries for both `amd64` and `arm64`.
 1. Clone the Kathará AUR Repository: `git clone https://aur.archlinux.org/kathara.git`
 2. Enter the directory `cd kathara`
 3. Run the shell command to build the package: `makepkg -si`. This will also install the package.
-	* **NOTE**: Building Kathará from source code requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
+	* **NOTE**: Make sure you have Python 3.9 installed (both from AUR or from source).
+	* **NOTE**: Building Kathará from source requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
