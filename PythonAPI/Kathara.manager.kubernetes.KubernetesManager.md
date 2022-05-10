@@ -11,12 +11,12 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L23"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesManager`
 Class responsible for interacting with Kubernetes API. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L27"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L28"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.__init__`
 
@@ -33,7 +33,7 @@ __init__() → None
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L322"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L443"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.check_image`
 
@@ -56,14 +56,15 @@ Useless. The Check of the image is delegated to Kubernetes.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L141"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L155"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.connect_tty`
 
 ```python
 connect_tty(
-    lab_hash: str,
     machine_name: str,
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None,
     shell: str = None,
     logs: bool = False
 ) → None
@@ -75,8 +76,9 @@ Connect to a device in a running network scenario, using the specified shell.
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
  - <b>`machine_name`</b> (str):  The name of the device to connect. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario where the device is deployed. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario where the device is deployed. 
  - <b>`shell`</b> (str):  The name of the shell to use for connecting. 
  - <b>`logs`</b> (bool):  If True, print startup logs on stdout. 
 
@@ -85,9 +87,15 @@ Connect to a device in a running network scenario, using the specified shell.
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`Exception`</b>:  You must specify a running network scenario hash or name. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L176"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L212"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.copy_files`
 
@@ -114,7 +122,7 @@ Copy files on a running device in the specified paths.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L34"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L35"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.deploy_lab`
 
@@ -141,15 +149,16 @@ Deploy a Kathara network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L161"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L186"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.exec`
 
 ```python
 exec(
-    lab_hash: str,
     machine_name: str,
-    command: str
+    command: str,
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None
 ) → Generator[Tuple[bytes, bytes], NoneType, NoneType]
 ```
 
@@ -159,9 +168,10 @@ Exec a command on a device in a running network scenario.
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
  - <b>`machine_name`</b> (str):  The name of the device to connect. 
- - <b>`command`</b> (str):  The command to exec on the device 
+ - <b>`command`</b> (str):  The command to exec on the device. 
+ - <b>`lab_hash`</b> (Optional[str]):  The hash of the network scenario where the device is deployed. 
+ - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario where the device is deployed. 
 
 
 
@@ -169,69 +179,15 @@ Exec a command on a device in a running network scenario.
  
  - <b>`Generator[Tuple[bytes, bytes]]`</b>:  A generator of tuples containing the stdout and stderr in bytes. 
 
----
-
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
-
-### <kbd>method</kbd> `KubernetesManager.get_formatted_lab_info`
-
-```python
-get_formatted_lab_info(
-    lab_hash: str = None,
-    machine_name: str = None,
-    all_users: bool = False
-) → str
-```
-
-Return a formatted string with the information about the running devices. 
 
 
-
-**Args:**
+**Raises:**
  
- - <b>`lab_hash`</b> (str):  If not None, return information of the corresponding network scenario. 
- - <b>`machine_name`</b> (str):  If not None, return information of the specified device. 
- - <b>`all_users`</b> (bool):  If True, return information about the device of all users. 
-
-
-
-**Returns:**
- 
- - <b>`str`</b>:  String containing devices info 
+ - <b>`Exception`</b>:  You must specify a running network scenario hash or name. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L290"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
-
-### <kbd>method</kbd> `KubernetesManager.get_formatted_machine_info`
-
-```python
-get_formatted_machine_info(
-    machine_name: str,
-    lab_hash: str = None,
-    all_users: bool = False
-) → str
-```
-
-Return formatted information of running devices with a specified name. 
-
-
-
-**Args:**
- 
- - <b>`machine_name`</b> (str):  The device name. 
- - <b>`lab_hash`</b> (str):  If not None, search the device in the specified network scenario. 
- - <b>`all_users`</b> (bool):  If True, search the device among all the users devices. 
-
-
-
-**Returns:**
- 
- - <b>`str`</b>:  The formatted devices properties. 
-
----
-
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L342"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L463"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.get_formatted_manager_name`
 
@@ -249,42 +205,149 @@ Return a formatted string containing the current manager name.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L194"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L281"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `KubernetesManager.get_lab_info`
+### <kbd>method</kbd> `KubernetesManager.get_link_api_object`
 
 ```python
-get_lab_info(
+get_link_api_object(
+    link_name: str,
     lab_hash: str = None,
-    machine_name: str = None,
+    lab_name: str = None,
     all_users: bool = False
-) → Generator[Dict[str, Any], NoneType, NoneType]
+) → Any
 ```
 
-Return information about the running devices. 
+Return the corresponding API object of a collision domain in a network scenario. 
 
 
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  If not None, return information of the corresponding network scenario. 
- - <b>`machine_name`</b> (str):  If not None, return information of the specified device. 
- - <b>`all_users`</b> (bool):  If True, return information about the device of all users. 
+ - <b>`link_name`</b> (str):  The name of the collision domain. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, return information about collision domains of all users. 
 
 
 
 **Returns:**
  
- - <b>`Generator[Dict[str, Any], None, None]`</b>:  A generator containing dicts containing device names as keys and their info as values. 
+ - <b>`Any`</b>:  Kubernetes API object of the network. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L258"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L411"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesManager.get_link_stats`
+
+```python
+get_link_stats(
+    link_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → Generator[Kathara.manager.kubernetes.stats.KubernetesLinkStats.KubernetesLinkStats, NoneType, NoneType]
+```
+
+Return information of the specified deployed network in a specified network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`link_name`</b> (str):  The link name. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, search the network among all the users networks. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[KubernetesLinkStats, None, None]`</b>:  A generator containing KubernetesLinkStats objects with  the network statistics. 
+
+
+
+**Raises:**
+ 
+ - <b>`Exception`</b>:  You must specify a running network scenario hash or name. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L313"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesManager.get_links_api_objects`
+
+```python
+get_links_api_objects(
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → List[Any]
+```
+
+Return API objects of collision domains in a network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about collision domains of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`List[Any]`</b>:  Kubernetes API objects of networks. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L387"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesManager.get_links_stats`
+
+```python
+get_links_stats(
+    lab_hash: str = None,
+    lab_name: str = None,
+    link_name: str = None,
+    all_users: bool = False
+) → Generator[Dict[str, Kathara.manager.kubernetes.stats.KubernetesLinkStats.KubernetesLinkStats], NoneType, NoneType]
+```
+
+Return information about deployed Kubernetes networks. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash. 
+ - <b>`link_name`</b> (str):  If specified return all the networks with link_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about the networks of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, KubernetesLinkStats], None, None]`</b>:  A generator containing dicts that has API Object  identifier as keys and KubernetesLinkStats objects as values. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L227"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.get_machine_api_object`
 
 ```python
-get_machine_api_object(lab_hash: str, machine_name: str) → V1Pod
+get_machine_api_object(
+    machine_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → V1Pod
 ```
 
 Return the corresponding API object of a running device in a network scenario. 
@@ -293,48 +356,114 @@ Return the corresponding API object of a running device in a network scenario.
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  The hash of the network scenario. 
  - <b>`machine_name`</b> (str):  The name of the device. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, return information about devices of all users. 
 
 
 
 **Returns:**
  
- - <b>`client.V1Pod`</b>:  A Kubernetes PoD. 
+ - <b>`client.V1Pod`</b>:  A Kubernetes Pod. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L271"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L359"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `KubernetesManager.get_machine_info`
+### <kbd>method</kbd> `KubernetesManager.get_machine_stats`
 
 ```python
-get_machine_info(
+get_machine_stats(
     machine_name: str,
     lab_hash: str = None,
+    lab_name: str = None,
     all_users: bool = False
-) → List[Dict[str, Any]]
+) → Generator[Kathara.manager.kubernetes.stats.KubernetesMachineStats.KubernetesMachineStats, NoneType, NoneType]
 ```
 
-Return information of running devices with a specified name. 
+Return information of the specified device in a specified network scenario. 
 
 
 
 **Args:**
  
  - <b>`machine_name`</b> (str):  The device name. 
- - <b>`lab_hash`</b> (str):  If not None, search the device in the specified network scenario. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash.  If None, lab_hash should be set. 
  - <b>`all_users`</b> (bool):  If True, search the device among all the users devices. 
 
 
 
 **Returns:**
  
- - <b>`List[Dict[str, Any]]`</b>:  A list of dicts containing the devices info. 
+ - <b>`KubernetesMachineStats`</b>:  KubernetesMachineStats object containing the device info. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L334"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L259"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesManager.get_machines_api_objects`
+
+```python
+get_machines_api_objects(
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → List[kubernetes.client.models.v1_pod.V1Pod]
+```
+
+Return API objects of running devices. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about devices of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`List[client.V1Pod]`</b>:  Kubernetes Pod objects of devices. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L335"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesManager.get_machines_stats`
+
+```python
+get_machines_stats(
+    lab_hash: str = None,
+    lab_name: str = None,
+    machine_name: str = None,
+    all_users: bool = False
+) → Generator[Dict[str, Kathara.manager.kubernetes.stats.KubernetesMachineStats.KubernetesMachineStats], NoneType, NoneType]
+```
+
+Return information about the running devices. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash. 
+ - <b>`machine_name`</b> (str):  If specified return all the devices with machine_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about the device of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, KubernetesMachineStats], None, None]`</b>:  A generator containing dicts that has API Object  identifier as keys and KubernetesMachineStats objects as values. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L455"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.get_release_version`
 
@@ -352,12 +481,16 @@ Return the current manager version.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L74"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L75"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.undeploy_lab`
 
 ```python
-undeploy_lab(lab_hash: str, selected_machines: Set[str] = None) → None
+undeploy_lab(
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None,
+    selected_machines: Optional[Set[str]] = None
+) → None
 ```
 
 Undeploy a Kathara network scenario. 
@@ -366,17 +499,24 @@ Undeploy a Kathara network scenario.
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
- - <b>`selected_machines`</b> (Set[str]):  If not None, undeploy only the specified devices. 
+ - <b>`lab_hash`</b> (Optional[str]):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario. Can be used as an alternative to lab_hash.  If None, lab_hash should be set. 
+ - <b>`selected_machines`</b> (Optional[Set[str]]):  If not None, undeploy only the specified devices. 
 
 
 
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`Exception`</b>:  You must specify a running network scenario hash or name. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L63"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L64"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.update_lab`
 
@@ -400,7 +540,7 @@ Update a running network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L123"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesManager.py#L137"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesManager.wipe`
 
@@ -413,12 +553,13 @@ Undeploy all the running network scenarios.
 
 
 **Args:**
- all_users (bool): If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
+ 
+ - <b>`all_users`</b> (bool):  If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
 
 
 
 **Returns:**
-  None 
+ None 
 
 
 

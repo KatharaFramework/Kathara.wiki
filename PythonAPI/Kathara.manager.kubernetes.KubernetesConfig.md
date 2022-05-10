@@ -34,7 +34,8 @@ Return the name of the current cluster user.
 
 
 **Returns:**
-  str: 
+ 
+ - <b>`str`</b>:  The name of the current cluster user. 
 
 ---
 
@@ -46,7 +47,7 @@ Return the name of the current cluster user.
 load_kube_config() → None
 ```
 
-Load a Kubernetes Configuration if Kathara is launched on a k8s master. 
+Load the in-cluster config if launched on a master. Otherwise, setup the config for a remote master. 
 
 
 

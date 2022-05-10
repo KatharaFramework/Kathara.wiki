@@ -11,7 +11,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L21"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L20"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Machine`
 A Kathara device. 
@@ -24,7 +24,7 @@ Contains information about the device and the API object to interact with the Ma
  
  - <b>`lab`</b> (Kathara.model.Lab):  The Kathara network Scenario of the device. 
  - <b>`name`</b> (str):  The name of the device. 
- - <b>`interfaces`</b> (List[Kathara.model.Link]):  A list of the collision domains of the device. 
+ - <b>`interfaces`</b> (collection.OrderedDict[int, Kathara.model.Link]):  A list of the collision domains of the device. 
  - <b>`meta`</b> (Dict[str, Any]):  Keys are meta properties name, values are meta properties values. 
  - <b>`startup_commands`</b> (List[str]):  A list of commands to execute at the device startup. 
  - <b>`api_object`</b> (Any):  To interact with the current Kathara Manager. 
@@ -33,7 +33,7 @@ Contains information about the device and the API object to interact with the Ma
  - <b>`shutdown_path`</b> (str):  The path of the device shutdown file, if exists. 
  - <b>`folder`</b> (str):  The path of the device folder, if exists. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.__init__`
 
@@ -121,7 +121,7 @@ Add a meta property to the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L178"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L190"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.check`
 
@@ -144,30 +144,7 @@ Sorts interfaces check if there are missing positions.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L271"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
-
-### <kbd>method</kbd> `Machine.connect`
-
-```python
-connect(terminal_name: str) → None
-```
-
-Connect to the device with the specified terminal. 
-
-
-
-**Args:**
- 
- - <b>`terminal_name`</b> (str):  The name of the terminal to use for the connection.  The application must be correctly installed in the host system.  This option is only visible on Linux and macOS.  On Linux, options are /usr/bin/xterm, TMUX or an user-defined path.  On macOS, options are Terminal (default system terminal), iTerm or TMUX. 
-
-
-
-**Returns:**
- None 
-
----
-
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L382"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L316"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_cpu`
 
@@ -177,12 +154,13 @@ get_cpu(multiplier: int = 1) → Optional[int]
 
 Get the CPU limit, multiplied by a specific multiplier. 
 
-User should pass a float value ranging from 0 to max user CPUs. Try to took it from options, or machine meta. Otherwise, return None. 
+User should pass a float value ranging from 0 to max user CPUs. Try to took it from options, or device meta. Otherwise, return None. 
 
 
 
 **Args:**
-  multiplier (int): 
+ 
+ - <b>`multiplier`</b> (int):  A numeric multiplier for the CPU limit value. 
 
 
 
@@ -192,7 +170,7 @@ User should pass a float value ranging from 0 to max user CPUs. Try to took it f
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L349"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L283"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_image`
 
@@ -200,7 +178,7 @@ User should pass a float value ranging from 0 to max user CPUs. Try to took it f
 get_image() → str
 ```
 
-Get the image of the device, if defined in options or machine meta. If not, use default one. 
+Get the image of the device, if defined in options or device meta. If not, use default one. 
 
 
 
@@ -210,7 +188,7 @@ Get the image of the device, if defined in options or machine meta. If not, use 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L358"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L292"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_mem`
 
@@ -228,7 +206,7 @@ Get memory limit, if defined in options. If not, use the value from device meta.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L418"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L352"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_num_terms`
 
@@ -246,7 +224,7 @@ Get the number of terminal to be opened for the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L407"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L341"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_ports`
 
@@ -264,7 +242,7 @@ Get the port mapping of the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L441"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L375"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.is_ipv6_enabled`
 
@@ -282,7 +260,7 @@ Check if IPv6 is enabled on the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L197"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L209"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.pack_data`
 
@@ -302,7 +280,7 @@ While packing files, it also applies the win2linux patch in order to remove UTF-
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L453"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L387"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_meta`
 

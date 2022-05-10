@@ -13,16 +13,18 @@
 - **AVAILABLE_MANAGERS**
 - **ONE_WEEK**
 - **DEFAULTS**
+- **SETTINGS_FILENAME**
+- **DEFAULT_SETTINGS_PATH**
 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L35"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L37"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Setting`
 Class responsible for interacting with Kathara Settings. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L58"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L57"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.__init__`
 
@@ -39,7 +41,7 @@ __init__() → None
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L143"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L168"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check`
 
@@ -47,9 +49,9 @@ __init__() → None
 check() → None
 ```
 
-Chek if Kathara is correctly working. 
+Check if Kathara is correctly working. 
 
-Check if the the selected manager and terminal are available. Check the presence of Kathara updates. Check the correctness and validity of the net_prefix, device_prefix and debug level. 
+Check if the selected manager is available. Check the presence of Kathara updates. Check the correctness and validity of the net_prefix, device_prefix and debug level. 
 
 
 
@@ -58,7 +60,7 @@ Check if the the selected manager and terminal are available. Check the presence
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L210"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L231"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check_image`
 
@@ -88,30 +90,7 @@ Check if the specified image is valid.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L195"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
-
-### <kbd>method</kbd> `Setting.check_manager`
-
-```python
-check_manager() → None
-```
-
-Check if the selected manager is available. 
-
-
-
-**Returns:**
-  None 
-
-
-
-**Raises:**
- 
- - <b>`SettingsError`</b>:  "Manager Type not allowed." 
-
----
-
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L229"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L250"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.check_terminal`
 
@@ -135,7 +114,7 @@ Check that the selected terminal is available.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L45"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.get_instance`
 
@@ -149,28 +128,63 @@ Return an instance of Setting.
 
 **Returns:**
  
- - <b>`Kathara.setting.Setting`</b>:  An instanche of Setting. 
+ - <b>`Kathara.setting.Setting`</b>:  An instance of Setting. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L86"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L142"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Setting.load`
+### <kbd>method</kbd> `Setting.load_from_dict`
 
 ```python
-load() → None
+load_from_dict(settings: 'Dict[str, Any]') → None
 ```
 
-Load the Kathara settings from disk. 
+Load settings from a dict. 
+
+
+
+**Args:**
+ 
+ - <b>`settings`</b> (Dict[str, Any]):  A dict containing the settings name as key and its value. 
 
 
 
 **Returns:**
-  None 
+ None 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L263"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L82"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Setting.load_from_disk`
+
+```python
+load_from_disk(path: 'Optional[str]' = None) → None
+```
+
+Load settings from a specific path on disk. 
+
+
+
+**Args:**
+ 
+ - <b>`path`</b> (Optional[str]):  A path where the kathara.conf file is stored. If None, default path is used. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`SettingsNotFound`</b>:  Settings file not found in specified path. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L283"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Setting.load_settings_addon`
 
@@ -187,32 +201,38 @@ Load a setting addon to the base settings.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L132"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L113"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Setting.save`
+### <kbd>method</kbd> `Setting.save_to_disk`
 
 ```python
-save() → None
+save_to_disk(path: 'Optional[str]' = None) → None
 ```
 
-Saves settings to a config.json file in the Kathara path. 
+Saves settings to a kathara.conf file in the specified path on disk. 
+
+
+
+**Args:**
+ 
+ - <b>`path`</b> (Optional[str]):  A path where the kathara.conf file will be stored. If None, default path is used. 
 
 
 
 **Returns:**
-  None 
+ None 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L122"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/setting/Setting.py#L158"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
-### <kbd>method</kbd> `Setting.wipe`
+### <kbd>method</kbd> `Setting.wipe_from_disk`
 
 ```python
-wipe() → None
+wipe_from_disk() → None
 ```
 
-Remove the all saved settings from disk. 
+Remove settings from the default settings path on disk. 
 
 
 

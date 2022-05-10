@@ -95,7 +95,7 @@ deploy_for_machine(
 ) → Optional[kubernetes.client.models.v1_config_map.V1ConfigMap]
 ```
 
-Deploy and return a Kubernetes ConfigMap for the machine. 
+Deploy and return a Kubernetes ConfigMap for the device. 
 
 
 

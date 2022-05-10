@@ -17,17 +17,19 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L27"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L29"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesLink`
-Class responsible for interacting with Kubernetes. 
+The class responsible for deploying Kathara collision domains as Kubernetes networks and interact with them. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L33"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.__init__`
 
 ```python
-__init__() → None
+__init__(
+    kubernetes_namespace: Kathara.manager.kubernetes.KubernetesNamespace.KubernetesNamespace
+) → None
 ```
 
 
@@ -39,7 +41,7 @@ __init__() → None
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L91"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L86"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.create`
 
@@ -47,7 +49,7 @@ __init__() → None
 create(link: Kathara.model.Link.Link, network_id: int) → None
 ```
 
-Create a Docker Network representing the link object and assign it to link.api_object. 
+Create a Kubernetes Network representing the collision domain object and assign it to link.api_object. 
 
 
 
@@ -63,7 +65,7 @@ Create a Docker Network representing the link object and assign it to link.api_o
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L36"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.deploy_links`
 
@@ -81,7 +83,7 @@ Deploy all the links contained in lab.links.
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
- - <b>`selected_links`</b> (Dict[str, Link]):  Keys are Link names, values are Link objects. 
+ - <b>`selected_links`</b> (Dict[str, Link]):  Keys are collision domains names, values are Link objects. 
 
 
 
@@ -90,7 +92,7 @@ Deploy all the links contained in lab.links.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L196"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L181"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.get_links_api_objects_by_filters`
 
@@ -107,8 +109,8 @@ Return the List of Kubernetes networks.
 
 **Args:**
  
- - <b>`lab_hash`</b> (str):  The hash of a network scenario. If specified, return only the networks in the scenario, else return the networks in the 'default' namespace. 
- - <b>`link_name`</b> (str):  The name of a network. If specified, return the specified networks of the scenario. 
+ - <b>`lab_hash`</b> (str):  The hash of a network scenario. If specified, return only the networks in the scenario, else  return the networks in the 'default' namespace. 
+ - <b>`link_name`</b> (str):  The name of a network. If specified, return the specified network of the scenario. 
 
 
 
@@ -118,7 +120,35 @@ Return the List of Kubernetes networks.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L285"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `KubernetesLink.get_links_stats`
+
+```python
+get_links_stats(
+    lab_hash: str = None,
+    link_name: str = None
+) → Generator[Dict[str, Kathara.manager.kubernetes.stats.KubernetesLinkStats.KubernetesLinkStats], NoneType, NoneType]
+```
+
+Return a generator containing the Kubernetes networks' stats. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of a network scenario. If specified, return all the stats of the networks in the  scenario. 
+ - <b>`link_name`</b> (str):  The name of a device. If specified, return the specified network stats. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, KubernetesLinkStats], None, None]`</b>:  A generator containing network names as keys and  KubernetesLinkStats as values. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L314"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.get_network_name`
 
@@ -132,7 +162,7 @@ Return the name of a Kubernetes Network.
 
 **Args:**
  
- - <b>`name`</b> (str):  The name of a Kathara Link. 
+ - <b>`name`</b> (str):  The name of a Kathara collision domain. 
 
 
 
@@ -142,7 +172,7 @@ Return the name of a Kubernetes Network.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L118"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L113"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.undeploy`
 
@@ -166,7 +196,7 @@ Undeploy all the links of the scenario specified by lab_hash.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L153"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L140"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.wipe`
 
