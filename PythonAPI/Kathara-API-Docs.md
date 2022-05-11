@@ -27,6 +27,4 @@
 - [`Link.Link`](Kathara.model.Link#class-link): A Kathara collision domain.
 - [`Machine.Machine`](Kathara.model.Machine#class-machine): A Kathara device.
 - [`Setting.Setting`](Kathara.setting.Setting#class-setting): Class responsible for interacting with Kathara Settings.
-- [`DockerHubApi.DockerHubApi`](Kathara.webhooks.DockerHubApi#class-dockerhubapi)
-- [`GitHubApi.GitHubApi`](Kathara.webhooks.GitHubApi#class-githubapi)
 
