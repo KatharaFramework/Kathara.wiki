@@ -16,7 +16,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
   * [Shared Collision Domains](SharedCollisionDomains)
   * [Remote Docker Connection](RemoteDocker)
   * [Kathará Python API](Kathara-Python-API)
-  * [Capture Packets using Wireshark GUI](Wireshark-Dump)
+  * [Capture Packets using Wireshark GUI](Capture-Packets-using-Wireshark-GUI)
 * [Installation Guides](Installation-Guides)
   * [Linux](Linux)
   * [Windows](Windows)
