@@ -42,21 +42,13 @@ Kathara.get_instance().deploy_lab(lab)
 You can check that the devices are up and running. 
 
 ```python
-print(next(Kathara.get_instance().get_formatted_lab_info(lab.hash)))
+print(next(Kathara.get_instance().get_machines_stats(lab_name=lab.name)))
 ```
 
 This is the output. 
 
-```
-TIMESTAMP: 2021-07-08 12:34:46.974611
-
-╔════════════════════════╦═════════╦═════════════╦═════════╦═══════╦═══════════════════╦═══════╦═══════════════╗
-║ LAB HASH               ║ USER    ║ DEVICE NAME ║ STATUS  ║ CPU % ║ MEM USAGE / LIMIT ║ MEM % ║ NET I/O       ║
-╠════════════════════════╬═════════╬═════════════╬═════════╬═══════╬═══════════════════╬═══════╬═══════════════╣
-║ j7CX6Y6grTLV4tO63dCvXw ║ kathara ║ pc1         ║ running ║ 0.00% ║ 2.39 MB / 7.72 GB ║ 0.03% ║ 3.17 KB / 0 B ║
-╠════════════════════════╬═════════╬═════════════╬═════════╬═══════╬═══════════════════╬═══════╬═══════════════╣
-║ j7CX6Y6grTLV4tO63dCvXw ║ kathara ║ pc2         ║ running ║ 0.00% ║ 5.9 MB / 7.72 GB  ║ 0.07% ║ 3.4 KB / 0 B  ║
-╚════════════════════════╩═════════╩═════════════╩═════════╩═══════╩═══════════════════╩═══════╩═══════════════╝
+```bash
+{'kathara_user-cfp7yzdwcy6z7geo1lgx7g_pc1_j7CX6Y6grTLV4tO63dCvXw': {'network_scenario_id': 'j7CX6Y6grTLV4tO63dCvXw', 'name': 'pc1', 'container_name': 'kathara_user-cfp7yzdwcy6z7geo1lgx7g_pc1_j7CX6Y6grTLV4tO63dCvXw', 'user': 'user-cfp7yzdwcy6z7geo1lgx7g', 'status': 'running', 'image': 'kathara/quagga:latest', 'pids': 1, 'cpu_usage': '0.00%', 'mem_usage': '916.0 KB / 15.37 GB', 'mem_percent': '0.01 %', 'net_usage': '572.0 B / 0 B'}, 'kathara_user-cfp7yzdwcy6z7geo1lgx7g_pc2_j7CX6Y6grTLV4tO63dCvXw': {'network_scenario_id': 'j7CX6Y6grTLV4tO63dCvXw', 'name': 'pc2', 'container_name': 'kathara_user-cfp7yzdwcy6z7geo1lgx7g_pc2_j7CX6Y6grTLV4tO63dCvXw', 'user': 'user-cfp7yzdwcy6z7geo1lgx7g', 'status': 'running', 'image': 'kathara/quagga:latest', 'pids': 1, 'cpu_usage': '0.00%', 'mem_usage': '916.0 KB / 15.37 GB', 'mem_percent': '0.01 %', 'net_usage': '2.55 KB / 0 B'}}
 ```
 
 This is just an example of what you can do with Kathará Python API. 
