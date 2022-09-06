@@ -16,6 +16,8 @@ ip address add 100.0.0.2/24 dev eth0
 The first step is to add a `wireshark` device to the network scenario (in the `lab.conf` file) 
 connected to the collision domain to sniff. 
 
+**N.B.** To capture packets on more than one collision domain, you only need to connect the `wireshark` device on desired collision domains. 
+
 ```txt
 pc1[0]=A
 pc2[0]=A
