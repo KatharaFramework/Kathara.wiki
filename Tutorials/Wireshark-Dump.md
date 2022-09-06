@@ -1,8 +1,8 @@
 This tutorial explain how to capture packets of a collision domain using Wireshark.
 
-Thanks to @nopid and @whatever4711 for suggesting this brilliant solution. 
+Thanks to [nopid](https://github.com/nopid) and [whatever4711](https://github.com/whatever4711) for suggesting this brilliant solution! :rocket: 
 
-Suppose you want to capture the packets between two devices `pc1` and `pc2`.
+Suppose you want to capture packets between two devices `pc1` and `pc2`.
 
 This is the `.startup` file of `pc1`:
 ```bash
