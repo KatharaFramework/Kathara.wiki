@@ -40,7 +40,7 @@ wget -qO - "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x21805a48e6cb
 	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
         ```
         deb [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
-        deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu       focal main 
+        deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
         ```
 	* Or run the following commands:
         ```
