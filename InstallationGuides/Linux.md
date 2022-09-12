@@ -32,23 +32,21 @@ We provide binaries for both `amd64` and `arm64`.
 3. Update your apt cache by running `sudo apt update`
 4. Install Kathará running `sudo apt install kathara`
 ### Debian 11
-1. Add Kathará public key to your keyring: `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810`
+1. Add Kathará public key to your keyring: 
+```
+wget -qO - "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x21805a48e6cbba6b991abe76646193862b759810" |  gpg --dearmor -o /usr/share/keyrings/ppa-kathara-archive-keyring.gpg
+```
 2. Add the Kathará repository:
 	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
-	```
-	deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
-	deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
-	```
+        ```
+        deb [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
+        deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu       focal main 
+        ```
 	* Or run the following commands:
-	```
-	echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/kathara.list
-	echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee -a /etc/apt/sources.list.d/kathara.list
-	```
-3. Manually install `libmpdec2` downloading the `.deb` file:
-	```
-	wget http://ftp.it.debian.org/debian/pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb
-	sudo apt install ./libmpdec2_2.4.2-2_amd64.deb
-	```
+        ```
+        echo "deb [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" |  tee /etc/apt/sources.list.d/kathara.list
+        echo "deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" |  tee -a /etc/apt/sources.list.d/kathara.list
+        ```
 3. Update your apt cache by running `sudo apt update`
 4. Install Kathará running `sudo apt install kathara`
 
