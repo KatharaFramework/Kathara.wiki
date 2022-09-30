@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.kubernetes.stats.KubernetesLinkStats`
 
@@ -11,7 +11,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L7"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesLinkStats`
 The class responsible to handle Kubernetes Networks statistics. 
@@ -26,7 +26,7 @@ The class responsible to handle Kubernetes Networks statistics.
  - <b>`network_name`</b> (str):  The Kubernetes Network Name. 
  - <b>`vxlan_id`</b> (str):  The VXLAN Identifier associated to this network. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLinkStats.__init__`
 
@@ -43,7 +43,7 @@ __init__(link_api_object: Any)
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L34"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L34"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLinkStats.to_dict`
 
@@ -61,7 +61,7 @@ Transform statistics into a dict representation.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L26"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/stats/KubernetesLinkStats.py#L26"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLinkStats.update`
 
