@@ -87,11 +87,12 @@ Add an interface to the device attached to the specified collision domain.
 
 **Raises:**
  
- - <b>`Exception`</b>:  The interface number specified is already used on the device. 
+ - <b>`MachineCollisionDomainConflictError`</b>:  If the interface number specified is already used on the device. 
+ - <b>`MachineCollisionDomainConflictError`</b>:  If the device is already connected to the collision domain. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L116"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L139"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.add_meta`
 
@@ -117,11 +118,11 @@ Add a meta property to the device.
 
 **Raises:**
  
- - <b>`MachineOptionError`</b>:  The specified value is not valid for the specified property. 
+ - <b>`MachineOptionError`</b>:  If the specified value is not valid for the specified property. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L190"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L213"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.check`
 
@@ -144,7 +145,7 @@ Sorts interfaces check if there are missing positions.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L316"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L342"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_cpu`
 
@@ -154,7 +155,7 @@ get_cpu(multiplier: int = 1) → Optional[int]
 
 Get the CPU limit, multiplied by a specific multiplier. 
 
-User should pass a float value ranging from 0 to max user CPUs. Try to took it from options, or device meta. Otherwise, return None. 
+User should pass a float value ranging from 0 to max user CPUs. Try to take it from options, or device meta. Otherwise, return None. 
 
 
 
@@ -168,9 +169,15 @@ User should pass a float value ranging from 0 to max user CPUs. Try to took it f
  
  - <b>`Optional[int]`</b>:  The CPU limit of the device. 
 
+
+
+**Raises:**
+ 
+ - <b>`MachineOptionError`</b>:  If the CPU value specified is not valid. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L283"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L306"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_image`
 
@@ -188,7 +195,7 @@ Get the image of the device, if defined in options or device meta. If not, use d
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L292"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L315"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_mem`
 
@@ -204,9 +211,15 @@ Get memory limit, if defined in options. If not, use the value from device meta.
  
  - <b>`str`</b>:  The memory limit of the device. 
 
+
+
+**Raises:**
+ 
+ - <b>`MachineOptionError`</b>:  If the memory value specified is not valid. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L352"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L381"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_num_terms`
 
@@ -222,9 +235,15 @@ Get the number of terminal to be opened for the device.
  
  - <b>`int`</b>:  The number of terminal to be opened. 
 
+
+
+**Raises:**
+ 
+ - <b>`MachineOptionError`</b>:  If the terminals number value specified is not valid. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L341"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L370"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_ports`
 
@@ -242,7 +261,7 @@ Get the port mapping of the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L375"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L407"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.is_ipv6_enabled`
 
@@ -258,9 +277,15 @@ Check if IPv6 is enabled on the device.
  
  - <b>`bool`</b>:  True if it is enabled, else False. 
 
+
+
+**Raises:**
+ 
+ - <b>`MachineOptionError`</b>:  If the IPv6 value specified is not valid. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L209"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L232"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.pack_data`
 
@@ -280,7 +305,36 @@ While packing files, it also applies the win2linux patch in order to remove UTF-
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L387"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L118"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Machine.remove_interface`
+
+```python
+remove_interface(link: 'LinkPackage.Link') → None
+```
+
+Disconnect the device from the specified collision domain. 
+
+
+
+**Args:**
+ 
+ - <b>`link`</b> (Kathara.model.Link):  The Kathara collision domain to disconnect. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`MachineCollisionDomainConflictError`</b>:  If the device is not connected to the collision domain. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/model/Machine.py#L422"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_meta`
 

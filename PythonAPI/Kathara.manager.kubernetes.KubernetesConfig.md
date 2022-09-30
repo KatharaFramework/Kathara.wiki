@@ -58,7 +58,7 @@ Load the in-cluster config if launched on a master. Otherwise, setup the config 
 
 **Raises:**
  
- - <b>`ConnectionError`</b>:  Cannot read Kubernetes configuration. 
+ - <b>`ConnectionError`</b>:  If there is an error while reading the Kubernetes configuration. 
 
 
 

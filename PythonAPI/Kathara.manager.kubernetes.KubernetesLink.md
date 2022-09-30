@@ -17,12 +17,12 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L29"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L30"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesLink`
 The class responsible for deploying Kathara collision domains as Kubernetes networks and interact with them. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L33"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L34"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.__init__`
 
@@ -41,7 +41,7 @@ __init__(
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L86"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L88"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.create`
 
@@ -65,15 +65,12 @@ Create a Kubernetes Network representing the collision domain object and assign 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L40"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.deploy_links`
 
 ```python
-deploy_links(
-    lab: Kathara.model.Lab.Lab,
-    selected_links: Dict[str, Kathara.model.Link.Link] = None
-) → None
+deploy_links(lab: Kathara.model.Lab.Lab, selected_links: Set[str] = None) → None
 ```
 
 Deploy all the links contained in lab.links. 
@@ -83,7 +80,7 @@ Deploy all the links contained in lab.links.
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
- - <b>`selected_links`</b> (Dict[str, Link]):  Keys are collision domains names, values are Link objects. 
+ - <b>`selected_links`</b> (Set[str]):  A set containing the name of the collision domains to deploy. 
 
 
 
@@ -92,7 +89,7 @@ Deploy all the links contained in lab.links.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L181"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L183"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.get_links_api_objects_by_filters`
 
@@ -120,7 +117,7 @@ Return the List of Kubernetes networks.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L216"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.get_links_stats`
 
@@ -146,9 +143,15 @@ Return a generator containing the Kubernetes networks' stats.
  
  - <b>`Generator[Dict[str, KubernetesLinkStats], None, None]`</b>:  A generator containing network names as keys and  KubernetesLinkStats as values. 
 
+
+
+**Raises:**
+ 
+ - <b>`LinkNotFoundError`</b>:  If the collision domains specified are not found. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L314"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L319"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.get_network_name`
 
@@ -172,12 +175,12 @@ Return the name of a Kubernetes Network.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L113"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L115"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.undeploy`
 
 ```python
-undeploy(lab_hash: str, networks_to_delete: Optional[Set] = None) → None
+undeploy(lab_hash: str, selected_links: Optional[Set[str]] = None) → None
 ```
 
 Undeploy all the links of the scenario specified by lab_hash. 
@@ -187,7 +190,7 @@ Undeploy all the links of the scenario specified by lab_hash.
 **Args:**
  
  - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
- - <b>`networks_to_delete`</b> (Set):  If specified, delete only the networks that contained. 
+ - <b>`selected_links`</b> (Set[str]):  If specified, delete only the collision domains contained in the set. 
 
 
 
@@ -196,7 +199,7 @@ Undeploy all the links of the scenario specified by lab_hash.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L140"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/kubernetes/KubernetesLink.py#L142"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesLink.wipe`
 
