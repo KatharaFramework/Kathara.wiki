@@ -11,6 +11,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
 * [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 * Labs
   * [Example Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki)
+  * [Community Labs](https://github.com/KatharaFramework/Kathara-Labs/wiki/Community-Labs)
   * [Old Netkit Labs](https://www.netkit.org/exams.html)
 * Tutorials
   * [Shared Collision Domains](SharedCollisionDomains)
