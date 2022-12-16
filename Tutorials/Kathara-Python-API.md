@@ -4,6 +4,23 @@ Kathará provides also Python APIs that allow you to interact with it within Pyt
 The latest stable version is [available on PyPI](https://pypi.org/project/kathara/). 
 
 ```bash
+python3 -m pip install kathara[pyuv]
+```
+
+⚠️ **WARNING:** `[pyuv]` is required to install `pyuv` as an extra dependency, since it may be blocked by PyPI from being downloaded from a git repository, giving this error:
+```
+Packages installed from PyPI cannot depend on packages which are not also hosted on PyPI.
+```
+
+If you are getting this error, first install Kathará without `[pyuv]` and then re-execute the command with the extra dependency:
+```bash
+python3 -m pip install kathara
+python3 -m pip install kathara[pyuv]
+```
+
+If the problem persists, install `pyuv` manually and then install Kathará:
+```bash
+python3 -m pip install git+https://github.com/saghul/pyuv@master#egg=pyuv
 python3 -m pip install kathara
 ```
 
