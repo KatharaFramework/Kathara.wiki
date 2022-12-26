@@ -1,4 +1,4 @@
-![Kathara](logo_kathara_small.png)
+<img src="https://github.com/KatharaFramework/Kathara/wiki/logo_kathara_small.png" alt="Kathará" />
 
 Welcome to the Kathará wiki!
 
