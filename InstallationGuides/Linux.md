@@ -88,5 +88,5 @@ wget -qO - "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x21805a48e6cb
 1. Clone the Kathará AUR Repository: `git clone https://aur.archlinux.org/kathara.git`
 2. Enter the directory `cd kathara`
 3. Run the shell command to build the package: `makepkg -si`. This will also install the package.
-	* **NOTE**: Make sure you have Python 3.9 installed (both from AUR or from source).
+	* **NOTE**: Make sure you have Python 3.10 installed (both from AUR or from source).
 	* **NOTE**: Building Kathará from source requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
