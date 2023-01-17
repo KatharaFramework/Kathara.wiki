@@ -42,8 +42,7 @@ a web browser. To access the GUI you need to connect on the bridged interface of
 2. Access the GUI through a web browser using the following URL (`http://<ip_bridged>:3000`):
    - `http://172.17.0.2:3000/`
    By default, the user/pass is abc/abc. If you change your password or want to login manually to the GUI session for 
-   any reason use the following link:
-   - `http://172.17.0.2:3000/?login=true`
+   any reason use the following link: `http://172.17.0.2:3000/?login=true`
 
 3. You can select the interface connected to the collision domain to sniff (e.g., `eth0`).
    ![Wireshark Interfaces](Tutorials/images/wireshark/wireshark-tutorial-1.png)
