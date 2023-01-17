@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `Kathara.manager.docker.DockerManager`
 
@@ -10,7 +10,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `check_docker_status`
 
@@ -23,7 +23,7 @@ Decorator function to check if Docker daemon is running properly.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L53"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L53"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `DockerManager`
 The class responsible to interact between Kathara and the Docker APIs. 
@@ -33,7 +33,7 @@ The class responsible to interact between Kathara and the Docker APIs.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L723"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L723"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_formatted_manager_name`
 
@@ -51,7 +51,7 @@ Return a formatted string containing the current manager name.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L423"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L423"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_link_api_object`
 
@@ -90,7 +90,7 @@ Return the corresponding API object of a collision domain in a network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L668"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L668"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_link_stats`
 
@@ -128,7 +128,7 @@ Return information of the specified deployed network in a specified network scen
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L457"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L457"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_links_api_objects`
 
@@ -158,7 +158,7 @@ Return API objects of collision domains in a network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L648"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L648"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_links_stats`
 
@@ -190,7 +190,7 @@ Return information about deployed Docker networks.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/master/src/Kathara/manager/docker/DockerManager.py#L405"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerManager.py#L405"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerManager.get_machines_api_objects`
 
