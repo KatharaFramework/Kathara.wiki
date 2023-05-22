@@ -259,8 +259,3 @@ Remove settings from the default settings path on disk.
 
 **Returns:**
   None 
-
-
-
-
-

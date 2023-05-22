@@ -70,7 +70,7 @@ It also connect external collision domains, if present.
 deploy_links(lab: Kathara.model.Lab.Lab, selected_links: Set[str] = None) → None
 ```
 
-Deploy all the lab collision domains as Docker networks. 
+Deploy all the network scenario collision domains as Docker networks. 
 
 
 
@@ -170,7 +170,7 @@ Return a generator containing the Docker networks' stats.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L291"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L299"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.get_network_name`
 

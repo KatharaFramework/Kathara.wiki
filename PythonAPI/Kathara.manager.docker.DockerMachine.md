@@ -10,6 +10,7 @@
 **Global Variables**
 ---------------
 - **BRIDGE_LINK_NAME**
+- **MACHINE_CAPABILITIES**
 - **RP_FILTER_NAMESPACE**
 - **STARTUP_COMMANDS**
 - **SHUTDOWN_COMMANDS**
@@ -185,7 +186,7 @@ deploy_machines(
 ) → None
 ```
 
-Deploy all the lab devices as Docker containers. 
+Deploy all the network scenario devices as Docker containers. 
 
 
 
@@ -268,7 +269,7 @@ Execute the command on the Docker container specified by the lab_hash and the ma
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L746"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L754"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_container_name`
 
