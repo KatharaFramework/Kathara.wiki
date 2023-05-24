@@ -39,8 +39,8 @@ lab = Lab("kathara network scenario")
 You can now create devices. 
 
 ```python
-pc1 = lab.get_or_new_machine("pc1")
-pc2 = lab.get_or_new_machine("pc2")
+pc1 = lab.new_machine("pc1")
+pc2 = lab.new_machine("pc2")
 ```
 
 You can connect them. 
