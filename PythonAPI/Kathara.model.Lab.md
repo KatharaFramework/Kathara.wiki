@@ -7,11 +7,14 @@
 
 
 
+**Global Variables**
+---------------
+- **LAB_METADATA**
 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L18"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Lab`
 A Kathara network scenario, containing information about devices and collision domains. 
@@ -34,7 +37,7 @@ A Kathara network scenario, containing information about devices and collision d
  - <b>`shared_path`</b> (str):  Path to shared folder of the network scenario, if the network scenario has a real OS path. 
  - <b>`fs`</b> (fs.FS):  The filesystem of the network scenario. Contains files and configurations associated to it. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L39"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.__init__`
 
@@ -116,7 +119,7 @@ Order the list of devices of the network scenario to satisfy the boot dependenci
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L107"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L109"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.assign_meta_to_machine`
 
@@ -125,7 +128,7 @@ assign_meta_to_machine(
     machine_name: str,
     meta_name: str,
     meta_value: str
-) → MachinePackage.Machine
+) → Optional[Any]
 ```
 
 Assign meta information to the specified device. 
@@ -142,7 +145,7 @@ Assign meta information to the specified device.
 
 **Returns:**
  
- - <b>`Kathara.model.Machine`</b>:  The Kathara device specified by the name. 
+ - <b>`Optional[Any]`</b>:  Previous value if meta was already assigned, None otherwise. 
 
 
 
@@ -200,7 +203,7 @@ Check if the network interfaces numbers of all the devices in the network scenar
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L83"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L85"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.connect_machine_to_link`
 
@@ -519,8 +522,5 @@ Create and add the device to the devices list.
 **Raises:**
  
  - <b>`MachineAlreadyExistsError`</b>:  If the device is already in the network scenario. 
-
-
-
 
 

@@ -136,6 +136,3 @@ Delete all the Kathara Kubernetes namespaces.
   None 
 
 
-
-
-

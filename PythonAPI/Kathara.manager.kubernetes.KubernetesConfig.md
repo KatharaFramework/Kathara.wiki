@@ -47,7 +47,7 @@ Return the name of the current cluster user.
 load_kube_config() → None
 ```
 
-Load the in-cluster config if launched on a main. Otherwise, setup the config for a remote main. 
+Load the in-cluster config if launched on a master. Otherwise, setup the config for a remote master. 
 
 
 
@@ -59,8 +59,5 @@ Load the in-cluster config if launched on a main. Otherwise, setup the config fo
 **Raises:**
  
  - <b>`ConnectionError`</b>:  If there is an error while reading the Kubernetes configuration. 
-
-
-
 
 

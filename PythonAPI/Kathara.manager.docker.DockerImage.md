@@ -186,6 +186,3 @@ Pull and return the specified Docker Image.
  - <b>`docker.models.images.Image`</b>:  A Docker Image 
 
 
-
-
-

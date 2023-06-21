@@ -219,6 +219,3 @@ Return API objects of running devices.
  - <b>`List[docker.models.containers.Container]`</b>:  Docker API objects of devices. 
 
 
-
-
-

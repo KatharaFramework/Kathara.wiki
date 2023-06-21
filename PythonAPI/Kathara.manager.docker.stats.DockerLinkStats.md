@@ -80,6 +80,3 @@ Update dynamic statistics with the current ones.
   None 
 
 
-
-
-

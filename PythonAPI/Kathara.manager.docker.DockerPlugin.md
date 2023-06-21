@@ -61,6 +61,3 @@ Check the presence of the Kathara Network Plugin and download it or upgrade it, 
  - <b>`DockerPluginError`</b>:  If the Kathara Network Plugin is not enabled on remote Docker connection. 
 
 
-
-
-

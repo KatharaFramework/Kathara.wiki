@@ -47,6 +47,3 @@ __init__(lab: 'LabPackage.Lab', name) → None
 
 
 
-
-
-
