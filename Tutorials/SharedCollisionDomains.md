@@ -1,5 +1,5 @@
 Kathará allows deploying network scenarios sharing collision domains with the user on the same host, 
-either local or remote (see the [Remote Docker Connection guide](RemoteDocker.md)).
+either local or remote (see the [Remote Docker Connection guide](RemoteDocker)).
 
 To enable shared collision domains, open the Kathará settings: 
 
