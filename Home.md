@@ -2,7 +2,7 @@
 
 Welcome to the Kathará wiki!
 
-For examples and tutorials check https://github.com/KatharaFramework/Kathara-Labs/wiki.
+For examples and tutorials check https://github.com/KatharaFramework/Kathara-Labs.
 
 For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramework/Docker-Images.
 
