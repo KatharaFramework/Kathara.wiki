@@ -1,7 +1,7 @@
 ## [Wiki Home](Home)
 ## [Manual](https://www.kathara.org/man-pages/kathara.1.html)
 ## [Official Labs](https://github.com/KatharaFramework/Kathara-Labs)
-## [Old NetKit Labs](https://www.netkit.org/exams.html)
+## [Old Netkit Labs](https://www.netkit.org/exams.html)
 ## [Docker Images](https://github.com/KatharaFramework/Docker-Images)
 ## [Kathará Python API](Kathara-API-Docs)
  - [Getting Started](https://github.com/KatharaFramework/Kathara-Labs/tree/main/tutorials/python-api)
