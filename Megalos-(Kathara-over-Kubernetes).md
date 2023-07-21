@@ -21,7 +21,6 @@ access-list noeth0 permit any
 - The `shared` directory is bound to the host directory `/home/shared` of the worker node where a device is running. Hence, the directory content will be different if the same device is scheduled in another worker node.
 - Inside a network scenario, the .tar.gz of a device directory must not exceed 3MB. Notice that the .tar.gz is automatically created by Kathará and will raise a dedicated exception if it is bigger than 3MB.
 - Unlike Kathará, when a network scenario is deployed, terminals are not automatically opened. To connect to a device shell, use `kathara connect` command.
-- When a network scenario is started, Kathará only pushes the network scenario definition in the Kubernetes API Server, but does not wait until it is fully scheduled and running. You can check the progress through the `kathara linfo` command. Using `--live` argument, the command will output real time status of the devices.
 - The `.startup` file **MUST** always return with exit code 0. This means that blocking applications must not be launched in foreground. Use Bash operator `&` to launch them in background.
 
 # Using Kathará with Kubernetes
