@@ -73,3 +73,8 @@ The interface name is computed appending the interface name to the vlan tag (if 
  - <b>`Tuple[str, Optional[int]]`</b>:  A tuple composed by the name of the attached interface and the vlan tag. 
 
 
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

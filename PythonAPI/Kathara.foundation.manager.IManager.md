@@ -1,0 +1,801 @@
+<!-- markdownlint-disable -->
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+# <kbd>module</kbd> `Kathara.foundation.manager.IManager`
+
+
+
+
+
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L12"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>class</kbd> `IManager`
+Interface to be implemented in the virtualization managers 
+
+
+
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L395"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.check_image`
+
+```python
+check_image(image_name: str) → None
+```
+
+Check if the specified image is valid. 
+
+
+
+**Args:**
+ 
+ - <b>`image_name`</b> (str):  The name of the image 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`ConnectionError`</b>:  If the image is not locally available and there is no connection to a remote image repository. 
+ - <b>`ImageNotFoundError`</b>:  If the image is not found. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L58"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.connect_machine_to_link`
+
+```python
+connect_machine_to_link(
+    machine: Kathara.model.Machine.Machine,
+    link: Kathara.model.Link.Link
+) → None
+```
+
+Connect a Kathara device to a collision domain. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A Kathara machine object. 
+ - <b>`link`</b> (Kathara.model.Link):  A Kathara collision domain object. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the device specified is not associated to any network scenario. 
+ - <b>`LabNotFoundError`</b>:  If the collision domain is not associated to any network scenario. 
+ - <b>`MachineCollisionDomainConflictError`</b>:  If the device is already connected to the collision domain. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L158"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.connect_tty`
+
+```python
+connect_tty(
+    machine_name: str,
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None,
+    shell: str = None,
+    logs: bool = False,
+    wait: Union[bool, Tuple[int, float]] = True
+) → None
+```
+
+Connect to a device in a running network scenario, using the specified shell. 
+
+
+
+**Args:**
+ 
+ - <b>`machine_name`</b> (str):  The name of the device to connect. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario where the device is deployed. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario where the device is deployed. 
+ - <b>`shell`</b> (str):  The name of the shell to use for connecting. 
+ - <b>`logs`</b> (bool):  If True, print startup logs on stdout. 
+ - <b>`wait`</b> (Union[bool, Tuple[int, float]]):  If True, wait indefinitely until the end of the startup commands  execution before connecting. If a tuple is provided, the first value indicates the number of retries  before stopping waiting and the second value indicates the time interval to wait for each retry.  Default is True. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L206"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.copy_files`
+
+```python
+copy_files(
+    machine: Kathara.model.Machine.Machine,
+    guest_to_host: Dict[str, io.IOBase]
+) → None
+```
+
+Copy files on a running device in the specified paths. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A running device object. It must have the api_object field populated. 
+ - <b>`guest_to_host`</b> (Dict[str, io.IOBase]):  A dict containing the device path as key and  fileobj to copy in path as value. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L45"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.deploy_lab`
+
+```python
+deploy_lab(
+    lab: Kathara.model.Lab.Lab,
+    selected_machines: Set[str] = None
+) → None
+```
+
+Deploy a Kathara network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
+ - <b>`selected_machines`</b> (Set[str]):  If not None, deploy only the specified devices. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L30"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.deploy_link`
+
+```python
+deploy_link(link: Kathara.model.Link.Link) → None
+```
+
+Deploy a Kathara collision domain. 
+
+
+
+**Args:**
+ 
+ - <b>`link`</b> (Kathara.model.Link):  A Kathara collision domain object. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the collision domain is not associated to any network scenario. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L15"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.deploy_machine`
+
+```python
+deploy_machine(machine: Kathara.model.Machine.Machine) → None
+```
+
+Deploy a Kathara device. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A Kathara machine object. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the specified device is not associated to any network scenario. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L76"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.disconnect_machine_from_link`
+
+```python
+disconnect_machine_from_link(
+    machine: Kathara.model.Machine.Machine,
+    link: Kathara.model.Link.Link
+) → None
+```
+
+Disconnect a Kathara device from a collision domain. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A Kathara machine object. 
+ - <b>`link`</b> (Kathara.model.Link):  The Kathara collision domain from which disconnect the device. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the device specified is not associated to any network scenario. 
+ - <b>`LabNotFoundError`</b>:  If the collision domain is not associated to any network scenario. 
+ - <b>`MachineCollisionDomainConflictError`</b>:  If the device is not connected to the collision domain. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L182"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.exec`
+
+```python
+exec(
+    machine_name: str,
+    command: Union[List[str], str],
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None,
+    wait: Union[bool, Tuple[int, float]] = False
+) → Generator[Tuple[bytes, bytes], NoneType, NoneType]
+```
+
+Exec a command on a device in a running network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`machine_name`</b> (str):  The name of the device to connect. 
+ - <b>`command`</b> (Union[List[str], str]):  The command to exec on the device. 
+ - <b>`lab_hash`</b> (Optional[str]):  The hash of the network scenario where the device is deployed. 
+ - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario where the device is deployed. 
+ - <b>`wait`</b> (Union[bool, Tuple[int, float]]):  If True, wait indefinitely until the end of the startup commands  execution before executing the command. If a tuple is provided, the first value indicates the  number of retries before stopping waiting and the second value indicates the time interval to wait  for each retry. Default is False. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Tuple[bytes, bytes]]`</b>:  A generator of tuples containing the stdout and stderr in bytes. 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L420"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_formatted_manager_name`
+
+```python
+get_formatted_manager_name() → str
+```
+
+Return a formatted string containing the current manager name. 
+
+
+
+**Returns:**
+ 
+ - <b>`str`</b>:  A formatted string containing the current manager name. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L293"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_lab_from_api`
+
+```python
+get_lab_from_api(lab_hash: str = None, lab_name: str = None) → Lab
+```
+
+Return the network scenario (specified by the hash or name), building it from API objects. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name. 
+
+
+
+**Returns:**
+ 
+ - <b>`Lab`</b>:  The built network scenario. 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L257"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_link_api_object`
+
+```python
+get_link_api_object(
+    link_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → Any
+```
+
+Return the corresponding API object of a collision domain in a network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`link_name`</b> (str):  The name of the collision domain. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, return information about collision domains of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Any`</b>:  API object of the collision domain specific for the current manager. 
+
+
+
+**Raises:**
+ 
+  - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+  - <b>`LinkNotFoundError`</b>:  If the collision domain is not found. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L373"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_link_stats`
+
+```python
+get_link_stats(
+    link_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → Generator[Kathara.foundation.manager.stats.ILinkStats.ILinkStats, NoneType, NoneType]
+```
+
+Return information of the specified deployed network in a specified network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`link_name`</b> (str):  If specified return all the networks with link_name. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, return information about the networks of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, ILinkStats], None, None]`</b>:  A generator containing dicts that has API Object identifier as keys and ILinksStats objects as values. 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L279"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_links_api_objects`
+
+```python
+get_links_api_objects(
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → List[Any]
+```
+
+Return API objects of collision domains in a network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about collision domains of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`List[Any]`</b>:  API objects of collision domains, specific for the current manager. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L356"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_links_stats`
+
+```python
+get_links_stats(
+    lab_hash: str = None,
+    lab_name: str = None,
+    link_name: str = None,
+    all_users: bool = False
+) → Generator[Dict[str, Kathara.foundation.manager.stats.ILinkStats.ILinkStats], NoneType, NoneType]
+```
+
+Return information about deployed networks. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash. 
+ - <b>`link_name`</b> (str):  If specified return all the networks with link_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about the networks of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, ILinkStats], None, None]`</b>:  A generator containing dicts that has API Object identifier as keys and ILinksStats objects as values. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L220"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_machine_api_object`
+
+```python
+get_machine_api_object(
+    machine_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → Any
+```
+
+Return the corresponding API object of a running device in a network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`machine_name`</b> (str):  The name of the device. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, return information about devices of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Any`</b>:  API object of the device specific for the current manager. 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+ - <b>`MachineNotFoundError`</b>:  If the specified device is not found. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L335"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_machine_stats`
+
+```python
+get_machine_stats(
+    machine_name: str,
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → Generator[Kathara.foundation.manager.stats.IMachineStats.IMachineStats, NoneType, NoneType]
+```
+
+Return information of the specified device in a specified network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`machine_name`</b> (str):  The device name. 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name.  If None, lab_name should be set. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash.  If None, lab_hash should be set. 
+ - <b>`all_users`</b> (bool):  If True, search the device among all the users devices. 
+
+
+
+**Returns:**
+ 
+ - <b>`IMachineStats`</b>:  IMachineStats object containing the device info. 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L242"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_machines_api_objects`
+
+```python
+get_machines_api_objects(
+    lab_hash: str = None,
+    lab_name: str = None,
+    all_users: bool = False
+) → List[Any]
+```
+
+Return API objects of running devices. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about devices of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`List[Any]`</b>:  API objects of devices, specific for the current manager. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L318"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_machines_stats`
+
+```python
+get_machines_stats(
+    lab_hash: str = None,
+    lab_name: str = None,
+    machine_name: str = None,
+    all_users: bool = False
+) → Generator[Dict[str, Kathara.foundation.manager.stats.IMachineStats.IMachineStats], NoneType, NoneType]
+```
+
+Return information about the running devices. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (str):  The hash of the network scenario. Can be used as an alternative to lab_name. 
+ - <b>`lab_name`</b> (str):  The name of the network scenario. Can be used as an alternative to lab_hash. 
+ - <b>`machine_name`</b> (str):  If specified return all the devices with machine_name. 
+ - <b>`all_users`</b> (bool):  If True, return information about the device of all users. 
+
+
+
+**Returns:**
+ 
+ - <b>`Generator[Dict[str, IMachineStats], None, None]`</b>:  A generator containing dicts that has API Object identifier as keys and IMachineStats objects as values. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L411"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.get_release_version`
+
+```python
+get_release_version() → str
+```
+
+Return the current manager version. 
+
+
+
+**Returns:**
+ 
+ - <b>`str`</b>:  The current manager version. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L123"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.undeploy_lab`
+
+```python
+undeploy_lab(
+    lab_hash: Optional[str] = None,
+    lab_name: Optional[str] = None,
+    lab: Optional[Kathara.model.Lab.Lab] = None,
+    selected_machines: Optional[Set[str]] = None
+) → None
+```
+
+Undeploy a Kathara network scenario. 
+
+
+
+**Args:**
+ 
+ - <b>`lab_hash`</b> (Optional[str]):  The hash of the network scenario.  Can be used as an alternative to lab_name and lab. If None, lab_name or lab should be set. 
+ - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario.  Can be used as an alternative to lab_hash and lab. If None, lab_hash or lab should be set. 
+ - <b>`lab`</b> (Optional[Kathara.model.Lab]):  The network scenario object.  Can be used as an alternative to lab_hash and lab_name. If None, lab_hash or lab_name should be set. 
+ - <b>`selected_machines`</b> (Optional[Set[str]]):  If not None, undeploy only the specified devices. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If a running network scenario hash or name is not specified. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L108"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.undeploy_link`
+
+```python
+undeploy_link(link: Kathara.model.Link.Link) → None
+```
+
+Undeploy a Kathara collision domain. 
+
+
+
+**Args:**
+ 
+ - <b>`link`</b> (Kathara.model.Link):  A Kathara collision domain object. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the collision domain is not associated to any network scenario. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L93"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.undeploy_machine`
+
+```python
+undeploy_machine(machine: Kathara.model.Machine.Machine) → None
+```
+
+Undeploy a Kathara device. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A Kathara machine object. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`LabNotFoundError`</b>:  If the device specified is not associated to any network scenario. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L309"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.update_lab_from_api`
+
+```python
+update_lab_from_api(lab: Kathara.model.Lab.Lab) → None
+```
+
+Update the passed network scenario from API objects. 
+
+
+
+**Args:**
+ 
+ - <b>`lab`</b> (Lab):  The network scenario to update. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L145"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.wipe`
+
+```python
+wipe(all_users: bool = False) → None
+```
+
+Undeploy all the running network scenarios. 
+
+
+
+**Args:**
+ 
+ - <b>`all_users`</b> (bool):  If false, undeploy only the current user network scenarios. If true, undeploy the  running network scenarios of all users. 
+
+
+
+**Returns:**
+ None 
+
+
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

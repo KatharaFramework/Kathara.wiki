@@ -2,6 +2,13 @@
 
 # API Overview
 
+## Classes
+
+- [`EventDispatcher.EventDispatcher`](Kathara.event.EventDispatcher#class-eventdispatcher): Class implementing an event dispatcher for custom events.
+- [`IManager.IManager`](Kathara.foundation.manager.IManager#class-imanager): Interface to be implemented in the virtualization managers
+- [`ILinkStats.ILinkStats`](Kathara.foundation.manager.stats.ILinkStats#class-ilinkstats): Interface for handling the statistics of deployed collision domains
+- [`IMachineStats.IMachineStats`](Kathara.foundation.manager.stats.IMachineStats#class-imachinestats): Interface for handling the statistics of deployed devices
+- [`FilesystemMixin.FilesystemMixin`](Kathara.foundation.model.FilesystemMixin#class-filesystemmixin): Abstraction to manage filesystems of devices and network scenarios.
 - [`Kathara.Kathara`](Kathara.manager.Kathara#class-kathara): Facade class for interacting with Kathara. It is a proxy for the selected Manager.
 - [`DockerImage.DockerImage`](Kathara.manager.docker.DockerImage#class-dockerimage): Class responsible for interacting with Docker Images.
 - [`DockerLink.DockerLink`](Kathara.manager.docker.DockerLink#class-dockerlink): The class responsible for deploying Kathara collision domains as Docker networks and interact with them.
@@ -22,6 +29,49 @@
 - [`Lab.Lab`](Kathara.model.Lab#class-lab): A Kathara network scenario, containing information about devices and collision domains.
 - [`Link.Link`](Kathara.model.Link#class-link): A Kathara collision domain.
 - [`Machine.Machine`](Kathara.model.Machine#class-machine): A Kathara device.
+- [`Networking.Networking`](Kathara.os.Networking#class-networking): Class responsible for managing ExternalLink objects attaching Kathara collision domain to host interfaces.
+- [`DepParser.DepParser`](Kathara.parser.netkit.DepParser#class-depparser): Class responsible for parsing the lab.dep file.
+- [`ExtParser.ExtParser`](Kathara.parser.netkit.ExtParser#class-extparser): Class responsible for parsing lab.ext file.
+- [`FolderParser.FolderParser`](Kathara.parser.netkit.FolderParser#class-folderparser): Class responsible for parsing the folder in the network scenario directory.
+- [`LabParser.LabParser`](Kathara.parser.netkit.LabParser#class-labparser): Class responsible for parsing the lab.conf file.
+- [`OptionParser.OptionParser`](Kathara.parser.netkit.OptionParser#class-optionparser): Class responsible for parsing the network scenario options from CLI.
 - [`Setting.Setting`](Kathara.setting.Setting#class-setting): Class responsible for interacting with Kathara Settings.
-- [`DockerSettingsAddon.DockerSettingsAddon`](Kathara.setting.addon.DockerSettingsAddon#class-dockersettingsaddon)
-- [`KubernetesSettingsAddon.KubernetesSettingsAddon`](Kathara.setting.addon.KubernetesSettingsAddon#class-kubernetessettingsaddon)
+
+## Functions
+
+- [`decorators.privileged`](Kathara.decorators#function-privileged): Decorator function to execute a method with proper privileges. They are then dropped when method is executed.
+- [`terminal_utils.get_terminal_size_tput`](Kathara.foundation.manager.terminal.terminal_utils#function-get_terminal_size_tput)
+- [`terminal_utils.get_terminal_size_windows`](Kathara.foundation.manager.terminal.terminal_utils#function-get_terminal_size_windows)
+- [`DockerManager.check_docker_status`](Kathara.manager.docker.DockerManager#function-check_docker_status): Decorator function to check if Docker daemon is running properly.
+- [`strings.formatted_strings`](Kathara.strings#function-formatted_strings)
+- [`utils.check_python_version`](Kathara.utils#function-check_python_version)
+- [`utils.chunk_list`](Kathara.utils#function-chunk_list)
+- [`utils.class_for_name`](Kathara.utils#function-class_for_name)
+- [`utils.convert_win_2_linux`](Kathara.utils#function-convert_win_2_linux)
+- [`utils.exec_by_platform`](Kathara.utils#function-exec_by_platform)
+- [`utils.generate_urlsafe_hash`](Kathara.utils#function-generate_urlsafe_hash)
+- [`utils.get_absolute_path`](Kathara.utils#function-get_absolute_path)
+- [`utils.get_architecture`](Kathara.utils#function-get_architecture)
+- [`utils.get_current_user_home`](Kathara.utils#function-get_current_user_home)
+- [`utils.get_current_user_info`](Kathara.utils#function-get_current_user_info)
+- [`utils.get_current_user_name`](Kathara.utils#function-get_current_user_name)
+- [`utils.get_current_user_uid_gid`](Kathara.utils#function-get_current_user_uid_gid)
+- [`utils.get_executable_path`](Kathara.utils#function-get_executable_path)
+- [`utils.get_pool_size`](Kathara.utils#function-get_pool_size)
+- [`utils.human_readable_bytes`](Kathara.utils#function-human_readable_bytes)
+- [`utils.import_pywintypes`](Kathara.utils#function-import_pywintypes)
+- [`utils.is_admin`](Kathara.utils#function-is_admin)
+- [`utils.is_platform`](Kathara.utils#function-is_platform)
+- [`utils.list_chunks`](Kathara.utils#function-list_chunks)
+- [`utils.pack_file_for_tar`](Kathara.utils#function-pack_file_for_tar)
+- [`utils.pack_files_for_tar`](Kathara.utils#function-pack_files_for_tar)
+- [`utils.pywintypes_import_stub`](Kathara.utils#function-pywintypes_import_stub): Stub module of pywintypes for Unix systems (so it won't raise any `module not found` exception).
+- [`utils.pywintypes_import_win`](Kathara.utils#function-pywintypes_import_win)
+- [`utils.re_search_fail`](Kathara.utils#function-re_search_fail)
+- [`utils.wait_user_input_linux`](Kathara.utils#function-wait_user_input_linux): Non-blocking input function for Linux and macOS.
+- [`utils.wait_user_input_windows`](Kathara.utils#function-wait_user_input_windows): Return True if an Enter keypress is waiting to be read. Only for Windows.
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

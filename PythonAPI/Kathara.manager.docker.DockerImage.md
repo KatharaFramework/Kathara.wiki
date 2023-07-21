@@ -186,3 +186,8 @@ Pull and return the specified Docker Image.
  - <b>`docker.models.images.Image`</b>:  A Docker Image 
 
 
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._

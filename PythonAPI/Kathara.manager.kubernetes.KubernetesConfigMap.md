@@ -110,3 +110,8 @@ Deploy and return a Kubernetes ConfigMap for the device.
  - <b>`Optional[client.V1ConfigMap]`</b>:  A Kubernetes ConfigMap. 
 
 
+
+
+---
+
+_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._
