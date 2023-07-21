@@ -4,7 +4,7 @@ Kathará depends on Docker. If you already have it installed you can skip to the
 
 **Please note that Docker runs on MacOS inside virtual machine running Linux and managed by a proprietary hypervisor.**
 
-## Installation Step
+## Installation Steps
 You can install Kathará downloading a release package from GitHub or using homebrew.
 
 ### GitHub Release 
