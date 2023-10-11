@@ -78,6 +78,31 @@ sudo apt update
 sudo apt install kathara
 ```
 
+### Debian 12
+1. Add Kathará public key to your keyring: 
+```
+wget -qO - "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x21805a48e6cbba6b991abe76646193862b759810" |  gpg --dearmor -o /usr/share/keyrings/ppa-kathara-archive-keyring.gpg
+```
+2. Add the Kathará repository:
+	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
+        ```
+        deb [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu jammy main 
+        deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu jammy main 
+        ```
+	* Or run the following commands:
+        ```
+        echo "deb [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu jammy main" |  tee /etc/apt/sources.list.d/kathara.list
+        echo "deb-src [ signed-by=/usr/share/keyrings/ppa-kathara-archive-keyring.gpg ] http://ppa.launchpad.net/katharaframework/kathara/ubuntu jammy main" |  tee -a /etc/apt/sources.list.d/kathara.list
+        ```
+3. Update your apt cache by running: 
+```
+sudo apt update
+```
+4. Install Kathará: 
+```
+sudo apt install kathara
+```
+
 ## Kali Linux
 1. Add Kathará public key to your keyring:
 ```
