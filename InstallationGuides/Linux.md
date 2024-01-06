@@ -170,5 +170,6 @@ cd kathara
 makepkg -si
 ``` 
 This will also install the package.
-	* **NOTE**: Make sure you have Python 3.10 installed (both from AUR or from source).
-	* **NOTE**: Building Kathará from source requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
+
+- **NOTE**: Make sure you have Python 3.11 installed (both from AUR or from source).
+- **NOTE**: Building Kathará from source requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
