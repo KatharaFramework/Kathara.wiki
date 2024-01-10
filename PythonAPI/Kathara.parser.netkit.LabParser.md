@@ -30,16 +30,17 @@ Class responsible for parsing the lab.conf file.
 ### <kbd>method</kbd> `LabParser.parse`
 
 ```python
-parse(path: str) → Lab
+parse(path: str, conf_name: str = 'lab.conf') → Lab
 ```
 
-Parse the lab.conf and return the corresponding Kathara network scenario. 
+Parse the lab configuration identified by conf_name and return the corresponding Kathara network scenario. 
 
 
 
 **Args:**
  
- - <b>`path`</b> (str):  The path to lab.conf file. 
+ - <b>`path`</b> (str):  The path to the directory containing the configuration file. 
+ - <b>`conf_name`</b> (str):  The name of the network scenario configuration file (default is 'lab.conf'). 
 
 
 

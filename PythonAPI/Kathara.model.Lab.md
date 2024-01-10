@@ -14,7 +14,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L18"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Lab`
 A Kathara network scenario, containing information about devices and collision domains. 
@@ -37,7 +37,7 @@ A Kathara network scenario, containing information about devices and collision d
  - <b>`shared_path`</b> (str):  Path to shared folder of the network scenario, if the network scenario has a real OS path. 
  - <b>`fs`</b> (fs.FS):  The filesystem of the network scenario. Contains files and configurations associated to it. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L42"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.__init__`
 
@@ -72,7 +72,7 @@ Create a new instance of a Kathara network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L373"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L376"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.add_option`
 
@@ -96,7 +96,7 @@ Add an option to the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L221"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L224"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.apply_dependencies`
 
@@ -119,7 +119,7 @@ Order the list of devices of the network scenario to satisfy the boot dependenci
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L132"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L135"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.assign_meta_to_machine`
 
@@ -155,7 +155,7 @@ Assign meta information to the specified device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L150"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L153"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.attach_external_links`
 
@@ -186,7 +186,7 @@ Attach external collision domains to the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L173"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.check_integrity`
 
@@ -203,7 +203,7 @@ Check if the network interfaces numbers of all the devices in the network scenar
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L109"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L112"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.connect_machine_obj_to_link`
 
@@ -211,8 +211,9 @@ Check if the network interfaces numbers of all the devices in the network scenar
 connect_machine_obj_to_link(
     machine: 'MachinePackage.Machine',
     link_name: str,
-    machine_iface_number: int = None
-) → Tuple[Kathara.model.Link.Link, Optional[int]]
+    machine_iface_number: int = None,
+    mac_address: Optional[str] = None
+) → InterfacePackage.Interface
 ```
 
 Connect the specified device object to the specified collision domain. 
@@ -229,7 +230,7 @@ Connect the specified device object to the specified collision domain.
 
 **Returns:**
  
- - <b>`Tuple[Kathara.model.Link, Optional[int]]`</b>:  A tuple containing the collision domain and  the assigned interface number (if machine_iface_number is None). 
+ - <b>`Kathara.model.Interface.Interface`</b>:  The interface object associated to the new interface.. 
 
 
 
@@ -239,7 +240,7 @@ Connect the specified device object to the specified collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L85"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L86"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.connect_machine_to_link`
 
@@ -247,8 +248,9 @@ Connect the specified device object to the specified collision domain.
 connect_machine_to_link(
     machine_name: str,
     link_name: str,
-    machine_iface_number: int = None
-) → Tuple[ForwardRef('MachinePackage.Machine'), Kathara.model.Link.Link]
+    machine_iface_number: int = None,
+    mac_address: Optional[str] = None
+) → Tuple[ForwardRef('MachinePackage.Machine'), ForwardRef('InterfacePackage.Interface')]
 ```
 
 Connect the specified device to the specified collision domain. 
@@ -260,12 +262,13 @@ Connect the specified device to the specified collision domain.
  - <b>`machine_name`</b> (str):  The device name. 
  - <b>`link_name`</b> (str):  The collision domain name. 
  - <b>`machine_iface_number`</b> (int):  The number of the device interface to connect. If it is None, the first free  number is used. 
+ - <b>`mac_address`</b> (Optional[str]):  The MAC address to assign to the interface. 
 
 
 
 **Returns:**
  
- - <b>`Tuple[Kathara.model.Machine, Kathara.model.Link]`</b>:  A tuple containing the Kathara device and collision domain  specified by their names. 
+ - <b>`Tuple[Kathara.model.Machine.Machine, Kathara.model.Interface.Interface]`</b>:  A tuple containing the Kathara  device and the interface object specified by their names. 
 
 
 
@@ -275,7 +278,7 @@ Connect the specified device to the specified collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L344"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L347"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.create_shared_folder`
 
@@ -299,12 +302,12 @@ If the network scenario has a directory, create the network scenario shared fold
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L294"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L297"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_link`
 
 ```python
-get_link(name: str) → Link
+get_link(name: str) → LinkPackage.Link
 ```
 
 Get the specified collision domain. 
@@ -329,7 +332,7 @@ Get the specified collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L199"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L202"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_links_from_machine_objs`
 
@@ -355,7 +358,7 @@ Return the name of the collision domains connected to the devices.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L179"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L182"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_links_from_machines`
 
@@ -379,7 +382,7 @@ Return the name of the collision domains connected to the devices.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L240"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L243"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_machine`
 
@@ -409,12 +412,12 @@ Get the specified device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L330"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L333"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_or_new_link`
 
 ```python
-get_or_new_link(name: str) → Link
+get_or_new_link(name: str) → LinkPackage.Link
 ```
 
 Get the specified collision domain. If it not exists, create and add it to the collision domains list. 
@@ -433,7 +436,7 @@ Get the specified collision domain. If it not exists, create and add it to the c
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L278"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L281"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.get_or_new_machine`
 
@@ -458,7 +461,7 @@ Get the specified device. If it not exists, create and add it to the devices lis
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L365"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L368"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.has_host_path`
 
@@ -476,7 +479,7 @@ Check if the network scenario has a directory on the host.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L408"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L411"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.has_link`
 
@@ -500,7 +503,7 @@ Check if the specified collision domain is in the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L419"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L422"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.has_links`
 
@@ -524,7 +527,7 @@ Check if the specified collision domains are in the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L386"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L389"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.has_machine`
 
@@ -548,7 +551,7 @@ Check if the specified device is in the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L397"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L400"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.has_machines`
 
@@ -572,12 +575,12 @@ Check if the specified devices are in the network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L311"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L314"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.new_link`
 
 ```python
-new_link(name: str) → Link
+new_link(name: str) → LinkPackage.Link
 ```
 
 Create the collision domain and add it to the collision domains list. 
@@ -602,7 +605,7 @@ Create the collision domain and add it to the collision domains list.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L257"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Lab.py#L260"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Lab.new_machine`
 

@@ -26,6 +26,7 @@
 - [`KubernetesLinkStats.KubernetesLinkStats`](Kathara.manager.kubernetes.stats.KubernetesLinkStats#class-kuberneteslinkstats): The class responsible to handle Kubernetes Networks statistics.
 - [`KubernetesMachineStats.KubernetesMachineStats`](Kathara.manager.kubernetes.stats.KubernetesMachineStats#class-kubernetesmachinestats): The class responsible to handle Kubernetes Machine statistics.
 - [`ExternalLink.ExternalLink`](Kathara.model.ExternalLink#class-externallink): A Kathara external collision domain. It is used to create a collision domain attached to a host interface.
+- [`Interface.Interface`](Kathara.model.Interface#class-interface): Interface object associated to a Machine network interface.
 - [`Lab.Lab`](Kathara.model.Lab#class-lab): A Kathara network scenario, containing information about devices and collision domains.
 - [`Link.Link`](Kathara.model.Link#class-link): A Kathara collision domain.
 - [`Machine.Machine`](Kathara.model.Machine#class-machine): A Kathara device.
@@ -36,6 +37,7 @@
 - [`LabParser.LabParser`](Kathara.parser.netkit.LabParser#class-labparser): Class responsible for parsing the lab.conf file.
 - [`OptionParser.OptionParser`](Kathara.parser.netkit.OptionParser#class-optionparser): Class responsible for parsing the network scenario options from CLI.
 - [`Setting.Setting`](Kathara.setting.Setting#class-setting): Class responsible for interacting with Kathara Settings.
+- [`types.SharedCollisionDomainsOption`](Kathara.types#class-sharedcollisiondomainsoption): Enum representing options for shared collision domains option.
 
 ## Functions
 
@@ -45,6 +47,8 @@
 - [`DockerManager.check_docker_status`](Kathara.manager.docker.DockerManager#function-check_docker_status): Decorator function to check if Docker daemon is running properly.
 - [`strings.formatted_strings`](Kathara.strings#function-formatted_strings)
 - [`utils.check_python_version`](Kathara.utils#function-check_python_version)
+- [`utils.check_required_single_not_none_var`](Kathara.utils#function-check_required_single_not_none_var)
+- [`utils.check_single_not_none_var`](Kathara.utils#function-check_single_not_none_var)
 - [`utils.chunk_list`](Kathara.utils#function-chunk_list)
 - [`utils.class_for_name`](Kathara.utils#function-class_for_name)
 - [`utils.convert_win_2_linux`](Kathara.utils#function-convert_win_2_linux)
@@ -65,6 +69,7 @@
 - [`utils.list_chunks`](Kathara.utils#function-list_chunks)
 - [`utils.pack_file_for_tar`](Kathara.utils#function-pack_file_for_tar)
 - [`utils.pack_files_for_tar`](Kathara.utils#function-pack_files_for_tar)
+- [`utils.parse_cd_mac_address`](Kathara.utils#function-parse_cd_mac_address)
 - [`utils.pywintypes_import_stub`](Kathara.utils#function-pywintypes_import_stub): Stub module of pywintypes for Unix systems (so it won't raise any `module not found` exception).
 - [`utils.pywintypes_import_win`](Kathara.utils#function-pywintypes_import_win)
 - [`utils.re_search_fail`](Kathara.utils#function-re_search_fail)
