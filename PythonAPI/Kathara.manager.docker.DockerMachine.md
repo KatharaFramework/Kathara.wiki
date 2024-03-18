@@ -43,7 +43,7 @@ __init__(
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L524"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L527"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.connect`
 
@@ -85,7 +85,7 @@ Open a stream to the Docker container specified by machine_name using the specif
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L320"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L325"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.connect_interface`
 
@@ -119,7 +119,7 @@ Connect the Docker container representing the machine to a specified collision d
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L817"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L827"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.copy_files`
 
@@ -148,7 +148,7 @@ Copy the files contained in tar_data in the Docker container path specified by t
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L172"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L176"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.create`
 
@@ -203,9 +203,15 @@ Deploy all the network scenario devices as Docker containers.
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`PrivilegeError`</b>:  If the privileged mode is active and the user does not have root privileges. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L354"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L359"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.disconnect_from_link`
 
@@ -232,7 +238,7 @@ Disconnect the Docker container representing the machine from a specified collis
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L626"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L629"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.exec`
 
@@ -243,8 +249,9 @@ exec(
     command: Union[str, List],
     user: str = None,
     tty: bool = True,
-    wait: Union[bool, Tuple[int, float]] = False
-) → Generator[Tuple[bytes, bytes], NoneType, NoneType]
+    wait: Union[bool, Tuple[int, float]] = False,
+    stream: bool = True
+) → Union[Generator[Tuple[bytes, bytes], NoneType, NoneType], Tuple[bytes, bytes, int]]
 ```
 
 Execute the command on the Docker container specified by the lab_hash and the machine_name. 
@@ -259,23 +266,25 @@ Execute the command on the Docker container specified by the lab_hash and the ma
  - <b>`command`</b> (Union[str, List]):  The command to execute. 
  - <b>`tty`</b> (bool):  If True, open a new tty. 
  - <b>`wait`</b> (Union[bool, Tuple[int, float]]):  If True, wait indefinitely until the end of the startup commands  execution before executing the command. If a tuple is provided, the first value indicates the  number of retries before stopping waiting and the second value indicates the time interval to  wait for each retry. Default is False. 
+ - <b>`stream`</b> (bool):  If True, return a generator object containing the stdout and the stderr of the command.  If False, returns a tuple containing the complete stdout, the stderr, and the return code of the command. 
 
 
 
 **Returns:**
  
- - <b>`Generator[Tuple[bytes, bytes]]`</b>:  A generator of tuples containing the stdout and stderr in bytes. 
+ - <b>`Union[Generator[Tuple[bytes, bytes]], Tuple[bytes, bytes, int]]`</b>:  A generator of tuples containing the stdout and stderr in bytes or a tuple containing the stdout, the stderr and the return code of the command. 
 
 
 
 **Raises:**
  
  - <b>`MachineNotRunningError`</b>:  If the specified device is not running. 
+ - <b>`MachineBinaryError`</b>:  If the binary of the command is not found. 
  - <b>`ValueError`</b>:  If the wait values is neither a boolean nor a tuple, or an invalid tuple. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L901"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L915"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_container_name`
 
@@ -300,7 +309,7 @@ Return the name of a Docker container.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L831"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L841"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machines_api_objects_by_filters`
 
@@ -330,7 +339,7 @@ Return the Docker containers objects specified by lab_hash and user.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L853"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L863"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.get_machines_stats`
 
@@ -362,11 +371,11 @@ Return a generator containing the Docker devices' stats.
 
 **Raises:**
  
- - <b>`MachineNotFoundError`</b>:  If the specified devices are not running. 
+ - <b>`PrivilegeError`</b>:  If user param is None and the user does not have root privileges. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L371"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L376"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.start`
 
@@ -399,7 +408,7 @@ Connect the container to the networks, run the startup commands and open a termi
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L462"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L467"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.undeploy`
 
@@ -425,7 +434,7 @@ If a set of selected_machines is specified, undeploy only the specified devices.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L492"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerMachine.py#L496"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachine.wipe`
 

@@ -11,7 +11,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L10"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `FilesystemMixin`
 Abstraction to manage filesystems of devices and network scenarios. 
@@ -22,7 +22,7 @@ Abstraction to manage filesystems of devices and network scenarios.
  
  - <b>`fs`</b> (FS):  An object referencing a filesystem. Can be both real OS or a memory fs. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L19"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.__init__`
 
@@ -39,7 +39,37 @@ __init__()
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L81"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L180"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `FilesystemMixin.copy_directory_from_path`
+
+```python
+copy_directory_from_path(src_path: str, dst_path: str) → None
+```
+
+Copy a directory from a src_path in the host filesystem into a dst_path in this fs. 
+
+
+
+**Args:**
+ 
+ - <b>`src_path`</b> (str):  The source path of the directory to copy. 
+ - <b>`dst_path`</b> (str):  The destination path where to copy the directory. 
+
+
+
+**Returns:**
+ None 
+
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If the fs is None. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L84"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.create_file_from_list`
 
@@ -70,7 +100,7 @@ Create a file in the fs object from a list of strings.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L124"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L127"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.create_file_from_path`
 
@@ -101,7 +131,7 @@ Create a file in the fs object from an existing file on the host filesystem.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L147"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L150"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.create_file_from_stream`
 
@@ -133,7 +163,7 @@ Create a file in the fs object from a stream.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L38"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L41"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.create_file_from_string`
 
@@ -164,7 +194,7 @@ Create a file in the fs object from a string.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L254"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.delete_line`
 
@@ -183,7 +213,7 @@ Delete a specified line in a file.
 **Args:**
  
  - <b>`file_path`</b> (str):  The path of the file to delete the line. 
- - <b>`line_to_delete`</b> (str):  The line to delete. 
+ - <b>`line_to_delete`</b> (str):  A string or a regex representing the line to delete. 
  - <b>`first_occurrence`</b> (bool):  Deletes only first occurrence. Default is False. 
 
 
@@ -199,11 +229,10 @@ Delete a specified line in a file.
  - <b>`InvocationError`</b>:  If the fs is None. 
  - <b>`fs.errors.FileExpected`</b>:  If the path is not a file. 
  - <b>`fs.errors.ResourceNotFound`</b>:  If the path does not exist. 
- - <b>`LineNotFoundError`</b>:  If the searched line is not found in the file. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L30"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L33"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.fs_path`
 
@@ -221,7 +250,7 @@ Return the path of the filesystem, if fs has a path on the host. Else, return No
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L22"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L25"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.fs_type`
 
@@ -239,7 +268,7 @@ Return the name of the class of the fs object, if present. Else, return None.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L104"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L107"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.update_file_from_list`
 
@@ -270,7 +299,7 @@ Update a file in the fs object from a list of strings.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L61"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L64"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.update_file_from_string`
 
@@ -301,7 +330,7 @@ Update a file in the fs object from a string.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L215"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L237"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.write_line_after`
 
@@ -322,7 +351,7 @@ Write a new line after a specific line in a file.
  
  - <b>`file_path`</b> (str):  The path of the file to add the new line. 
  - <b>`line_to_add`</b> (str):  The new line to add after the searched line. 
- - <b>`searched_line`</b> (str):  The searched line. 
+ - <b>`searched_line`</b> (str):  A string or a regex representing the searched line. 
  - <b>`first_occurrence`</b> (bool):  Inserts line only after the first occurrence. Default is False. 
 
 
@@ -338,11 +367,10 @@ Write a new line after a specific line in a file.
  - <b>`InvocationError`</b>:  If the fs is None. 
  - <b>`fs.errors.FileExpected`</b>:  If the path is not a file. 
  - <b>`fs.errors.ResourceNotFound`</b>:  If the path does not exist. 
- - <b>`LineNotFoundError`</b>:  If the searched line is not found in the file. 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L177"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/model/FilesystemMixin.py#L199"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `FilesystemMixin.write_line_before`
 
@@ -363,7 +391,7 @@ Write a new line before a specific line in a file.
  
  - <b>`file_path`</b> (str):  The path of the file to add the new line. 
  - <b>`line_to_add`</b> (str):  The new line to add before the searched line. 
- - <b>`searched_line`</b> (str):  The searched line. 
+ - <b>`searched_line`</b> (str):  A string or a regex representing the searched line. 
  - <b>`first_occurrence`</b> (bool):  Inserts line only before the first occurrence. Default is False. 
 
 
@@ -379,7 +407,6 @@ Write a new line before a specific line in a file.
  - <b>`InvocationError`</b>:  If the fs is None. 
  - <b>`fs.errors.FileExpected`</b>:  If the path is not a file. 
  - <b>`fs.errors.ResourceNotFound`</b>:  If the path does not exist. 
- - <b>`LineNotFoundError`</b>:  If the searched line is not found in the file. 
 
 
 

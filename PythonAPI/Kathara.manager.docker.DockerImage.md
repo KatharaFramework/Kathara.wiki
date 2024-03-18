@@ -33,7 +33,7 @@ __init__(client: docker.client.DockerClient) → None
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L95"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L99"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerImage.check`
 
@@ -63,7 +63,7 @@ Check the existence of the specified image.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L61"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L65"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerImage.check_for_updates`
 
@@ -86,7 +86,7 @@ Update the specified image.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L110"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerImage.py#L114"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerImage.check_from_list`
 
@@ -168,10 +168,10 @@ Gets the registry data for an image.
 ### <kbd>method</kbd> `DockerImage.pull`
 
 ```python
-pull(image_name: str) → Image
+pull(image_name: str) → None
 ```
 
-Pull and return the specified Docker Image. 
+Pull the specified Docker Image. 
 
 
 
@@ -182,8 +182,7 @@ Pull and return the specified Docker Image.
 
 
 **Returns:**
- 
- - <b>`docker.models.images.Image`</b>:  A Docker Image 
+ None 
 
 
 
