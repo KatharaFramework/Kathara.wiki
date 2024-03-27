@@ -66,6 +66,7 @@
 - [`utils.import_pywintypes`](Kathara.utils#function-import_pywintypes)
 - [`utils.is_admin`](Kathara.utils#function-is_admin)
 - [`utils.is_platform`](Kathara.utils#function-is_platform)
+- [`utils.is_wsl_platform`](Kathara.utils#function-is_wsl_platform)
 - [`utils.list_chunks`](Kathara.utils#function-list_chunks)
 - [`utils.pack_file_for_tar`](Kathara.utils#function-pack_file_for_tar)
 - [`utils.pack_files_for_tar`](Kathara.utils#function-pack_files_for_tar)
