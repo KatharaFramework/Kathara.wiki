@@ -18,12 +18,12 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L129"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L130"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `KubernetesMachine`
 Class responsible for managing Kathara devices representation in Kubernetes. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L133"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L134"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.__init__`
 
@@ -42,7 +42,7 @@ __init__(
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L598"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L628"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.connect`
 
@@ -80,7 +80,7 @@ Open a stream to the Kubernetes Pod specified by machine_name using the specifie
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L823"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L853"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.copy_files`
 
@@ -109,7 +109,7 @@ Copy the files contained in tar_data in the Kubernetes deployment path specified
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L270"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L285"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.create`
 
@@ -138,14 +138,15 @@ Create a Kubernetes deployment and a Pod representing the device and assign it t
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L141"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L142"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.deploy_machines`
 
 ```python
 deploy_machines(
     lab: Kathara.model.Lab.Lab,
-    selected_machines: Set[str] = None
+    selected_machines: Set[str] = None,
+    excluded_machines: Set[str] = None
 ) → None
 ```
 
@@ -157,15 +158,22 @@ Deploy all the devices contained in lab.machines.
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
  - <b>`selected_machines`</b> (Set[str]):  A set containing the name of the devices to deploy. 
+ - <b>`excluded_machines`</b> (Set[str]):  A set containing the name of the devices to exclude. 
 
 
 
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If both `selected_machines` and `excluded_machines` are specified. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L693"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L723"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.exec`
 
@@ -212,7 +220,7 @@ Execute the command on the Kubernetes Pod specified by the lab_hash and the mach
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L920"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L950"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_deployment_name`
 
@@ -236,7 +244,7 @@ Return the name of the Kubernetes deployment corresponding to 'name'.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L663"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L693"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_env_var_value_from_pod`
 
@@ -264,7 +272,7 @@ Return the value of an environment variable of the Kubernetes Pod.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L849"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L879"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machines_api_objects_by_filters`
 
@@ -292,7 +300,7 @@ Return the List of Kubernetes Pods.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L877"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L907"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.get_machines_stats`
 
@@ -320,12 +328,16 @@ Return a generator containing the Kubernetes devices' stats.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L482"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L502"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.undeploy`
 
 ```python
-undeploy(lab_hash: str, selected_machines: Optional[Set[str]] = None) → None
+undeploy(
+    lab_hash: str,
+    selected_machines: Set[str] = None,
+    excluded_machines: Set[str] = None
+) → None
 ```
 
 Undeploy all the running Kubernetes deployments and Pods contained in the scenario defined by the lab_hash. 
@@ -337,16 +349,23 @@ If selected_machines is not None, undeploy only the specified devices.
 **Args:**
  
  - <b>`lab_hash`</b> (str):  The hash of the network scenario to undeploy. 
- - <b>`selected_machines`</b> (Optional[Set[str]]):  If not None, undeploy only the specified devices. 
+ - <b>`selected_machines`</b> (Set[str]):  A set containing the name of the devices to undeploy. 
+ - <b>`excluded_machines`</b> (Set[str]):  A set containing the name of the devices to exclude. 
 
 
 
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If both `selected_machines` and `excluded_machines` are specified. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L543"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/kubernetes/KubernetesMachine.py#L573"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `KubernetesMachine.wipe`
 

@@ -39,7 +39,7 @@ __init__(
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L81"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L95"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.create`
 
@@ -76,7 +76,11 @@ It also connects external collision domains, if present.
 ### <kbd>method</kbd> `DockerLink.deploy_links`
 
 ```python
-deploy_links(lab: Kathara.model.Lab.Lab, selected_links: Set[str] = None) → None
+deploy_links(
+    lab: Kathara.model.Lab.Lab,
+    selected_links: Set[str] = None,
+    excluded_links: Set[str] = None
+) → None
 ```
 
 Deploy all the network scenario collision domains as Docker networks. 
@@ -87,15 +91,22 @@ Deploy all the network scenario collision domains as Docker networks.
  
  - <b>`lab`</b> (Kathara.model.Lab.Lab):  A Kathara network scenario. 
  - <b>`selected_links`</b> (Set[str]):  A set containing the name of the collision domains to deploy. 
+ - <b>`excluded_links`</b> (Set[str]):  A set containing the name of the collision domains to exclude. 
 
 
 
 **Returns:**
  None 
 
+
+
+**Raises:**
+ 
+ - <b>`InvocationError`</b>:  If both `selected_links` and `excluded_links` are specified. 
+
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L205"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L219"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.get_docker_bridge`
 
@@ -113,7 +124,7 @@ Return the Docker bridged network.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L228"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.get_links_api_objects_by_filters`
 
@@ -143,7 +154,7 @@ Return the Docker networks specified by lab_hash and user.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L236"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L250"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.get_links_stats`
 
@@ -179,7 +190,7 @@ Return a generator containing the Docker networks' stats.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L385"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L399"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.get_network_name`
 
@@ -204,7 +215,7 @@ Return the name of a Docker network.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L140"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L154"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.undeploy`
 
@@ -228,7 +239,7 @@ Undeploy all the collision domains of the scenario specified by lab_hash.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L170"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/DockerLink.py#L184"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerLink.wipe`
 
