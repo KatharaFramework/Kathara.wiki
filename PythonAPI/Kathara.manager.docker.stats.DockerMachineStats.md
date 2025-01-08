@@ -29,12 +29,13 @@ The class responsible to handle Docker Machine statistics.
  - <b>`image`</b> (str):  The Docker Image used for deploying the Docker Container. 
  - <b>`status`</b> (Optional[str]):  The status of the Docker Container. 
  - <b>`pids`</b> (Optional[int]):  The number of PIDs associated with the Docker Container. 
+ - <b>`interfaces`</b> (str):  The interfaces connected to this Docker Container. 
  - <b>`cpu_usage`</b> (str):  The cpu usage of the Docker Container. 
  - <b>`mem_usage`</b> (str):  The memory usage of the Docker Container. 
  - <b>`mem_percent`</b> (str):  The memory usage of the Docker Container as a percentage. 
  - <b>`net_usage`</b> (str):  The network usage of the Docker Container. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L32"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachineStats.__init__`
 
@@ -51,7 +52,7 @@ __init__(machine_api_object: docker.models.containers.Container)
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L82"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L106"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachineStats.to_dict`
 
@@ -69,7 +70,7 @@ Transform statistics into a dict representation.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L50"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/manager/docker/stats/DockerMachineStats.py#L52"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `DockerMachineStats.update`
 

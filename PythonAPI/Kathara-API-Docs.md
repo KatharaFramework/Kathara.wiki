@@ -6,15 +6,18 @@
 
 - [`EventDispatcher.EventDispatcher`](Kathara.event.EventDispatcher#class-eventdispatcher): Class implementing an event dispatcher for custom events.
 - [`IManager.IManager`](Kathara.foundation.manager.IManager#class-imanager): Interface to be implemented in the virtualization managers
+- [`IExecStream.IExecStream`](Kathara.foundation.manager.exec_stream.IExecStream#class-iexecstream): Interface for handling the commands stream exec
 - [`ILinkStats.ILinkStats`](Kathara.foundation.manager.stats.ILinkStats#class-ilinkstats): Interface for handling the statistics of deployed collision domains
 - [`IMachineStats.IMachineStats`](Kathara.foundation.manager.stats.IMachineStats#class-imachinestats): Interface for handling the statistics of deployed devices
 - [`FilesystemMixin.FilesystemMixin`](Kathara.foundation.model.FilesystemMixin#class-filesystemmixin): Abstraction to manage filesystems of devices and network scenarios.
+- [`LabFilesystemMixin.LabFilesystemMixin`](Kathara.foundation.model.LabFilesystemMixin#class-labfilesystemmixin): Abstraction to manage filesystems of network scenarios.
 - [`Kathara.Kathara`](Kathara.manager.Kathara#class-kathara): Facade class for interacting with Kathara. It is a proxy for the selected Manager.
 - [`DockerImage.DockerImage`](Kathara.manager.docker.DockerImage#class-dockerimage): Class responsible for interacting with Docker Images.
 - [`DockerLink.DockerLink`](Kathara.manager.docker.DockerLink#class-dockerlink): The class responsible for deploying Kathara collision domains as Docker networks and interact with them.
 - [`DockerMachine.DockerMachine`](Kathara.manager.docker.DockerMachine#class-dockermachine): The class responsible for deploying Kathara devices as Docker container and interact with them.
 - [`DockerManager.DockerManager`](Kathara.manager.docker.DockerManager#class-dockermanager): The class responsible to interact between Kathara and the Docker APIs.
 - [`DockerPlugin.DockerPlugin`](Kathara.manager.docker.DockerPlugin#class-dockerplugin): Class responsible for interacting with Docker Plugins.
+- [`DockerExecStream.DockerExecStream`](Kathara.manager.docker.exec_stream.DockerExecStream#class-dockerexecstream): Docker-specific class for handling the commands stream exec.
 - [`DockerLinkStats.DockerLinkStats`](Kathara.manager.docker.stats.DockerLinkStats#class-dockerlinkstats): The class responsible to handle Docker Networks statistics.
 - [`DockerMachineStats.DockerMachineStats`](Kathara.manager.docker.stats.DockerMachineStats#class-dockermachinestats): The class responsible to handle Docker Machine statistics.
 - [`KubernetesConfig.KubernetesConfig`](Kathara.manager.kubernetes.KubernetesConfig#class-kubernetesconfig): Class responsible for loading Kubernetes configurations.
@@ -23,6 +26,8 @@
 - [`KubernetesMachine.KubernetesMachine`](Kathara.manager.kubernetes.KubernetesMachine#class-kubernetesmachine): Class responsible for managing Kathara devices representation in Kubernetes.
 - [`KubernetesManager.KubernetesManager`](Kathara.manager.kubernetes.KubernetesManager#class-kubernetesmanager): Class responsible for interacting with Kubernetes API.
 - [`KubernetesNamespace.KubernetesNamespace`](Kathara.manager.kubernetes.KubernetesNamespace#class-kubernetesnamespace): Class responsible for interacting with Kubernetes namespaces.
+- [`KubernetesSecret.KubernetesSecret`](Kathara.manager.kubernetes.KubernetesSecret#class-kubernetessecret): Class responsible for interacting with Kubernetes secrets.
+- [`KubernetesExecStream.KubernetesExecStream`](Kathara.manager.kubernetes.exec_stream.KubernetesExecStream#class-kubernetesexecstream): Kubernetes-specific class for handling the commands stream exec.
 - [`KubernetesLinkStats.KubernetesLinkStats`](Kathara.manager.kubernetes.stats.KubernetesLinkStats#class-kuberneteslinkstats): The class responsible to handle Kubernetes Networks statistics.
 - [`KubernetesMachineStats.KubernetesMachineStats`](Kathara.manager.kubernetes.stats.KubernetesMachineStats#class-kubernetesmachinestats): The class responsible to handle Kubernetes Machine statistics.
 - [`ExternalLink.ExternalLink`](Kathara.model.ExternalLink#class-externallink): A Kathara external collision domain. It is used to create a collision domain attached to a host interface.
@@ -71,6 +76,7 @@
 - [`utils.pack_file_for_tar`](Kathara.utils#function-pack_file_for_tar)
 - [`utils.pack_files_for_tar`](Kathara.utils#function-pack_files_for_tar)
 - [`utils.parse_cd_mac_address`](Kathara.utils#function-parse_cd_mac_address)
+- [`utils.parse_docker_engine_version`](Kathara.utils#function-parse_docker_engine_version)
 - [`utils.pywintypes_import_stub`](Kathara.utils#function-pywintypes_import_stub): Stub module of pywintypes for Unix systems (so it won't raise any `module not found` exception).
 - [`utils.pywintypes_import_win`](Kathara.utils#function-pywintypes_import_win)
 - [`utils.re_search_fail`](Kathara.utils#function-re_search_fail)
