@@ -3,7 +3,7 @@ Kathará can be installed on all main Linux distributions.
 ## Prerequisites
 By default, Kathará depends on [Docker](https://www.docker.com/), but can also leverage on Kubernetes, using [Megalos](Megalos-(Kathara-on-Kubernetes)).
 
-1. To install Docker, you can follow [this](https://docs.docker.com/engine/install/) guide
+1. To install Docker, you can follow [this](https://docs.docker.com/engine/install/) guide.
 2. (suggested) Install **xterm** terminal emulator (usually `sudo apt install xterm` or `sudo yum install xterm` or `sudo pacman -S xterm`), that is used by default
 	* You can also specify a different terminal emulator by using `kathara settings` command
 
@@ -104,38 +104,7 @@ sudo apt install kathara
 ```
 
 ## Kali Linux
-1. Add Kathará public key to your keyring:
-```
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810
-```
-2. Add the Kathará repository:
-	* Create a `kathara.list` file in `/etc/apt/sources.list.d` and put inside the following lines:
-	```
-	deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
-	deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main 
-	```
-	* Or run the following commands:
-	```
-	echo "deb http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/kathara.list
-	echo "deb-src http://ppa.launchpad.net/katharaframework/kathara/ubuntu focal main" | sudo tee -a /etc/apt/sources.list.d/kathara.list
-	```
-3. Manually install `libmpdec2`, `libreadline7` and `libffi6` dependencies downloading the `.deb` files:
-	```
-	wget http://ftp.it.debian.org/debian/pool/main/m/mpdecimal/libmpdec2_2.4.2-2_amd64.deb
-	wget http://ftp.de.debian.org/debian/pool/main/libf/libffi/libffi6_3.2.1-9_amd64.deb
-	wget http://ftp.de.debian.org/debian/pool/main/r/readline/libreadline7_7.0-5_amd64.deb
-	sudo apt install ./libmpdec2_2.4.2-2_amd64.deb
-	sudo apt install ./libffi6_3.2.1-9_amd64.deb
-	sudo apt install ./libreadline7_7.0-5_amd64.deb
-	```
-3. Update your apt cache by running: 
-```
-sudo apt update
-```
-4. Install Kathará: 
-```
-sudo apt install kathara
-```
+Follow the [Debian 12](#debian-12) instructions.
 
 ## Red Hat-based
 1. Download the `.rpm` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
@@ -170,6 +139,3 @@ cd kathara
 makepkg -si
 ``` 
 This will also install the package.
-
-- **NOTE**: Make sure you have Python 3.11 installed (both from AUR or from source).
-- **NOTE**: Building Kathará from source requires at least 8GB of RAM, due to Nuitka's gcc optimizations.
