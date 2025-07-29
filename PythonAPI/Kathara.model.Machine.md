@@ -10,11 +10,12 @@
 **Global Variables**
 ---------------
 - **MACHINE_CAPABILITIES**
+- **ALLOWED_VOLUME_MODES**
 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L28"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L30"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `Machine`
 A Kathara device. 
@@ -32,7 +33,7 @@ Contains information about the device and the API object to interact with the Ma
  - <b>`api_object`</b> (Any):  To interact with the current Kathara Manager. 
  - <b>`fs`</b> (fs.FS):  The filesystem of the device. Contains files and configurations associated to it. 
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L43"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L45"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.__init__`
 
@@ -60,7 +61,7 @@ Create a new instance of a Kathara device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L81"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L84"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.add_interface`
 
@@ -97,7 +98,7 @@ Add an interface to the device attached to the specified collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L140"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L143"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.add_meta`
 
@@ -128,7 +129,7 @@ Add a meta property to the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L311"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L352"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.check`
 
@@ -151,7 +152,7 @@ Sort interfaces and check if there are missing interface numbers.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L655"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L714"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.copy_directory_from_path`
 
@@ -175,7 +176,7 @@ Copy a directory from a src_path in the host filesystem into a dst_path in the f
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L581"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L640"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.create_file_from_list`
 
@@ -205,7 +206,7 @@ Create a file from a list of strings in the device fs. If fs is None, create it 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L618"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L677"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.create_file_from_path`
 
@@ -235,7 +236,7 @@ Create a file in the device fs from an existing file on the host filesystem. If 
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L636"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L695"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.create_file_from_stream`
 
@@ -266,7 +267,7 @@ Create a file in the device fs from a stream. If fs is None, create it in the ne
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L544"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L603"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.create_file_from_string`
 
@@ -296,7 +297,7 @@ Create a file from a string in the device fs. If fs is None, create it in the ne
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L716"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L775"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.delete_line`
 
@@ -334,7 +335,7 @@ Delete a specified line in a file.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L459"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L509"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_cpu`
 
@@ -366,7 +367,7 @@ User should pass a float value ranging from 0 to max user CPUs. Try to take it f
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L399"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L449"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_envs`
 
@@ -384,7 +385,7 @@ Get the environment variables specified for the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L375"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L425"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_exec_commands`
 
@@ -402,7 +403,7 @@ Get the device exec commands.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L423"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L473"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_image`
 
@@ -420,7 +421,7 @@ Get the image of the device, if defined in options or device meta. If not, use d
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L432"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L482"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_mem`
 
@@ -444,7 +445,7 @@ Get memory limit, if defined in options. If not, use the value from device meta.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L495"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L545"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_num_terms`
 
@@ -468,7 +469,7 @@ Get the number of terminals to be opened for the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L415"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L465"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_ports`
 
@@ -486,7 +487,7 @@ Get the port mapping of the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L487"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L537"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_shell`
 
@@ -504,7 +505,7 @@ Get the custom shell specified for the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L391"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L441"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_sysctls`
 
@@ -522,7 +523,7 @@ Get the sysctls specified for the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L407"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L457"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.get_ulimits`
 
@@ -540,7 +541,25 @@ Get the ulimits of the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L383"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L571"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Machine.get_volumes`
+
+```python
+get_volumes() → dict[str, str]
+```
+
+Get the paths of the additional volumes mounted on the device. 
+
+
+
+**Returns:**
+ 
+ - <b>`dict[str, str]`</b>:  The paths of the additional volumes mounted on the device. Keys represent the paths on the  host, while values represent the paths on the device. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L433"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.is_bridged`
 
@@ -558,7 +577,7 @@ Return True if the device is bridged, else return False.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L521"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L580"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.is_ipv6_enabled`
 
@@ -582,7 +601,25 @@ Check if IPv6 is enabled on the device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L336"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L416"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `Machine.is_privileged`
+
+```python
+is_privileged() → bool
+```
+
+Return True if the device is privileged, else return False. 
+
+
+
+**Returns:**
+ 
+ - <b>`bool`</b>:  True if the device is privileged, else False. 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L377"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.pack_data`
 
@@ -602,7 +639,7 @@ While packing files, it also applies the win2linux patch in order to remove UTF-
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L115"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L118"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.remove_interface`
 
@@ -631,7 +668,7 @@ Disconnect the device from the specified collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L599"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L658"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_file_from_list`
 
@@ -662,7 +699,7 @@ Update a file in the fs object from a list of strings.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L562"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L621"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_file_from_string`
 
@@ -693,7 +730,7 @@ Update a file in the fs object from a string.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L261"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L289"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.update_meta`
 
@@ -716,7 +753,7 @@ Update the device metas from a dict.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L693"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L752"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.write_line_after`
 
@@ -756,7 +793,7 @@ Write a new line after a specific line in a file.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L670"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/model/Machine.py#L729"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `Machine.write_line_before`
 

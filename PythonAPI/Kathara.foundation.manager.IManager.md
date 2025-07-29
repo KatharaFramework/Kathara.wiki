@@ -11,7 +11,7 @@
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L12"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L13"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>class</kbd> `IManager`
 Interface to be implemented in the virtualization managers 
@@ -21,7 +21,7 @@ Interface to be implemented in the virtualization managers
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L524"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L544"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.check_image`
 
@@ -51,7 +51,7 @@ Check if the specified image is valid.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L58"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L61"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.connect_machine_to_link`
 
@@ -88,7 +88,7 @@ Connect a Kathara device to a collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L159"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L164"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.connect_tty`
 
@@ -131,7 +131,7 @@ Connect to a device in a running network scenario, using the specified shell.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L188"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L193"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.connect_tty_obj`
 
@@ -168,7 +168,7 @@ Connect to a device in a running network scenario, using the specified shell.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L268"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L274"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.copy_files`
 
@@ -195,14 +195,15 @@ Copy files on a running device in the specified paths.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L45"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L46"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.deploy_lab`
 
 ```python
 deploy_lab(
     lab: Kathara.model.Lab.Lab,
-    selected_machines: Set[str] = None
+    selected_machines: Optional[Set[str]] = None,
+    excluded_machines: Optional[Set[str]] = None
 ) → None
 ```
 
@@ -213,7 +214,8 @@ Deploy a Kathara network scenario.
 **Args:**
  
  - <b>`lab`</b> (Kathara.model.Lab):  A Kathara network scenario. 
- - <b>`selected_machines`</b> (Set[str]):  If not None, deploy only the specified devices. 
+ - <b>`selected_machines`</b> (Optional[Set[str]]):  If not None, deploy only the specified devices. 
+ - <b>`excluded_machines`</b> (Optional[Set[str]]):  If not None, exclude devices from being deployed. 
 
 
 
@@ -222,7 +224,7 @@ Deploy a Kathara network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L30"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.deploy_link`
 
@@ -251,7 +253,7 @@ Deploy a Kathara collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L15"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.deploy_machine`
 
@@ -280,7 +282,7 @@ Deploy a Kathara device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L77"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L80"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.disconnect_machine_from_link`
 
@@ -315,7 +317,7 @@ Disconnect a Kathara device from a collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L210"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L215"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.exec`
 
@@ -328,7 +330,7 @@ exec(
     lab: Optional[Kathara.model.Lab.Lab] = None,
     wait: Union[bool, Tuple[int, float]] = False,
     stream: bool = True
-) → Union[Generator[Tuple[bytes, bytes], NoneType, NoneType], Tuple[bytes, bytes, int]]
+) → Union[Kathara.foundation.manager.exec_stream.IExecStream.IExecStream, Tuple[bytes, bytes, int]]
 ```
 
 Exec a command on a device in a running network scenario. 
@@ -343,11 +345,13 @@ Exec a command on a device in a running network scenario.
  - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario.  Can be used as an alternative to lab_hash and lab. If None, lab_hash or lab should be set. 
  - <b>`lab`</b> (Optional[Kathara.model.Lab]):  The network scenario object.  Can be used as an alternative to lab_hash and lab_name. If None, lab_hash or lab_name should be set. 
  - <b>`wait`</b> (Union[bool, Tuple[int, float]]):  If True, wait indefinitely until the end of the startup commands  execution before executing the command. If a tuple is provided, the first value indicates the  number of retries before stopping waiting and the second value indicates the time interval to wait  for each retry. Default is False. 
- - <b>`stream`</b> (bool):  If True, return a generator object containing the command output. If False,  returns a tuple containing the complete stdout, the stderr, and the return code of the command. 
+ - <b>`stream`</b> (bool):  If True, return an IExecStream object. If False,  returns a tuple containing the complete stdout, the stderr, and the return code of the command. 
+
+
 
 **Returns:**
  
- - <b>`Union[Generator[Tuple[bytes, bytes]], Tuple[bytes, bytes, int]]`</b>:  A generator of tuples containing the stdout  and stderr in bytes or a tuple containing the stdout, the stderr and the return code of the command. 
+ - <b>`Union[IExecStream, Tuple[bytes, bytes, int]]`</b>:  An IExecStream object or a tuple containing the stdout, the stderr and the return code of the command. 
 
 
 
@@ -359,7 +363,7 @@ Exec a command on a device in a running network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L242"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L248"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.exec_obj`
 
@@ -369,7 +373,7 @@ exec_obj(
     command: Union[List[str], str],
     wait: Union[bool, Tuple[int, float]] = False,
     stream: bool = True
-) → Union[Generator[Tuple[bytes, bytes], NoneType, NoneType], Tuple[bytes, bytes, int]]
+) → Union[Kathara.foundation.manager.exec_stream.IExecStream.IExecStream, Tuple[bytes, bytes, int]]
 ```
 
 Exec a command on a device in a running network scenario. 
@@ -381,13 +385,13 @@ Exec a command on a device in a running network scenario.
  - <b>`machine`</b> (Machine):  The device to connect. 
  - <b>`command`</b> (Union[List[str], str]):  The command to exec on the device. 
  - <b>`wait`</b> (Union[bool, Tuple[int, float]]):  If True, wait indefinitely until the end of the startup commands  execution before executing the command. If a tuple is provided, the first value indicates the  number of retries before stopping waiting and the second value indicates the time interval to wait  for each retry. Default is False. 
- - <b>`stream`</b> (bool):  If True, return a generator object containing the command output. If False,  returns a tuple containing the complete stdout, the stderr, and the return code of the command. 
+ - <b>`stream`</b> (bool):  If True, return an IExecStream object. If False,  returns a tuple containing the complete stdout, the stderr, and the return code of the command. 
 
 
 
 **Returns:**
  
- - <b>`Union[Generator[Tuple[bytes, bytes]], Tuple[bytes, bytes, int]]`</b>:  A generator of tuples containing the stdout  and stderr in bytes or a tuple containing the stdout, the stderr and the return code of the command. 
+ - <b>`Union[IExecStream, Tuple[bytes, bytes, int]]`</b>:  An IExecStream object or a tuple containing the stdout, the stderr and the return code of the command. 
 
 
 
@@ -399,7 +403,7 @@ Exec a command on a device in a running network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L549"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L569"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_formatted_manager_name`
 
@@ -417,7 +421,7 @@ Return a formatted string containing the current manager name.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L368"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L388"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_lab_from_api`
 
@@ -451,7 +455,7 @@ Return the network scenario (specified by the hash or name), building it from AP
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L325"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L345"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_link_api_object`
 
@@ -492,7 +496,7 @@ Return the corresponding API object of a collision domain in a network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L482"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L502"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_link_stats`
 
@@ -532,7 +536,7 @@ Return information of the specified deployed network in a specified network scen
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L507"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L527"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_link_stats_obj`
 
@@ -566,7 +570,7 @@ Return information of the specified deployed network in a specified network scen
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L349"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L369"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_links_api_objects`
 
@@ -598,7 +602,7 @@ Return API objects of collision domains in a network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L461"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L481"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_links_stats`
 
@@ -632,7 +636,7 @@ Return information about deployed networks.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L282"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L302"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_machine_api_object`
 
@@ -673,7 +677,7 @@ Return the corresponding API object of a running device in a network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L417"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L437"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_machine_stats`
 
@@ -713,7 +717,7 @@ Return information of the specified device in a specified network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L442"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L462"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_machine_stats_obj`
 
@@ -748,7 +752,7 @@ Return information of the specified device in a specified network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L306"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L326"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_machines_api_objects`
 
@@ -780,7 +784,7 @@ Return API objects of running devices.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L395"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L415"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_machines_stats`
 
@@ -814,7 +818,7 @@ Return information about the running devices.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L540"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L560"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.get_release_version`
 
@@ -832,7 +836,36 @@ Return the current manager version.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L124"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L288"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+### <kbd>method</kbd> `IManager.retrieve_files`
+
+```python
+retrieve_files(
+    machine: Kathara.model.Machine.Machine,
+    src: str,
+    dst: str
+) → None
+```
+
+Copy files from a running device path to the host. 
+
+
+
+**Args:**
+ 
+ - <b>`machine`</b> (Kathara.model.Machine):  A running device object. It must have the api_object field populated. 
+ - <b>`src`</b> (str):  The path of the file or folder to copy from the device. 
+ - <b>`dst`</b> (str):  The destination path on the host. 
+
+
+
+**Returns:**
+ None 
+
+---
+
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L127"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.undeploy_lab`
 
@@ -841,7 +874,8 @@ undeploy_lab(
     lab_hash: Optional[str] = None,
     lab_name: Optional[str] = None,
     lab: Optional[Kathara.model.Lab.Lab] = None,
-    selected_machines: Optional[Set[str]] = None
+    selected_machines: Optional[Set[str]] = None,
+    excluded_machines: Optional[Set[str]] = None
 ) → None
 ```
 
@@ -855,6 +889,7 @@ Undeploy a Kathara network scenario.
  - <b>`lab_name`</b> (Optional[str]):  The name of the network scenario.  Can be used as an alternative to lab_hash and lab. If None, lab_hash or lab should be set. 
  - <b>`lab`</b> (Optional[Kathara.model.Lab]):  The network scenario object.  Can be used as an alternative to lab_hash and lab_name. If None, lab_hash or lab_name should be set. 
  - <b>`selected_machines`</b> (Optional[Set[str]]):  If not None, undeploy only the specified devices. 
+ - <b>`excluded_machines`</b> (Optional[Set[str]]):  If not None, exclude devices from being undeployed. 
 
 
 
@@ -869,7 +904,7 @@ Undeploy a Kathara network scenario.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L109"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L112"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.undeploy_link`
 
@@ -898,7 +933,7 @@ Undeploy a Kathara collision domain.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L94"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L97"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.undeploy_machine`
 
@@ -927,7 +962,7 @@ Undeploy a Kathara device.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L386"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L406"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.update_lab_from_api`
 
@@ -945,7 +980,7 @@ Update the passed network scenario from API objects.
 
 ---
 
-<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L146"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/KatharaFramework/Kathara/tree/main/src/Kathara/foundation/manager/IManager.py#L151"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ### <kbd>method</kbd> `IManager.wipe`
 

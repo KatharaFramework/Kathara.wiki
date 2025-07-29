@@ -51,6 +51,7 @@
 - [`terminal_utils.get_terminal_size_windows`](Kathara.foundation.manager.terminal.terminal_utils#function-get_terminal_size_windows)
 - [`DockerManager.check_docker_status`](Kathara.manager.docker.DockerManager#function-check_docker_status): Decorator function to check if Docker daemon is running properly.
 - [`strings.formatted_strings`](Kathara.strings#function-formatted_strings)
+- [`utils.check_directory_permissions`](Kathara.utils#function-check_directory_permissions): Check directory permissions across different platforms.
 - [`utils.check_python_version`](Kathara.utils#function-check_python_version)
 - [`utils.check_required_single_not_none_var`](Kathara.utils#function-check_required_single_not_none_var)
 - [`utils.check_single_not_none_var`](Kathara.utils#function-check_single_not_none_var)
