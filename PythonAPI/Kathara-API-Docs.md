@@ -3,8 +3,6 @@
 # API Overview
 
 ## Classes
-
-- [`EventDispatcher.EventDispatcher`](Kathara.event.EventDispatcher#class-eventdispatcher): Class implementing an event dispatcher for custom events.
 - [`IManager.IManager`](Kathara.foundation.manager.IManager#class-imanager): Interface to be implemented in the virtualization managers
 - [`IExecStream.IExecStream`](Kathara.foundation.manager.exec_stream.IExecStream#class-iexecstream): Interface for handling the commands stream exec
 - [`ILinkStats.ILinkStats`](Kathara.foundation.manager.stats.ILinkStats#class-ilinkstats): Interface for handling the statistics of deployed collision domains
