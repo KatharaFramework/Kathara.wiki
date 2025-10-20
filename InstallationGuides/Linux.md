@@ -78,7 +78,7 @@ sudo apt update
 sudo apt install kathara
 ```
 
-### Debian 12
+### Debian 12 and Debian 13
 1. Add Kathará public key to your keyring: 
 ```
 wget -qO - "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x21805a48e6cbba6b991abe76646193862b759810" | sudo gpg --dearmor -o /usr/share/keyrings/ppa-kathara-archive-keyring.gpg
