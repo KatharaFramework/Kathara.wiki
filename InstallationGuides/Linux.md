@@ -142,7 +142,7 @@ This will also install the package.
 
 ## Other Distros
 
-For Linux distributions without an official bundle or installer, you can install Kathara as a Python module directly from pip.
+For Linux distributions without an official bundle or installer, you can install Kathará as a Python module directly from pip.
 
 Please refer to this [guide](pip).
 
