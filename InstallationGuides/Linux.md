@@ -104,18 +104,18 @@ sudo apt install kathara
 ```
 
 ## Kali Linux
-Follow the [Debian 12](#debian-12) instructions.
+Follow the [Debian 13](#debian-12-and-debian-13) instructions.
 
 ## Red Hat-based
 1. Download the `.rpm` file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).
 2. Enter the directory and, on a terminal, type:
-```
-sudo rpm -U <KATHARA_RPM_FILE>.rpm
-``` 
+	```
+	sudo rpm -U <KATHARA_RPM_FILE>.rpm
+	``` 
 3. Before using Kathará, you **MUST** stop `firewalld` service, running:
-```
-sudo systemctl stop firewalld
-```
+	```
+	sudo systemctl stop firewalld
+	```
 
 ## Arch-based
 ### From Binary File
@@ -127,15 +127,23 @@ sudo pacman -U <KATHARA_PKG_FILE>.pkg.tar.zst
 
 ### From AUR (Source Files)
 1. Clone the Kathará AUR Repository: 
-```
-git clone https://aur.archlinux.org/kathara.git
-```
+	```
+	git clone https://aur.archlinux.org/kathara.git
+	```
 2. Enter the directory 
-```
-cd kathara
-```
+	```
+	cd kathara
+	```
 3. Run the shell command to build the package: 
-```
-makepkg -si
-``` 
+	```
+	makepkg -si
+	``` 
 This will also install the package.
+
+## Other Distros
+
+For Linux distributions without an official bundle or installer, you can install Kathara as a Python module directly from pip.
+
+Please refer to this [guide](pip).
+
+
