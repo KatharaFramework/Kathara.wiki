@@ -45,30 +45,22 @@ NOTE: After the installation, you need to activate the virtual environment every
 
 You can install Kathará as a Python module directly from pip.
 
-1. Install `pyuv`, a required dependency of Kathará:
-   * (Windows) Ensure you have Git and [Microsoft C++ build tools](https://visualstudio.microsoft.com/it/visual-cpp-build-tools/) installed
-   * (Linux) Ensure you have Git and GCC installed
-   * (macOS) Ensure you have Git and Xcode installed
-   - Run:
-   ```bash
-   python3 -m pip install git+https://github.com/saghul/pyuv@master#egg=pyuv
-   ```
-2. If you are planning to use Kathará with TMUX, also install the libtmux dependency:
+1. If you are planning to use Kathará with TMUX, also install the libtmux dependency:
    ```bash
    python3 -m pip install libtmux
    ```
 
-3. Install Kathará:
+2. Install Kathará:
    ```bash
    python3 -m pip install kathara
    ```
 
-4. (Linux) On some distros you may need to fix execute permissions on the Kathará script:
+3. (Linux) On some distros you may need to fix execute permissions on the Kathará script:
    ```bash
    chmod +x kathara-env/lib/<python3.x>/site-packages/kathara.py
    ```
    
-5. Check the installation:
+4. Check the installation:
    ```bash
    python3 -m pip kathara check
    ```

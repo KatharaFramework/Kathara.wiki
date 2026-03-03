@@ -24,6 +24,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
   * [Linux](Linux)
   * [Windows](Windows)
   * [Mac](Macos)
+  * [pip (Python)](pip)
   * [Megalos](Megalos-(Kathara-over-Kubernetes)) (Kathará over Kubernetes)
   * [How to Update](Update)
 * [Troubleshooting](troubleshooting)
