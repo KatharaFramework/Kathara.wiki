@@ -246,7 +246,7 @@ Return the path of the filesystem, if fs has a path on the host. Else, return No
 
 **Returns:**
  
- - <b>`Optional`</b> (str):  The path of the filesystem in the fs. 
+ - <b>`Optional[str]`</b>:  The path of the filesystem in the fs. 
 
 ---
 
@@ -264,7 +264,7 @@ Return the name of the class of the fs object, if present. Else, return None.
 
 **Returns:**
  
- - <b>`Optional`</b> (str):  The name of the class of the fs object. 
+ - <b>`Optional[str]`</b>:  The name of the class of the fs object. 
 
 ---
 
