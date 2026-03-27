@@ -143,7 +143,7 @@ a [Release](https://github.com/KatharaFramework/Kathara/releases) and install it
 
 ## Kali Linux
 
-Follow the [Debian 13](#debian-12-and-debian-13) instructions.
+Follow the [Debian 13](#debian-13) instructions.
 
 ## Red Hat-based
 
