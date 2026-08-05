@@ -19,7 +19,7 @@ We provide binaries for both `amd64` and `arm64`.
 1. Add Kathará public key to your keyring:
 
 ```
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810
+gpg --keyserver keyserver.ubuntu.com --recv-keys 21805A48E6CBBA6B991ABE76646193862B759810 && gpg --export 21805A48E6CBBA6B991ABE76646193862B759810 | sudo gpg --dearmor -o  etc/apt/keyrings/kathara.gpg
 ```
 
 2. Add the Kathará repo to your repos:
