@@ -12,8 +12,6 @@ You can install Kathará downloading a release package from GitHub or using home
 2. Run the setup wizard and follow the instructions.
 3. Remember to run Docker before using Kathará.
 
-> **Note:** The Kathará app is not signed, so macOS may block it on first launch. You can allow it from **System Settings → Privacy & Security → “Open Anyway”**. For full instructions, see the official Apple guide: [https://support.apple.com/en-us/102445](https://support.apple.com/en-us/102445)
-
 ### Homebrew
 To install Kathará from Homebrew type the following commands:
 ```bash
