@@ -1,5 +1,3 @@
-# Using Hyper-V backend on Windows
-
 ### Reduce Hyper-V disk usage
 
 Please note that Docker runs on Windows inside a virtual machine running Linux and managed by Hyper-V. The virtual hard drive usually takes a variable amount of space depending on the number of Docker images that you compile and can go up to about 60 GBytes. However the space occupation can be drastically reduced by removing unused Docker images with the command `docker system prune` and by following [this procedure](HyperV-Space-Reduction). This can be used every time your virtual disk space goes up because of some Docker Images you later decide to remove
