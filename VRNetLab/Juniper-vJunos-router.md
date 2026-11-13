@@ -14,7 +14,7 @@ Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example. This image uses its
 default guest credentials.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -45,7 +45,7 @@ Place this Junos configuration in `r1/config/startup-config.cfg`. The data
 interfaces are `ge-0/0/0` and `ge-0/0/1`. vrnetlab applies this file during
 startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 interfaces {
     ge-0/0/0 {
         unit 0 {

@@ -43,7 +43,7 @@ Place this RouterOS script in `r1/ftpboot/config.auto.rsc`. The vrnetlab
 launcher transfers this file to the guest over FTP during startup. The data
 interfaces are `ether2` and `ether3`.
 
-```routeros
+```
 /ip address add interface=ether2 address=10.0.1.254/24
 /ip address add interface=ether3 address=10.0.2.254/24
 ```

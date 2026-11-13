@@ -8,7 +8,7 @@ Example image: `vrnetlab/cisco_xrv9k:7.11.2`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -40,7 +40,7 @@ interfaces are `GigabitEthernet0/0/0/0` and `GigabitEthernet0/0/0/1`.
 IOS XR uses the `ipv4 address` syntax. vrnetlab applies this file during
 startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 interface GigabitEthernet0/0/0/0
  ipv4 address 10.0.1.254 255.255.255.0
  no shutdown

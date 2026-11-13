@@ -8,7 +8,7 @@ Example image: `vrnetlab/cisco_n9kv:10.4.3`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -39,7 +39,7 @@ Place this configuration in `r1/config/startup-config.cfg`. The data
 interfaces are `Ethernet1/1` and `Ethernet1/2`. vrnetlab applies this file
 during startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 interface Ethernet1/1
  no switchport
  ip address 10.0.1.254/24

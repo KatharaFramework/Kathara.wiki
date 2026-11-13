@@ -8,7 +8,7 @@ Example image: `vrnetlab/arista_veos:4.25.2F`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -39,7 +39,7 @@ Place this configuration in `r1/config/startup-config.cfg`. The data
 interfaces are `Ethernet1` and `Ethernet2`. vrnetlab applies this file during
 startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 ip routing
 interface Ethernet1
  no switchport

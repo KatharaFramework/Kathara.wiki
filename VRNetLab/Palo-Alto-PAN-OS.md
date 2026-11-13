@@ -8,7 +8,7 @@ Example image: `vrnetlab/paloalto_pa-vm:10.1.6`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -39,7 +39,7 @@ Place these PAN-OS configuration commands in
 `ethernet1/2`. vrnetlab applies this file during startup; `r1.startup` is only
 for opening the CLI.
 
-```text
+```
 set network interface ethernet ethernet1/1 layer3 ip 10.0.1.254/24
 set network interface ethernet ethernet1/2 layer3 ip 10.0.2.254/24
 set network virtual-router default interface [ ethernet1/1 ethernet1/2 ]

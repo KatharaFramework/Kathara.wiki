@@ -8,7 +8,7 @@ Example image: `vrnetlab/juniper_vsrx:23.2R1.13`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -39,7 +39,7 @@ interfaces are `ge-0/0/0` and `ge-0/0/1`. The permissive security policies
 and host-inbound settings are intended only for an isolated lab. vrnetlab
 applies this file during startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 interfaces {
     ge-0/0/0 {
         unit 0 {

@@ -8,7 +8,7 @@ Example image: `vrnetlab/cisco_csr1000v:17.03.02`. To build it, follow the
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -39,7 +39,7 @@ Place this configuration in `r1/config/startup-config.cfg`. The data
 interfaces are `GigabitEthernet2` and `GigabitEthernet3`. vrnetlab applies
 this file during startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 interface GigabitEthernet2
  ip address 10.0.1.254 255.255.255.0
  no shutdown

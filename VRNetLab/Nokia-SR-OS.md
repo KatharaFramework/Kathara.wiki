@@ -13,7 +13,7 @@ vrnetlab image, or provide it at runtime as `r1/tftpboot/license.txt`.
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```i
+```
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
@@ -44,7 +44,7 @@ Place this configuration in `r1/tftpboot/config.txt`. The example uses
 settings depend on the selected variant. vrnetlab serves this as the TFTP
 primary configuration during startup; `r1.startup` is only for opening the CLI.
 
-```text
+```
 configure {
     card 1 {
         card-type iom-1
