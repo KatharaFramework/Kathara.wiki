@@ -9,7 +9,7 @@ For `Dockerfile`s and our Docker Images check https://github.com/KatharaFramewor
 ## Index
 * [Manual](https://www.kathara.org/man-pages/kathara.1.html)
 * [Docker Images](https://github.com/KatharaFramework/Docker-Images)
-* [Virtual appliances with vrnetlab](VRNetLab/VRNetLab)
+* [Vendor images with vrnetlab](VRNetLab/VRNetLab)
 * [Docker Network Plugin](https://github.com/KatharaFramework/NetworkPlugin)
 * [Labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main)
   * [Official Labs](https://github.com/KatharaFramework/Kathara-Labs/)

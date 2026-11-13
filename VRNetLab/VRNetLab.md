@@ -1,4 +1,4 @@
-# Virtual appliances with vrnetlab
+# Vendor images with vrnetlab
 
 Kathará allows running various vendor images through
 [vrnetlab](https://github.com/srl-labs/vrnetlab).
