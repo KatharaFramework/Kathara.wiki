@@ -1,13 +1,14 @@
 # Cisco CSR1000v (IOS XE)
 
-Example image: `vrnetlab/cisco_csr1000v:17.03.02`.
+Example image: `vrnetlab/cisco_csr1000v:17.03.02`. To build it, follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/cisco/csr1000v/README.md).
 
 ## Kathara device settings
 
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"

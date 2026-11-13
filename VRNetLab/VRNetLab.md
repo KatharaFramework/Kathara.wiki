@@ -16,10 +16,9 @@ not provide.
 ## Requirements
 
 - **Images.** vrnetlab does not distribute appliance images. Build each image
-  locally from the vendor's disk image, following the README in the
-  appliance's folder of the vrnetlab repository. Licenses vary by vendor and
-  version; obtain and use vendor software in accordance with the vendor's
-  terms.
+  locally from the vendor's disk image, following the vrnetlab instructions
+  linked in each guide. Licenses vary by vendor and version; obtain and use
+  vendor software in accordance with the vendor's terms.
 - **KVM.** The VMs need hardware acceleration, so `/dev/kvm` must be available
   on the host. If the host is itself a virtual machine, enable nested
   virtualization.

@@ -1,6 +1,8 @@
 # Nokia SR OS (vSIM)
 
-Example image: `vrnetlab/nokia_sros:24.10.R1`, `sr-1` variant.
+Example image: `vrnetlab/nokia_sros:24.10.R1`, `sr-1` variant. To build it,
+follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/nokia/sros/README.md).
 
 SR OS requires a license: without it the container exits at startup. Either
 place it next to the qcow2 image as `<image name>.license` when building the
@@ -11,7 +13,7 @@ vrnetlab image, or provide it at runtime as `r1/tftpboot/license.txt`.
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"

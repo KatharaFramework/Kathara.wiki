@@ -1,13 +1,14 @@
 # Arista vEOS
 
-Example image: `vrnetlab/arista_veos:4.25.2F`.
+Example image: `vrnetlab/arista_veos:4.25.2F`. To build it, follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/arista/veos/README.md).
 
 ## Kathara device settings
 
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"

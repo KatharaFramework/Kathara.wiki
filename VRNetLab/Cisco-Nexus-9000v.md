@@ -1,13 +1,14 @@
 # Cisco Nexus 9000v (NX-OS)
 
-Example image: `vrnetlab/cisco_n9kv:10.4.3`.
+Example image: `vrnetlab/cisco_n9kv:10.4.3`. To build it, follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/cisco/n9kv/README.md).
 
 ## Kathara device settings
 
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"

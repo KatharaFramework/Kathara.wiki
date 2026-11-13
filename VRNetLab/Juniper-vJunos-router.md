@@ -1,6 +1,8 @@
 # Juniper vJunos-router
 
-Example image: `vrnetlab/juniper_vjunos-router:24.2R1-S1.8`.
+Example image: `vrnetlab/juniper_vjunos-router:24.2R1-S1.8`. To build it,
+follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/juniper/vjunosrouter/README.md).
 
 Build the image from vrnetlab commit `9af8a57` or later. With older versions
 the container can hang before the VM starts (`docker logs` shows
@@ -12,7 +14,7 @@ Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example. This image uses its
 default guest credentials.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"

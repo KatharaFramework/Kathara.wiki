@@ -1,6 +1,7 @@
 # Fortinet FortiGate (FortiOS)
 
-Example image: `vrnetlab/vr-fortios:7.4.3`.
+Example image: `vrnetlab/vr-fortios:7.4.3`. To build it, follow the
+[vrnetlab instructions](https://github.com/srl-labs/vrnetlab/blob/master/fortinet/fortigate/README.md).
 
 Build the image from vrnetlab commit `0b0e3a1` or later: it fixes bootstrap
 failures after the admin password change that this example triggers.
@@ -13,7 +14,7 @@ traffic.
 Add these device-specific lines to `lab.conf`. `mgmt`, `A`, and `B` are the
 management and data networks used by this example.
 
-```ini
+```i
 r1[0]="mgmt"
 r1[1]="A"
 r1[2]="B"
