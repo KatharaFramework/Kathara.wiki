@@ -3,6 +3,7 @@
 ## [Official Labs](https://github.com/KatharaFramework/Kathara-Labs)
 ## [Old Netkit Labs](https://www.netkit.org/exams.html)
 ## [Docker Images](https://github.com/KatharaFramework/Docker-Images)
+## [Vendor images with vrnetlab](VRNetLab/VRNetLab)
 ## [Kathará Python API](Kathara-API-Docs)
  - [Installation](pip)
  - [Getting Started](https://github.com/KatharaFramework/Kathara-Labs/tree/main/tutorials/python-api)
@@ -14,4 +15,3 @@
   * [pip (Python)](pip)
   * [Megalos](Megalos-(Kathara-over-Kubernetes)) (Kathará over Kubernetes)
   * [How to Update](Update)
-## [How to Update](https://github.com/KatharaFramework/Kathara/wiki/Update)
