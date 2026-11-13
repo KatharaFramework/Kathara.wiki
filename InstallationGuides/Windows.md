@@ -1,15 +1,4 @@
-Kathará depends on Docker. If you already have it installed you can skip to step 2.
-
-1. Install [Docker](https://www.docker.com/) from [here](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
-	* **NB**: If you want to use WSL2 as backend, it is mandatory to install Docker Desktop >=2.5.0.0!
-	* **During the installation procedure DO NOT flag "Use Windows Containers"**, Kathará works only with default (Linux) containers.
-2. Download the setup file to a directory of your choice from a [Release](https://github.com/KatharaFramework/Kathara/releases).  
-3. Run the setup wizard and follow the instructions.
-4. Remember to run Docker before using Kathará. You may also need to share the drive that will contain the labs and the drive with your user folder (it can be done from Docker settings, from the tray icon), as shown [here](InstallationGuides/InstallationImages/winshare.png) (note that you may have/need different drives).
-
-**Keep in mind that Kathará only works on Powershell (without administrator privileges), do not attempt to use it with classic `cmd`!**
-
-## Notes about Hyper-V backend
+# Using Hyper-V backend on Windows
 
 ### Reduce Hyper-V disk usage
 
